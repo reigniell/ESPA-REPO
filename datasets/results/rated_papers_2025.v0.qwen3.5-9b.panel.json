@@ -1,0 +1,98 @@
+{
+ "2025-CS-01": {
+  "score": 68,
+  "verdict": "Disapproved",
+  "seconds": 170,
+  "model": "qwen3.5:9b"
+ },
+ "2025-CS-05": {
+  "score": 72,
+  "verdict": "Disapproved",
+  "seconds": 58,
+  "model": "qwen3.5:9b"
+ },
+ "2025-CS-08": {
+  "score": 72,
+  "verdict": "Disapproved",
+  "seconds": 47,
+  "model": "qwen3.5:9b"
+ },
+ "2025-CS-16": {
+  "score": 78,
+  "verdict": "Approved with Revisions",
+  "seconds": 60,
+  "model": "qwen3.5:9b"
+ },
+ "2025-CS-17": {
+  "score": 62,
+  "verdict": "Disapproved",
+  "seconds": 33,
+  "model": "qwen3.5:9b"
+ },
+ "2025-CS-18": {
+  "score": 62,
+  "verdict": "Disapproved",
+  "seconds": 41,
+  "model": "qwen3.5:9b"
+ },
+ "2025-CS-20": {
+  "score": 62,
+  "verdict": "Disapproved",
+  "seconds": 38,
+  "model": "qwen3.5:9b"
+ },
+ "2025-CS-21": {
+  "score": 62,
+  "verdict": "Disapproved",
+  "seconds": 41,
+  "model": "qwen3.5:9b"
+ },
+ "2025-CS-23": {
+  "score": 68,
+  "verdict": "Disapproved",
+  "seconds": 43,
+  "model": "qwen3.5:9b"
+ },
+ "2025-CS-03": {
+  "score": 68,
+  "verdict": "Disapproved",
+  "seconds": 54,
+  "model": "qwen3.5:9b"
+ },
+ "2025-CS-06": {
+  "score": 68,
+  "verdict": "Disapproved",
+  "seconds": 54,
+  "model": "qwen3.5:9b"
+ },
+ "2025-CS-07": {
+  "score": 62,
+  "verdict": "Disapproved",
+  "seconds": 52,
+  "model": "qwen3.5:9b"
+ },
+ "2025-CS-09": {
+  "score": 62,
+  "verdict": "Disapproved",
+  "seconds": 50,
+  "model": "qwen3.5:9b"
+ },
+ "2025-CS-10": {
+  "score": 72,
+  "verdict": "Disapproved",
+  "seconds": 49,
+  "model": "qwen3.5:9b"
+ },
+ "2025-CS-13": {
+  "score": 68,
+  "verdict": "Disapproved",
+  "seconds": 46,
+  "model": "qwen3.5:9b"
+ },
+ "2025-CS-14": {
+  "score": 62,
+  "verdict": "Disapproved",
+  "seconds": 50,
+  "model": "qwen3.5:9b"
+ }
+}

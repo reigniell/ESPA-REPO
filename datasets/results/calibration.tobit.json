@@ -1,0 +1,129 @@
+{
+ "fittedOn": 23,
+ "a": 1.5293297844567455,
+ "b": -25.17702739697986,
+ "sigma": 10.946425485146895,
+ "rules": {
+  "passFail": true,
+  "scoreGap": false,
+  "slope": true
+ },
+ "pass": false,
+ "leaveOneOut": {
+  "2025-CS-01": {
+   "raw": 68,
+   "panel": 95.5,
+   "calibrated": 78
+  },
+  "2025-CS-03": {
+   "raw": 72,
+   "panel": 92,
+   "calibrated": 84
+  },
+  "2025-CS-05": {
+   "raw": 62,
+   "panel": 95,
+   "calibrated": 66
+  },
+  "2025-CS-08": {
+   "raw": 78,
+   "panel": 97.5,
+   "calibrated": 93
+  },
+  "2025-CS-16": {
+   "raw": 68,
+   "panel": 90,
+   "calibrated": 78
+  },
+  "2025-CS-06": {
+   "raw": 68,
+   "panel": null,
+   "calibrated": 80
+  },
+  "2025-CS-07": {
+   "raw": 42,
+   "panel": null,
+   "calibrated": 39
+  },
+  "2025-CS-09": {
+   "raw": 62,
+   "panel": null,
+   "calibrated": 71
+  },
+  "2025-CS-10": {
+   "raw": 62,
+   "panel": null,
+   "calibrated": 71
+  },
+  "2025-CS-13": {
+   "raw": 68,
+   "panel": null,
+   "calibrated": 80
+  },
+  "2025-CS-14": {
+   "raw": 42,
+   "panel": null,
+   "calibrated": 39
+  },
+  "2025-CS-17": {
+   "raw": 62,
+   "panel": null,
+   "calibrated": 71
+  },
+  "2025-CS-18": {
+   "raw": 62,
+   "panel": null,
+   "calibrated": 71
+  },
+  "2025-CS-20": {
+   "raw": 42,
+   "panel": null,
+   "calibrated": 39
+  },
+  "2025-CS-21": {
+   "raw": 62,
+   "panel": null,
+   "calibrated": 71
+  },
+  "2025-CS-23": {
+   "raw": 68,
+   "panel": null,
+   "calibrated": 80
+  },
+  "2026-CS-01": {
+   "raw": 72,
+   "panel": 83.33333333333333,
+   "calibrated": 85
+  },
+  "2026-CS-03": {
+   "raw": 68,
+   "panel": 84,
+   "calibrated": 78
+  },
+  "2026-CS-05": {
+   "raw": 62,
+   "panel": 75,
+   "calibrated": 68
+  },
+  "2026-IT-01": {
+   "raw": 72,
+   "panel": 87.8,
+   "calibrated": 84
+  },
+  "2026-IT-02": {
+   "raw": 72,
+   "panel": 88,
+   "calibrated": 84
+  },
+  "2026-IT-03": {
+   "raw": 72,
+   "panel": 84.4,
+   "calibrated": 85
+  },
+  "2026-IT-04": {
+   "raw": 72,
+   "panel": null,
+   "calibrated": 87
+  }
+ }
+}

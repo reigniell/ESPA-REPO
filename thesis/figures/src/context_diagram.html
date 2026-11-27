@@ -1,0 +1,97 @@
+<!doctype html>
+<!-- System context diagram (DFD level 0) of ESPA. Rendered to thesis/figures/context_diagram.png by scripts/render_figures.py.
+     The database is inside ESPA, so it isn't shown here; it appears in the level 1 DFD.
+     Ollama is outside: a separate program that ESPA calls over HTTP (backend/shared/ollama.ts).
+     Colours, the same in every thesis diagram: people green, ESPA's processes blue, data stores gray, the AI model amber. -->
+<meta charset="utf-8">
+<style>
+  body { margin: 0; background: #fff; }
+  svg { display: block; font-family: Arial, Helvetica, sans-serif; }
+  .box { fill: #fff; stroke: #000; stroke-width: 2; }
+  .person { fill: #e6f2ef; stroke: #00695c; }
+  .ai { fill: #fdf1dc; stroke: #9a6b00; }
+  .process { fill: #eaf1f8; stroke: #2f5d8a; }
+  .entity { font-size: 17px; font-weight: bold; text-anchor: middle; dominant-baseline: central; }
+  .flow { stroke: #000; stroke-width: 1.4; fill: none; marker-end: url(#arrow); }
+  .label { font-size: 14px; }
+  .num { font-size: 15px; text-anchor: middle; }
+  .name { font-size: 26px; font-weight: bold; text-anchor: middle; }
+  .sub { font-size: 13px; text-anchor: middle; }
+</style>
+<svg id="d" width="1500" height="1000" viewBox="0 0 1500 1000">
+  <defs>
+    <marker id="arrow" viewBox="0 0 10 10" refX="10" refY="5" markerWidth="9" markerHeight="9" orient="auto">
+      <path d="M0,0 L10,5 L0,10 Z" fill="#000"/>
+    </marker>
+  </defs>
+</svg>
+<script>
+const svg = document.getElementById('d');
+const add = (tag, attrs, text) => {
+  const el = document.createElementNS('http://www.w3.org/2000/svg', tag);
+  for (const [k, v] of Object.entries(attrs)) el.setAttribute(k, v);
+  if (text) el.textContent = text;
+  svg.appendChild(el);
+  return el;
+};
+// Several lines of text; `anchor` is start, middle or end. `y` is the first line's baseline, or the last's when `up`.
+const lines = (x, y, texts, anchor, up = false) => {
+  const t = add('text', { class: 'label', x, y: up ? y - (texts.length - 1) * 18 : y, 'text-anchor': anchor });
+  texts.forEach((s, i) => {
+    const span = document.createElementNS('http://www.w3.org/2000/svg', 'tspan');
+    span.setAttribute('x', x);
+    if (i) span.setAttribute('dy', 18);
+    span.textContent = s;
+    t.appendChild(span);
+  });
+};
+const entity = (cx, cy, w, h, texts, kind = 'person') => {
+  add('rect', { class: `box ${kind}`, x: cx - w / 2, y: cy - h / 2, width: w, height: h });
+  const t = add('text', { class: 'entity', x: cx, y: cy - (texts.length - 1) * 11 });
+  texts.forEach((s, i) => {
+    const span = document.createElementNS('http://www.w3.org/2000/svg', 'tspan');
+    span.setAttribute('x', cx);
+    if (i) span.setAttribute('dy', 22);
+    span.textContent = s;
+    t.appendChild(span);
+  });
+};
+const flow = (x1, y1, x2, y2) => add('line', { class: 'flow', x1, y1, x2, y2 });
+
+// The process: a Gane–Sarson rounded rectangle, number above the divider, as in the level 1 DFD.
+const CX = 750, CY = 500, HW = 130, HH = 125; // centre, half width, half height
+const LEFT = CX - HW, RIGHT = CX + HW, TOP = CY - HH, BOTTOM = CY + HH;
+add('rect', { class: 'box process', x: LEFT, y: TOP, width: 2 * HW, height: 2 * HH, rx: 18 });
+add('line', { class: 'box process', x1: LEFT, y1: CY - 62, x2: RIGHT, y2: CY - 62, 'stroke-width': 1.5 });
+add('text', { class: 'num', x: CX, y: CY - 85 }, '0');
+add('text', { class: 'name', x: CX, y: CY - 10 }, 'ESPA');
+lines(CX, CY + 22, ['Expert System for', 'Proposal Assessment'], 'middle');
+
+// Student (left).
+entity(140, CY, 200, 80, ['Student']);
+flow(240, CY - 28, LEFT, CY - 28);
+flow(LEFT, CY + 28, 240, CY + 28);
+lines(260, CY - 40, ['Registration, login and profile changes', 'Concept paper', 'Evaluation and review requests', 'Chat messages', 'Notifications marked as read'], 'start', true);
+lines(260, CY + 52, ['Saved proposals', 'Evaluation results and feedback', 'Similar past studies', 'Chat replies', 'Faculty reviews and notifications'], 'start');
+
+// Local AI model (right).
+entity(1360, CY, 220, 80, ['Local AI model', '(Ollama, Qwen 3.5 9B)'], 'ai');
+flow(RIGHT, CY - 28, 1250, CY - 28);
+flow(1250, CY + 28, RIGHT, CY + 28);
+lines(1230, CY - 40, ['Prompts: concept paper, instructions,', 'similar studies, recent chat'], 'end', true);
+lines(1230, CY + 52, ['Model output: score and feedback,', 'duplicate judgements, chat replies'], 'end');
+
+// Faculty (top).
+entity(CX, 75, 220, 80, ['Faculty']);
+flow(CX - 40, 115, CX - 40, TOP);
+flow(CX + 40, TOP, CX + 40, 115);
+lines(CX - 55, 180, ['Login and profile changes', 'Reviews: score, verdict, comments', 'Notifications marked as read'], 'end');
+lines(CX + 55, 180, ["Papers to review, with ESPA's evaluation", 'Notifications'], 'start');
+
+// Admin (bottom).
+entity(CX, 925, 220, 80, ['Admin']);
+flow(CX - 40, 885, CX - 40, BOTTOM);
+flow(CX + 40, BOTTOM, CX + 40, 885);
+lines(CX - 55, 800, ['Login and profile changes', 'Account details', 'Past research (CSV file)'], 'end', true);
+lines(CX + 55, 800, ['Overview and account list', 'All proposals and evaluations', 'Past research list'], 'start', true);
+</script>

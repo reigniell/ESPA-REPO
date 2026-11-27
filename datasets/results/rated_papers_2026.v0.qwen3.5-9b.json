@@ -1,0 +1,44 @@
+{
+ "2026-CS-01": {
+  "score": 72,
+  "verdict": "Disapproved",
+  "seconds": 160,
+  "model": "qwen3.5:9b"
+ },
+ "2026-CS-03": {
+  "score": 68,
+  "verdict": "Disapproved",
+  "seconds": 44,
+  "model": "qwen3.5:9b"
+ },
+ "2026-CS-05": {
+  "score": 62,
+  "verdict": "Disapproved",
+  "seconds": 38,
+  "model": "qwen3.5:9b"
+ },
+ "2026-IT-01": {
+  "score": 72,
+  "verdict": "Disapproved",
+  "seconds": 51,
+  "model": "qwen3.5:9b"
+ },
+ "2026-IT-02": {
+  "score": 72,
+  "verdict": "Disapproved",
+  "seconds": 39,
+  "model": "qwen3.5:9b"
+ },
+ "2026-IT-03": {
+  "score": 72,
+  "verdict": "Disapproved",
+  "seconds": 54,
+  "model": "qwen3.5:9b"
+ },
+ "2026-IT-04": {
+  "score": 72,
+  "verdict": "Disapproved",
+  "seconds": 55,
+  "model": "qwen3.5:9b"
+ }
+}

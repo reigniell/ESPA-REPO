@@ -1,0 +1,5 @@
+Tue Oct 27 04:27:13 AM UTC 2026
+Tesla T4
+ollama version is 0.40.11
+v22.23.4
+0c5ab5d Run the Chapter 4 trials on Colab and draw the figures

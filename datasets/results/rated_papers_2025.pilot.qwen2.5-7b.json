@@ -1,0 +1,102 @@
+{
+ "2025-CS-08 vs 2025-CS-10": {
+  "stronger": "A",
+  "reasons": "Paper A focuses on a more complex and broader topic related to academic program evaluation, which is highly relevant to the field of computer studies. It leverages advanced machine learning techniques to address a critical issue in curriculum development and aligns with national educational standards. The proposed system is expected to provide actionable insights for continuous improvement, making it highly relevant and impactful. In contrast, Paper B, while addressing a practical agricultural issue, is more limited in scope and impact. It uses machine learning for disease detection in a specific crop, which, while valuable, does not have the same broad applicability or alignment with national educational policies. Additionally, Paper A's technical description and proposed methodology are more detailed and comprehensive, making it stronger in terms of feasibility and RRL/System. ",
+  "seconds": 299
+ },
+ "2025-CS-10 vs 2025-CS-08": {
+  "stronger": "A",
+  "reasons": "Paper A focuses on a specific, practical application in agriculture, addressing the critical issue of early disease detection in pineapple crops, which is highly relevant to the local agricultural context. The technical description is detailed and grounded in existing research, making the proposed system feasible and useful for farmers. Paper B, while important for higher education, is more abstract and less directly applicable to immediate agricultural needs. It lacks the tangible, real-world impact that Paper A provides.",
+  "seconds": 270
+ },
+ "2025-CS-01 vs 2025-CS-13": {
+  "stronger": "A",
+  "reasons": "Paper A focuses on a novel and innovative approach by integrating deep learning and probabilistic models to detect systemic diseases through fingernail biomarkers, which is a unique and significant contribution to preventive healthcare. In contrast, Paper B addresses a more conventional problem of athlete admission, using machine learning to predict eligibility based on health and injury factors. While important, this topic is less novel and has been explored in various forms before. Paper A's approach is more aligned with cutting-edge technology and has the potential for broader impact in public health. Additionally, Paper A's detailed methodology and conceptual framework provide a clearer path to achieving its objectives, making it more feasible and comprehensive.",
+  "seconds": 199
+ },
+ "2025-CS-13 vs 2025-CS-01": {
+  "stronger": "A",
+  "reasons": "Paper A focuses on a specific and practical problem related to athlete admissions, addressing a clear and relevant issue in the context of Laguna State Polytechnic University. The proposed solution is grounded in a well-defined experimental design and utilizes machine learning techniques that are directly relevant to the problem. The research is aligned with the university's goals of promoting fairness and safety in admissions. In contrast, Paper B, while innovative, deals with a broader and less specific problem, and its application in Sta. Cruz, Laguna, is less clear. The probabilistic detection of systemic diseases using fingernail biomarkers is a valuable but more abstract concept, making it harder to assess its immediate impact and feasibility within the specific context of the university. Additionally, Paper A's use of synthetic data and clear experimental design makes it more feasible to implement and test.",
+  "seconds": 206
+ },
+ "2025-CS-05 vs 2025-CS-23": {
+  "stronger": "A",
+  "reasons": "Paper A focuses on a specific, practical application in sustainable agriculture, addressing a clear and immediate need for farmers in the Philippines. The research is well-aligned with the topic and demonstrates a clear purpose. The technical description is detailed and feasible, with a robust dataset and a structured approach. Paper B, while important, is more theoretical and addresses a broader, less immediate need in ophthalmology. The technical approach is sound but less aligned with a specific, practical application. The dataset and models are complex but the problem statement is less concrete. ",
+  "seconds": 248
+ },
+ "2025-CS-23 vs 2025-CS-05": {
+  "stronger": "A",
+  "reasons": "Paper A focuses on a critical medical issue with significant societal impact, addressing Age-Related Macular Degeneration (AMD), a leading cause of vision loss. The research is highly novel, leveraging advanced AI techniques to predict AMD progression, which is not extensively covered in the literature. The technical approach is well-structured, with a clear methodology and a comparative analysis of different AI models. Paper B, while important, deals with a more niche agricultural issue and lacks the same level of novelty and societal impact. The technical approach is sound but less innovative compared to Paper A.",
+  "seconds": 252
+ },
+ "2025-CS-03 vs 2025-CS-07": {
+  "stronger": "A",
+  "reasons": "Paper A focuses on automating the evaluation of faculty documents using advanced NLP techniques, which is a more novel and complex task compared to the detection of nutrient deficiencies and diseases in tomato crops. The proposed system in Paper A leverages cutting-edge technology like BERT and Transformer models, which are not as extensively used in agriculture-related research. Additionally, Paper A addresses a specific and pressing issue in academic evaluation, which has a direct impact on faculty development and promotion. Paper B, while important, is more incremental in its approach and relies on existing methods like CNNs and traditional ML models, which are already well-established in the field of agriculture. The significance of Paper A is also more aligned with the current need for automation in academic processes, making it more relevant and impactful.",
+  "seconds": 144
+ },
+ "2025-CS-07 vs 2025-CS-03": {
+  "stronger": "A",
+  "reasons": "Paper A addresses a critical issue in agriculture with a clear and well-defined problem statement and objectives. The proposed solution leverages cutting-edge machine learning and deep learning techniques, making the research both novel and relevant. The study aligns with the United Nations' Sustainable Development Goals, adding a broader societal impact. Paper B, while addressing an important issue in academia, is more focused on a specific process and lacks the broader societal impact and alignment with global goals. The technical description and proposed solution in Paper A are more comprehensive and detailed, making it more feasible and impactful.",
+  "seconds": 150
+ },
+ "2025-CS-16 vs 2025-CS-09": {
+  "stronger": "A",
+  "reasons": "Paper A focuses on a critical and immediate healthcare need, specifically the detection and diagnosis of bone fractures in emergency settings. The topic is highly aligned with current medical challenges and has significant potential for improving patient outcomes. The research is novel in its integration of deep learning for severity classification, which is not extensively covered in existing literature. The purpose is clear and directly addresses a gap in the current triage system. The RRL/System section is well-structured, detailing the use of specific CNN architectures and a clear evaluation process. The feasibility is supported by the use of existing datasets and a practical application framework. In contrast, Paper B, while innovative in its use of computer vision for real-time monitoring of chick behavior, is more focused on a broader, less urgent application. The topic, while interesting, does not address a critical immediate need in healthcare or emergency settings. The research is less novel and more of an extension of existing work in poultry farming. The purpose is clear but less aligned with urgent medical needs. The RRL/System section is detailed but less focused on specific technical innovations. The feasibility is supported by the use of existing technologies but lacks the immediate practical application of Paper A.",
+  "seconds": 339
+ },
+ "2025-CS-09 vs 2025-CS-16": {
+  "stronger": "A",
+  "reasons": "Paper A focuses on a novel application of deep learning and computer vision to monitor chick behavior in response to weather changes, which is a unique and timely topic. The research addresses a gap in the literature by integrating weather data with behavioral analysis, providing a comprehensive system for poultry farming. Paper B, while also innovative, is more incremental in its approach, focusing on a well-established problem in medical imaging. The novelty and potential impact of Paper A's topic are higher, making it more compelling. Additionally, Paper A's detailed methodology and clear objectives make it easier to evaluate and implement.",
+  "seconds": 314
+ },
+ "2025-49 vs 2025-CS-14": {
+  "stronger": "A",
+  "reasons": "Paper A addresses a critical and pressing issue in the correctional system, focusing on the health and well-being of persons deprived of liberty. The proposed system, Medicast, is innovative and directly addresses the gaps in health management within correctional facilities. On the other hand, Paper B, while also relevant, is more focused on optimizing a specific agricultural practice. The scope of Paper A is broader and more impactful, addressing a significant public health concern. Additionally, the proposed solution in Paper A, a web-based health profiling and forecasting system, is more aligned with modern technological advancements and has a clear, practical application in a real-world setting.",
+  "seconds": 169
+ },
+ "2025-CS-14 vs 2025-49": {
+  "stronger": "A",
+  "reasons": "Paper A focuses on optimizing hydroponic lettuce cultivation using machine learning, which is a novel and relevant application in agriculture. The study is well-aligned with the topic and has clear, specific objectives. Paper B, on the other hand, addresses a critical health issue in correctional facilities, which is significant but lacks detailed technical descriptions and clear objectives. The proposed system, MEDICAST, is promising but lacks depth in its technical approach and problem statement.",
+  "seconds": 160
+ },
+ "2025-CS-08 vs 2025-49": {
+  "stronger": "A",
+  "reasons": "Paper A presents a well-defined and relevant problem in the context of evaluating academic programs, leveraging machine learning to provide actionable insights. The technical description is detailed and aligns closely with the stated objectives, making the research proposal strong and feasible. Paper B, while addressing a critical issue in prison health management, lacks a clear problem statement and objectives. The technical approach is also less detailed and more focused on the process rather than the specific outcomes. The alignment with the stated goals and the feasibility of the proposed system are less evident in Paper B.",
+  "seconds": 104
+ },
+ "2025-49 vs 2025-CS-08": {
+  "stronger": "A",
+  "reasons": "Paper A addresses a critical and pressing issue in the prison healthcare system, offering a tangible solution with clear benefits for both prisoners and healthcare personnel. The problem is well-defined, and the proposed system, Medicast, is innovative and directly addresses the gaps in the current system. Paper B, while important, focuses on a more academic and less urgent issue, with a broader scope that may not have as immediate an impact. The technical description and proposed methodology in Paper A are more detailed and aligned with the specific problem, making it more feasible and relevant.",
+  "seconds": 153
+ },
+ "2025-CS-08 vs 2025-CS-16": {
+  "stronger": "A",
+  "reasons": "Paper A focuses on a more complex and integrated problem, involving the evaluation of an academic program's effectiveness using machine learning. This aligns closely with the practical needs of higher education institutions and addresses a significant gap in traditional evaluation methods. Paper B, while important, is more narrowly focused on a specific medical application. The integration of multiple objectives and the broader impact on curriculum improvement in Paper A make it more novel and aligned with the stated criteria. Additionally, Paper A provides a clearer and more comprehensive framework for addressing the problem, making it more feasible and significant.",
+  "seconds": 249
+ },
+ "2025-CS-16 vs 2025-CS-08": {
+  "stronger": "A",
+  "reasons": "Paper A focuses on a specific and critical medical application (bone fracture detection and severity diagnosis), which has direct and immediate clinical relevance. The proposed system addresses a clear gap in the literature by integrating fracture detection and severity diagnosis within a single deep learning framework, directly supporting triage decision-making. In contrast, Paper B, while valuable, is more general and addresses a broader, less urgent issue of academic program evaluation. The technical approach in Paper A is more advanced, involving deep learning and multiple CNN architectures, which is more aligned with the cutting-edge nature of the field. Paper A also provides a more detailed and structured research design, including specific objectives, data preprocessing, and model evaluation, making it more feasible and comprehensive.",
+  "seconds": 207
+ },
+ "2025-CS-01 vs 2025-CS-16": {
+  "stronger": "A",
+  "reasons": "Paper A focuses on a novel approach by integrating deep learning for both fingernail disease classification and probabilistic inference for systemic disease detection, which is a significant contribution to preventive healthcare. Paper B, while also valuable, is more focused on a specific application of deep learning for bone fracture detection and severity classification, which is a well-established problem. The probabilistic inference aspect in Paper A adds a layer of interpretability and clinical value, making it more aligned with the practical needs of preventive healthcare. Additionally, Paper A's broader scope and potential for real-world impact in Sta. Cruz, Laguna, make it more compelling.",
+  "seconds": 225
+ },
+ "2025-CS-16 vs 2025-CS-01": {
+  "stronger": "A",
+  "reasons": "Paper A focuses on a specific and critical medical application (bone fracture detection and triage) in emergency settings, addressing a well-defined and urgent need. The research is highly relevant and has significant potential to improve patient outcomes. In contrast, Paper B, while innovative, addresses a more exploratory and less immediately critical area (systemic disease detection through fingernails). The probabilistic approach in Paper B is interesting but less directly linked to immediate clinical decision-making. Additionally, Paper A provides a clear and structured approach with specific objectives and a well-defined evaluation method, making it more feasible and aligned with practical clinical needs.",
+  "seconds": 148
+ },
+ "2025-CS-03 vs 2025-49": {
+  "stronger": "A",
+  "reasons": "Paper A provides a clear and detailed technical description of the proposed system, including the use of BERT for NLP and a rule-based scoring engine. It also addresses a specific and well-defined problem in the context of faculty evaluation, with a clear statement of objectives and a structured approach. In contrast, Paper B lacks a clear technical description and specific objectives, focusing more on the general issues faced by persons deprived of liberty. While the topic is important, the lack of detail in the technical and methodological sections makes it less compelling in terms of feasibility and alignment with the research question.",
+  "seconds": 92
+ },
+ "2025-49 vs 2025-CS-03": {
+  "stronger": "A",
+  "reasons": "Paper A addresses a critical and global issue in prison health management, which is highly relevant and timely. The proposed system, Medicast, offers a comprehensive solution that integrates health profiling, risk monitoring, and predictive analytics, addressing multiple health-related challenges faced by persons deprived of liberty. In contrast, Paper B focuses on a more specific and localized problem in faculty evaluation, which, while important, is less pressing on a global scale. Paper A's broader impact and the potential to significantly improve the health and well-being of a vulnerable population make it more compelling. Additionally, Paper A provides a detailed technical description and a clear methodology, which enhances its feasibility and practicality.",
+  "seconds": 82
+ }
+}

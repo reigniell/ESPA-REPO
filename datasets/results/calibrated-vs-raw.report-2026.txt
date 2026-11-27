@@ -1,0 +1,75 @@
+
+ESPA vs. the panel — rated_papers_2026, version v0, model qwen3.5:9b
+Papers: 6 with panel scores, 1 Disapproved without a score, 0 not scored by ESPA
+
+Scored papers (n = 6)
+  MAE                14.09  [95% CI 12.57 to 15.47] points
+  Pearson r          0.90  [95% CI 0.16 to 1.00]
+  QWK                0.12  [95% CI 0.00 to 0.22]
+  Baseline MAE       3.06 points (always predicting the panel's mean, 83.8); ESPA must beat this
+
+Verdicts (n = 7)
+  Agreement          14  [95% CI 0 to 43] %
+  By text source     original files (2025-CS-NN): 1 of 7; old workbook sections only (2025-NN): 0 of 0
+  Disapproved papers scored below 75 by ESPA: 1 of 1
+  Pass/fail          ESPA 1 of 7; length only 6 of 7
+  Pass/fail, original files only   ESPA 1 of 7; length only 6 of 7
+                     (length only: pass when the paper is longer than a cutoff fitted on the other papers; ESPA must beat this)
+
+Panelist to panelist (the realistic best; papers with 2+ scores: 6)
+  MAE                2.14 points
+  ICC(1,1)           0.82 (one-way random, absolute agreement, single rater)
+
+Time per paper: 63 s average, 160 s slowest
+
+Per paper (panel average → ESPA):
+  2026-CS-01  83.3 → 72.0
+  2026-CS-03  84.0 → 68.0
+  2026-CS-05  75.0 → 62.0
+  2026-IT-01  87.8 → 72.0
+  2026-IT-02  88.0 → 72.0
+  2026-IT-03  84.4 → 72.0
+  2026-IT-04  Disapproved → 72.0
+
+Version v0 (SPEC "Versions to compare"). With this few papers the intervals are wide; see SPEC "Minimum size".
+(node:6632) ExperimentalWarning: SQLite is an experimental feature and might change at any time
+(Use `node --trace-warnings ...` to show where the warning was created)
+
+==================================================
+
+ESPA vs. the panel — rated_papers_2026, version v0+tobit, model qwen3.5:9b
+Trained calibration: 7 papers leave-one-out (fitted on), the others by the app's line
+Papers: 6 with panel scores, 1 Disapproved without a score, 0 not scored by ESPA
+
+Scored papers (n = 6)
+  MAE                3.84  [95% CI 2.06 to 5.60] points
+  Pearson r          0.87  [95% CI -1.00 to 1.00]
+  QWK                0.69  [95% CI -0.38 to 0.78]
+  Baseline MAE       3.06 points (always predicting the panel's mean, 83.8); ESPA must beat this
+
+Verdicts (n = 7)
+  Agreement          43  [95% CI 14 to 71] %
+  By text source     original files (2025-CS-NN): 3 of 7; old workbook sections only (2025-NN): 0 of 0
+  Disapproved papers scored below 75 by ESPA: 0 of 1
+  Pass/fail          ESPA 5 of 7; length only 6 of 7
+  Pass/fail, original files only   ESPA 5 of 7; length only 6 of 7
+                     (length only: pass when the paper is longer than a cutoff fitted on the other papers; ESPA must beat this)
+
+Panelist to panelist (the realistic best; papers with 2+ scores: 6)
+  MAE                2.14 points
+  ICC(1,1)           0.82 (one-way random, absolute agreement, single rater)
+
+Time per paper: 63 s average, 160 s slowest
+
+Per paper (panel average → ESPA):
+  2026-CS-01  83.3 → 85.0
+  2026-CS-03  84.0 → 78.0
+  2026-CS-05  75.0 → 68.0
+  2026-IT-01  87.8 → 84.0
+  2026-IT-02  88.0 → 84.0
+  2026-IT-03  84.4 → 85.0
+  2026-IT-04  Disapproved → 87.0
+
+Version v0+tobit (SPEC "Versions to compare"). With this few papers the intervals are wide; see SPEC "Minimum size".
+(node:6654) ExperimentalWarning: SQLite is an experimental feature and might change at any time
+(Use `node --trace-warnings ...` to show where the warning was created)

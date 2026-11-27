@@ -1,0 +1,400 @@
+{
+ "perPaper": [
+  {
+   "id": "2025-CS-16",
+   "fold": 1,
+   "panel": 90,
+   "raw": 68,
+   "calibrated": 78,
+   "tuned": null,
+   "baselineScore": 89.7259259259259,
+   "majorityPass": false,
+   "lengthPass": true
+  },
+  {
+   "id": "2025-CS-13",
+   "fold": 1,
+   "panel": null,
+   "raw": 62,
+   "calibrated": 74,
+   "tuned": null,
+   "baselineScore": 89.7259259259259,
+   "majorityPass": false,
+   "lengthPass": false
+  },
+  {
+   "id": "2025-CS-20",
+   "fold": 1,
+   "panel": null,
+   "raw": 62,
+   "calibrated": 74,
+   "tuned": null,
+   "baselineScore": 89.7259259259259,
+   "majorityPass": false,
+   "lengthPass": false
+  },
+  {
+   "id": "2025-CS-17",
+   "fold": 1,
+   "panel": null,
+   "raw": 62,
+   "calibrated": 74,
+   "tuned": null,
+   "baselineScore": 89.7259259259259,
+   "majorityPass": false,
+   "lengthPass": false
+  },
+  {
+   "id": "2026-CS-05",
+   "fold": 1,
+   "panel": 75,
+   "raw": 62,
+   "calibrated": 74,
+   "tuned": null,
+   "baselineScore": 89.7259259259259,
+   "majorityPass": false,
+   "lengthPass": false
+  },
+  {
+   "id": "2025-CS-03",
+   "fold": 2,
+   "panel": 92,
+   "raw": 58,
+   "calibrated": 62,
+   "tuned": null,
+   "baselineScore": 89.14999999999999,
+   "majorityPass": false,
+   "lengthPass": false
+  },
+  {
+   "id": "2025-CS-09",
+   "fold": 2,
+   "panel": null,
+   "raw": 68,
+   "calibrated": 77,
+   "tuned": null,
+   "baselineScore": 89.14999999999999,
+   "majorityPass": false,
+   "lengthPass": true
+  },
+  {
+   "id": "2025-CS-21",
+   "fold": 2,
+   "panel": null,
+   "raw": 62,
+   "calibrated": 68,
+   "tuned": null,
+   "baselineScore": 89.14999999999999,
+   "majorityPass": false,
+   "lengthPass": false
+  },
+  {
+   "id": "2026-CS-03",
+   "fold": 2,
+   "panel": 84,
+   "raw": 68,
+   "calibrated": 77,
+   "tuned": null,
+   "baselineScore": 89.14999999999999,
+   "majorityPass": false,
+   "lengthPass": true
+  },
+  {
+   "id": "2026-CS-01",
+   "fold": 2,
+   "panel": 83.33333333333333,
+   "raw": 72,
+   "calibrated": 83,
+   "tuned": null,
+   "baselineScore": 89.14999999999999,
+   "majorityPass": false,
+   "lengthPass": true
+  },
+  {
+   "id": "2025-CS-08",
+   "fold": 3,
+   "panel": 97.5,
+   "raw": 68,
+   "calibrated": 78,
+   "tuned": null,
+   "baselineScore": 87.44814814814814,
+   "majorityPass": false,
+   "lengthPass": true
+  },
+  {
+   "id": "2025-CS-10",
+   "fold": 3,
+   "panel": null,
+   "raw": 42,
+   "calibrated": 56,
+   "tuned": null,
+   "baselineScore": 87.44814814814814,
+   "majorityPass": false,
+   "lengthPass": true
+  },
+  {
+   "id": "2025-CS-14",
+   "fold": 3,
+   "panel": null,
+   "raw": 68,
+   "calibrated": 78,
+   "tuned": null,
+   "baselineScore": 87.44814814814814,
+   "majorityPass": false,
+   "lengthPass": true
+  },
+  {
+   "id": "2026-IT-02",
+   "fold": 3,
+   "panel": 88,
+   "raw": 72,
+   "calibrated": 82,
+   "tuned": null,
+   "baselineScore": 87.44814814814814,
+   "majorityPass": false,
+   "lengthPass": false
+  },
+  {
+   "id": "2026-IT-04",
+   "fold": 3,
+   "panel": null,
+   "raw": 72,
+   "calibrated": 82,
+   "tuned": null,
+   "baselineScore": 87.44814814814814,
+   "majorityPass": false,
+   "lengthPass": true
+  },
+  {
+   "id": "2025-CS-05",
+   "fold": 4,
+   "panel": 95,
+   "raw": 68,
+   "calibrated": 77,
+   "tuned": null,
+   "baselineScore": 87.74814814814813,
+   "majorityPass": false,
+   "lengthPass": true
+  },
+  {
+   "id": "2025-CS-23",
+   "fold": 4,
+   "panel": null,
+   "raw": 68,
+   "calibrated": 77,
+   "tuned": null,
+   "baselineScore": 87.74814814814813,
+   "majorityPass": false,
+   "lengthPass": true
+  },
+  {
+   "id": "2025-CS-07",
+   "fold": 4,
+   "panel": null,
+   "raw": 62,
+   "calibrated": 73,
+   "tuned": null,
+   "baselineScore": 87.74814814814813,
+   "majorityPass": false,
+   "lengthPass": true
+  },
+  {
+   "id": "2026-IT-01",
+   "fold": 4,
+   "panel": 87.8,
+   "raw": 72,
+   "calibrated": 80,
+   "tuned": null,
+   "baselineScore": 87.74814814814813,
+   "majorityPass": false,
+   "lengthPass": true
+  },
+  {
+   "id": "2025-CS-01",
+   "fold": 5,
+   "panel": 95.5,
+   "raw": 62,
+   "calibrated": 71,
+   "tuned": null,
+   "baselineScore": 88.07037037037036,
+   "majorityPass": false,
+   "lengthPass": false
+  },
+  {
+   "id": "2025-CS-18",
+   "fold": 5,
+   "panel": null,
+   "raw": 62,
+   "calibrated": 71,
+   "tuned": null,
+   "baselineScore": 88.07037037037036,
+   "majorityPass": false,
+   "lengthPass": false
+  },
+  {
+   "id": "2025-CS-06",
+   "fold": 5,
+   "panel": null,
+   "raw": 68,
+   "calibrated": 78,
+   "tuned": null,
+   "baselineScore": 88.07037037037036,
+   "majorityPass": false,
+   "lengthPass": true
+  },
+  {
+   "id": "2026-IT-03",
+   "fold": 5,
+   "panel": 84.4,
+   "raw": 72,
+   "calibrated": 82,
+   "tuned": null,
+   "baselineScore": 88.07037037037036,
+   "majorityPass": false,
+   "lengthPass": false
+  }
+ ],
+ "metrics": {
+  "raw": {
+   "mae": 20.957575757575757,
+   "passFail": {
+    "correct": 12,
+    "n": 23,
+    "ci": [
+     0.3296242986421849,
+     0.7076313046005427
+    ],
+    "table": {
+     "passPass": 0,
+     "passFail": 11,
+     "failPass": 0,
+     "failFail": 12
+    }
+   },
+   "bands": {
+    "agree": 12,
+    "n": 23,
+    "table": {
+     "Approved": {
+      "Approved": 0,
+      "Approved with Revisions": 0,
+      "Disapproved": 7
+     },
+     "Approved with Revisions": {
+      "Approved": 0,
+      "Approved with Revisions": 0,
+      "Disapproved": 4
+     },
+     "Disapproved": {
+      "Approved": 0,
+      "Approved with Revisions": 0,
+      "Disapproved": 12
+     }
+    }
+   },
+   "auc": 0.6893939393939394
+  },
+  "calibrated": {
+   "mae": 11.684848484848485,
+   "passFail": {
+    "correct": 15,
+    "n": 23,
+    "ci": [
+     0.4488997690689164,
+     0.8118894536301776
+    ],
+    "table": {
+     "passPass": 8,
+     "passFail": 3,
+     "failPass": 5,
+     "failFail": 7
+    }
+   },
+   "bands": {
+    "agree": 10,
+    "n": 23,
+    "table": {
+     "Approved": {
+      "Approved": 0,
+      "Approved with Revisions": 5,
+      "Disapproved": 2
+     },
+     "Approved with Revisions": {
+      "Approved": 0,
+      "Approved with Revisions": 3,
+      "Disapproved": 1
+     },
+     "Disapproved": {
+      "Approved": 0,
+      "Approved with Revisions": 5,
+      "Disapproved": 7
+     }
+    }
+   },
+   "auc": 0.6893939393939394
+  },
+  "tuned": {
+   "mae": null,
+   "passFail": {
+    "correct": 0,
+    "n": 0,
+    "ci": [
+     null,
+     null
+    ],
+    "table": {
+     "passPass": 0,
+     "passFail": 0,
+     "failPass": 0,
+     "failFail": 0
+    }
+   },
+   "bands": {
+    "agree": 0,
+    "n": 0,
+    "table": {
+     "Approved": {
+      "Approved": 0,
+      "Approved with Revisions": 0,
+      "Disapproved": 0
+     },
+     "Approved with Revisions": {
+      "Approved": 0,
+      "Approved with Revisions": 0,
+      "Disapproved": 0
+     },
+     "Disapproved": {
+      "Approved": 0,
+      "Approved with Revisions": 0,
+      "Disapproved": 0
+     }
+    }
+   },
+   "auc": null
+  }
+ },
+ "baselines": {
+  "mae": 5.2567340067340105,
+  "majority": 12,
+  "length": 11
+ },
+ "win": {
+  "maeRule": false,
+  "passFailRule": false,
+  "complete": false,
+  "smallerModel": false,
+  "win": false
+ },
+ "verdictField": [],
+ "quotes": {
+  "raw": {
+   "found": 127,
+   "given": 174
+  },
+  "tuned": {
+   "found": 0,
+   "given": 0
+  }
+ },
+ "sameAsSaved": 13
+}

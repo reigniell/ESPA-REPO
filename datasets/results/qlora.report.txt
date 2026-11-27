@@ -1,0 +1,45 @@
+
+Fine-tuned Qwen comparison (SPEC "Fine-tuned Qwen comparison"): 23 papers in 5 folds, each predicted from the other four
+  Raw         MAE  20.96   pass/fail 12 of 23 (Wilson 33% to 71%; passed→pass 0, passed→fail 11, Disapproved→pass 0, Disapproved→fail 12)   bands 12 of 23   AUC 0.69
+  Calibrated  MAE  11.68   pass/fail 15 of 23 (Wilson 45% to 81%; passed→pass 8, passed→fail 3, Disapproved→pass 5, Disapproved→fail 7)   bands 10 of 23   AUC 0.69
+  Fine-tuned  not scored (no fold model)
+  Baselines   MAE   5.26 (mean of the training folds' scored papers)   pass/fail: majority answer 12, paper length 11 of 23
+
+Win rule (all must hold)
+  1. Fine-tuned MAE below the baseline's and the calibrated one's: no
+  2. Fine-tuned pass/fail at least the calibrated one's: no
+  Every paper scored by its fold's model: no (missing or unreadable: 2025-CS-01, 2025-CS-03, 2025-CS-05, 2025-CS-08, 2025-CS-16, 2025-CS-06, 2025-CS-07, 2025-CS-09, 2025-CS-10, 2025-CS-13, 2025-CS-14, 2025-CS-17, 2025-CS-18, 2025-CS-20, 2025-CS-21, 2025-CS-23, 2026-CS-01, 2026-CS-03, 2026-CS-05, 2026-IT-01, 2026-IT-02, 2026-IT-03, 2026-IT-04)
+  Full-size model (9B): yes
+Result: NO WIN: the app is unchanged
+
+Reported only
+  Fine-tuned verdict field: matches its own score's band 0 of 0; matches the panel 0 of 0
+  Quotes found in the paper: raw 127 of 174; fine-tuned 0 of 0
+  Base run's raw score equals the calibration run's saved score: 13 of 23
+
+Per paper (fold: panel → raw, calibrated, fine-tuned):
+  1  2025-CS-16         90.0  →   68   78    –
+  1  2025-CS-13  Disapproved  →   62   74    –
+  1  2025-CS-20  Disapproved  →   62   74    –
+  1  2025-CS-17  Disapproved  →   62   74    –
+  1  2026-CS-05         75.0  →   62   74    –
+  2  2025-CS-03         92.0  →   58   62    –
+  2  2025-CS-09  Disapproved  →   68   77    –
+  2  2025-CS-21  Disapproved  →   62   68    –
+  2  2026-CS-03         84.0  →   68   77    –
+  2  2026-CS-01         83.3  →   72   83    –
+  3  2025-CS-08         97.5  →   68   78    –
+  3  2025-CS-10  Disapproved  →   42   56    –
+  3  2025-CS-14  Disapproved  →   68   78    –
+  3  2026-IT-02         88.0  →   72   82    –
+  3  2026-IT-04  Disapproved  →   72   82    –
+  4  2025-CS-05         95.0  →   68   77    –
+  4  2025-CS-23  Disapproved  →   68   77    –
+  4  2025-CS-07  Disapproved  →   62   73    –
+  4  2026-IT-01         87.8  →   72   80    –
+  5  2025-CS-01         95.5  →   62   71    –
+  5  2025-CS-18  Disapproved  →   62   71    –
+  5  2025-CS-06  Disapproved  →   68   78    –
+  5  2026-IT-03         84.4  →   72   82    –
+
+With 23 papers no difference is statistically significant; report these as descriptive results with their intervals.

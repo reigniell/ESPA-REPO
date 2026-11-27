@@ -1,0 +1,1720 @@
+paper_id,program,year,title,topic,technical_description,problem,objectives,related_work,proposed_solution,beneficiaries,significance,references
+"2026-CS-01","BSCS","2026","VAlumni: Alumni Office System Integrated AI Voice Assistant for Exit Interviews","","B. Technical Description
+Traditionally, big academic institutions like Laguna State Polytechnic University manage exit interviews through two primary methodologies: rigid, paper-based or digital Google Form Surveys, or face-to-face qualitative interviews. Both approaches present severe operational limitations. Static digital surveys suffer from low response rates, lack of descriptive depth, and survey fatigue, leading to superficial or incomplete qualitative text. Conversely, live face-to-face or virtual qualitative interviews yield rich contextual data but require prohibitive administrative hours from a limited pool of Alumni Office personnel. Manual transcription, qualitative coding, and thematic analysis of hundreds of graduating students generate an operational bottleneck that compromises the timely conversion of raw feedback into actionable institutional policy.
+To solve this, the proponents propose developing a web-based conversational AI that will be integrated into the Alumni Office’s Management System. By integrating an automated, AI-driven voice assistant into the centralized Alumni Management System, the university can execute scalable, asynchronous, and conversational exit interviews. To extract specific, actionable institutional insights from casual code-switched spoken dialogue, a Named Entity Recognition (NER) token-classification layer will be developed to isolate localized references, such as academic programs, department names, and campus facilities. The system processes these classification probabilities through a centralized text analytics engine to generate real-time feedback summaries and sentiment indices for administrative decision-making. The predictive accuracy of the feedback classification system will be evaluated using formal data performance metrics including precision, recall, and F1-score.This framework will combine the qualitative depth of a live human interview with the automated collection and structured processing speed of a digital system, ensuring complete data-driven transparency for institutional planning.","Statement of the Problem:
+During the end of each academic cycle, university administrative centers, such as the alumni office, experience severe administrative and analytical bottlenecks. Outgoing student cohorts generate massive volumes of qualitative exit interviews feedback across multiple departments. Currently, institutional offices rely on manual face-to-face exit interviews or rigid, static web forms such as Google Forms to gather graduation insights. These approaches break down when applied to large graduating bodies, or when evaluating informal student responses that contain grammatical variations, local slang, or extensive code-switching.
+Static surveys lack conversational depth and suffer from low response quality due to survey fatigue, completely missing nuanced or overlapping student grievances. On the other hand, manual open-ended processing slows down the extraction of key institutional concerns, delaying the implementation of academic improvements. There is a distinct lack of intelligent, voice-driven semantic systems capable of conducting, transcribing, and categorically triaging student exit text profiles locally.
+To address this operational gap, this study seeks to answer the following research questions:
+1. What acoustic features and token structures are most effective for processing spoken, code-switched (Taglish) student exit responses?
+2. Which machine learning classifier architecture yields the highest F1-score when performing multi-label feedback categorization for institutional evaluation?
+3. How accurately can a Named Entity Recognition (NER) framework extract fine-grained, localized campus entities and academic departments from informal interview transcripts?
+4. What analytical data pipeline is most effective for mapping qualitative multi-label intent probabilities into real-time, actionable administrative report dashboards?","Objectives: General and Specific GeneralSpecific General Objective:
+The objective of the study is to design, develop, and evaluate VAlumni, a web-based conversational AI voice assistant integrated into the Alumni Office Management System, aimed at automating, scaling, and streamlining the student exit interview process while maintaining qualitative depth.
+Specifically, this study aims to achieve the following objectives:
+1. To design, develop, and evaluate a web-based conversational AI voice assistant and seamlessly integrate it into the centralized Alumni Office Management System to enable scalable, asynchronous exit interviews.
+2. To implement a Named Entity Recognition (NER) token-classification layer capable of processing casual, code-switched spoken dialogue to extract and isolate localized references (e.g., academic programs and department names).
+3. To construct a centralized text analytics engine that processes classification probabilities to generate real-time feedback summaries and sentiment indices for institutional decision-making.
+4. To evaluate the predictive accuracy and technical viability of the feedback classification framework using formal data performance metrics, specifically precision, recall, and F1-score.
+5. To mitigate the existing administrative bottlenecks (manual transcription, qualitative coding, and thematic analysis) faced by Alumni Office personnel by converting raw qualitative feedback into structured, actionable institutional policy data in real time.
+Theoretical Framework
+The technical deployment of the system’s backend and artificial intelligence is fundamentally anchored on the principles of Sequence Labeling and Token Classification for Named Entity Recognition (NER), alongside an extended Model-View-Controller (MVC) architectural design pattern.
+To extract institutional data points from unstructured, code-switched exit interviews (e.g., Taglish dialogue), the system applies supervised sequence labeling models. Given an input sequence of tokens representing the transcribed text, $X = (x_1, x_2, \dots, x_n)$, the sequence-labeling algorithm maps each token $x_i$ to a corresponding label $y_i$ within a predefined set of localized entity tags $Y$. This labeling sequence optimizes the conditional joint probability across the entire entity span :
+To compute these values, the underlying model generates contextual vectors for each token using dense layer matrices. For a given hidden state representation $h_i \in \mathbb{R}^d$ corresponding to token $x_i$, the token classification layer calculates probabilities using a softmax transformation :
+Where $W \in \mathbb{R}^{M \times d}$ represents the weight matrix of the classification layer, $b \in \mathbb{R}^M$ is the bias vector, and $M$ signifies the total number of specialized administrative tags (such as B-PROGRAM, I-DEPARTMENT, B-FACILITY). This mathematical structure enables the system to isolate contextual references from natural speech without relying on rigid keyword matches.
+To mitigate the architectural stress of processing continuous voice transactions, the software platform adapts the extended Model-View-Controller (MVC) paradigm. Under this design pattern, the system enforces a strict separation between data persistence, user interaction interfaces, and external AI logic services. By wrapping the text analytics engine and token-classification layers into standalone middleware modules, the core application handles high-volume asynchronous tasks without resource degradation or latency drops.","How did others solve the problem?
+Mongkoljaturong, Mesa, Moodleah(2025) AI-Powered MetaHuman Interviewer: Serious Game for Student Job Interview Skills https://ieeexplore.ieee.org/abstract/document/11275939
+This paper presents the Interactive Interview Assistant Application (IIAA) , a serious game that uses a MetaHuman AI interviewer, a large language model (LLM), and speech-to-text, text-to-speech, and speech-to-animation systems to provide realistic, immersive job interview practice for university graduates. Evaluated with senior students in UX/UI Design, Software Engineering, and Game Development, the system addresses the lack of interactivity in traditional interview preparation methods.
+Garba Sani Lawal(2025) AI-Enhanced Sentiment and Theme Extraction from Exit Interviews for Strategic Workforce Planning https://www.researchgate.net/profile/Lawal-Anand/publication/398815059_AI-Enhanced_Sentiment_and_Theme_Extraction_from_Exit_Interviews_for_Strategic_Workforce_Planning/links/6943df190c98040d481eab51/AI-Enhanced-Sentiment-and-Theme-Extraction-from-Exit-Interviews-for-Strategic-Workforce-Planning.pdf
+This study introduces an AI framework that uses natural language processing and machine learning — combining contextual sentiment analysis with dynamic topic modeling — to extract actionable insights from exit interviews. Unlike traditional manual or rule-based methods, the framework adapts to evolving language and organizational contexts, helping identify emotional patterns, attrition causes, and workforce risks at scale for strategic planning.
+Saniya, Duanaaz, Waghmare, Hada,Dedgaonkar, Sharma (2025) AI-Driven Interview Coach: A Smart Assistant for Personalized Interview Preparation https://ieeexplore.ieee.org/abstract/document/11323825
+This paper presents an AI and NLP-based intelligent interview assessment system that provides real-time candidate evaluation across five dimensions: technical depth, communication ability, clarity, confidence, and relevance. It integrates sentiment analysis, speech recognition, and rule-based expert evaluation, with domain-specific modules for data structures, databases, and core CS topics. Offering HR, technical, and role‑simulation practice modes (live or audio‑upload), the system is built with React.js and browser APIs, delivering feedback in under two seconds and achieving over 85% correlation with human evaluators. Experimental results show improved interview preparation efficiency and skill development for computer science students.","How do you intend to solve the problem?
+To resolve the administrative and analytical bottlenecks of traditional exit interviews, this study proposes the development and implementation of VAlumni, an automated, web-based conversational AI voice assistant seamlessly integrated into the university’s centralized Alumni Office Management System.
+The proposed solution will address the problem through a multi-tiered technical workflow:
+1. Scalable, Asynchronous Voice-Driven Collection
+Instead of relying on rigid digital forms or time-consuming face-to-face interviews, VAlumni will act as an automated interviewer. Graduate students can complete their exit interviews asynchronously via voice assisted chatbot at the office of Alumni Affairs and Placement Services of LSPU-SCC. Crucially, the conversational AI will be designed to process and comprehend casual, code-switched spoken dialogue (e.g., Taglish), ensuring students can express their genuine feedback naturally without linguistic constraints.
+2. Localized Named Entity Recognition (NER)
+To convert raw spoken data into structured information, the system will utilize a specialized NER token-classification layer. This component will be trained to identify and isolate highly localized institutional entities from the conversation, such as:
+• Personal information
+• Course and batch year
+• Specific academic programs
+• Department names
+3. Centralized Text Analytics and Sentiment Engine
+Once the voice data is transcribed and localized entities are extracted, the system will route the data through a centralized text analytics engine. This engine will calculate classification probabilities to automatically generate:
+• Real-time feedback summaries categorizing student feedback.
+• Sentiment indices that track student satisfaction metrics across different departments
+4. Direct Institutional Integration and Evaluation
+The generated insights will be fed directly into the Alumni Office Management System admin dashboard, completely bypassing the manual transcription, coding, and thematic analysis phases that currently stall administrative workflows.
+By combining the qualitative depth of a live human interview with the processing speed of an automated system, VAlumni transforms raw, unstructured student feedback into immediate, data-driven transparency for institutional evaluation.","Target users / Beneficiaries:(Describe each Beneficiary)
+1. Alumni Office Personnel
+As the primary administrative users, the staff of the Alumni Office will be the immediate beneficiaries of this system. VAlumni completely eliminates the tedious, manual ""transcription jail"" they currently face. Instead of spending hundreds of hours reading through rigid forms, manually transcribing audio, or executing thematic coding for graduating cohorts, personnel will have an automated assistant that handles data collection and structures the feedback automatically. This allows them to pivot from clerical data processors to strategic coordinators.
+2. Graduate Students
+The graduating student cohorts serve as the primary end-users of the conversational AI. VAlumni rescue them from the compounding effects of survey fatigue caused by traditional, dry Google Forms. By offering an asynchronous, voice-driven platform, students can complete their exit interview with ease. Furthermore, because the AI is optimized to understand casual, code-switched spoken dialogue (such as Taglish), students can express their genuine experiences, critiques, and sentiments naturally without the friction of formal linguistic constraints.","Significance of study:
+The development of this study will be highly significant in advancing institutional efficiency, improving student feedback mechanisms, and contributing to the localized application of artificial intelligence in educational management. Specifically, this research will be beneficial to the following entities:
+• To the Alumni Office Personnel
+◦ The automation introduced by VAlumni directly alleviates the severe administrative and analytical bottlenecks that occur at the end of each academic cycle. By shifting the burden of transcription, data organization, and thematic classification to the AI system, office personnel are freed from labor-intensive clerical tasks. This allows them to optimize their limited administrative hours and focus on high-value initiatives, such as alumni engagement and career-matching programs.
+• To the Graduating Students and Future Alumni
+◦ This study introduces a more engaging, and frictionless method for students to share their academic journeys. By allowing asynchronous participation and accommodating natural, code-switched spoken dialogue (such as Taglish), the system reduces survey fatigue and lowers psychological barriers to entry. Students are empowered to provide deeper, more honest qualitative feedback, knowing that their voices can be expressed naturally and will be accurately captured.
+• To the Field of Information Technology and Natural Language Processing (NLP)
+◦ This research contributes valuable engineering insights to the deployment of localized AI systems. By successfully implementing a Named Entity Recognition (NER) token-classification layer tailored for an academic environment and capable of processing informal, code-switched dialects, this study expands the practical use cases of NLP within Philippine higher education. It serves as a concrete framework for how specialized machine learning models can be applied to niche, institutional datasets.
+• To Future Researchers
+◦ This study serves as a foundational baseline and reference manual for researchers exploring the intersection of conversational AI, educational technology, and administrative automation. The methodologies, architectural integration strategies, and performance evaluation metrics (precision, recall, and F1-score) documented in this paper can guide future studies aiming to develop similar voice-driven, localized automated systems for institutional auditing or feedback collection.",""
+"2026-CS-03","BSCS","2026","REP Framework: An Explainable Spatio-Temporal Machine Learning and GIS-Based Decision Support System for Forecasting High-Risk Childhood Immunization Areas in Pila, Laguna","","B. Technical Description
+This study will employ an experimental research design to develop and evaluate the REP (Reaching Every Purok) Framework: An Explainable Spatio-Temporal Machine Learning and GIS-Based Decision Support System for Forecasting High-Risk Childhood Immunization Areas in Pila, Laguna. The study aims to experimentally determine the effectiveness of selected machine learning algorithms in forecasting high-risk childhood immunization areas by utilizing historical immunization records integrated with spatial and temporal information. The experiment will compare the predictive performance of different machine learning models to determine the most accurate and interpretable model that can support evidence-based decision-making for local health authorities.
+The study will focus on historical childhood immunization records obtained from the Rural Health Unit (RHU) of Pila, Laguna. These records will include variables such as the child's demographic information, vaccination history, immunization status, dates of vaccine administration, barangay and purok locations, and other relevant attributes required for forecasting childhood immunization risk. Geographical information and temporal variables will also be incorporated to enable spatial and temporal analysis of immunization trends across different puroks within the municipality.
+Prior to model development, the collected dataset will undergo comprehensive data preprocessing to improve data quality and consistency. This process will include data cleaning, handling of missing values, removal of duplicate records, data integration, normalization, spatial encoding, temporal encoding, and feature engineering. These preprocessing procedures are necessary to transform raw immunization records into a structured dataset suitable for machine learning experimentation while minimizing data inconsistencies that may affect model performance.
+The experimental phase of the study will involve the implementation and comparison of multiple machine learning algorithms capable of forecasting childhood immunization risk. Candidate algorithms such as Decision Tree, Random Forest, Extreme Gradient Boosting (XGBoost) will be trained using the same dataset under identical experimental conditions. Their predictive capabilities will be evaluated to determine which algorithm produces the most reliable forecasts for identifying high-risk childhood immunization areas at the purok level.
+The proposed framework emphasizes explainability, Explainable Artificial Intelligence (XAI) techniques will be integrated into the selected predictive model. Methods such as SHAP (SHapley Additive Explanations) or feature importance analysis will be utilized to explain how different variables influence the prediction of immunization risk. This component will enable healthcare workers to understand the reasons behind the model's predictions rather than relying solely on numerical outputs, thereby improving transparency, trust, and decision-making.
+The study will likewise integrate Geographic Information System (GIS) technology to visualize forecasted immunization risks geographically. The GIS component will display predicted high-risk childhood immunization areas through interactive digital maps, allowing healthcare workers to easily identify spatial clusters, compare immunization trends among puroks, and monitor geographical changes over time. The integration of GIS with machine learning predictions is expected to provide a more comprehensive understanding of immunization patterns throughout the municipality.
+The best-performing machine learning model identified during the experiment will be incorporated into the proposed REP Framework, which will be developed as a web-based Decision Support System. The system will provide healthcare workers with interactive dashboards, GIS-based visualization, forecasting reports, explainable prediction results, and analytical summaries that may assist in prioritizing outreach activities, allocating available vaccines, and planning community immunization programs. The developed system is intended to complement the existing Expanded Program on Immunization (EPI) and Reaching Every Infant in Every Barangay (REB) strategy by providing predictive decision support rather than replacing current health policies and procedures.
+The predictive performance of each experimental model will be evaluated using quantitative performance metrics commonly applied in machine learning research, including Accuracy, Precision, Recall, F1-Score, and Area Under the Receiver Operating Characteristic Curve (AUC-ROC). Comparative analysis will be performed to determine whether there are significant differences in predictive performance among the selected algorithms. In addition, the completed system will undergo software quality evaluation based on the ISO/IEC 25010 Software Quality Model to assess its functional suitability, usability, reliability, performance efficiency, and maintainability.
+Ethical considerations will be strictly observed throughout the conduct of the study. The researchers will obtain formal permission from the Rural Health Unit of Pila, Laguna before accessing immunization records. Personal identifiers and confidential information will be removed or anonymized to protect the privacy of children and their families in accordance with the provisions of the Data Privacy Act of 2012 (Republic Act No. 10173). All collected data will be stored securely and will be used exclusively for academic and research purposes. Access to the dataset will be limited only to the authorized members of the research team.
+The study is subject to several limitations. The experimental results will depend on the availability, completeness, consistency, and quality of historical immunization records provided by the Rural Health Unit and the results of taking surveys from different barangays/puroks in Pila. The forecasting capability of the proposed framework may also be influenced by external factors that are not fully represented in the dataset, including vaccine supply limitations, vaccine hesitancy, migration of families, public health emergencies, policy changes, and natural disasters. Consequently, the REP Framework is intended to function as a decision support tool that provides evidence-based forecasts and recommendations to assist healthcare professionals in planning immunization activities and identifying priority areas, while recognizing that final decisions will continue to rely on the expertise and professional judgment of public health authorities.","Statement of the Problem:
+The Department of Health (DOH), through the Expanded Program on Immunization (EPI) and the Reaching Every Infant in Every Barangay (REB) strategy, continuously monitors childhood immunization coverage to ensure that children receive complete and timely vaccinations. These initiatives primarily rely on historical immunization records, manual monitoring, and periodic assessment to identify priority areas requiring intervention. However, when healthcare resources and vaccine supplies are limited, relying solely on retrospective data makes it difficult for local health workers to anticipate which puroks are likely to become high-risk in the future. Consequently, decisions regarding vaccine allocation, outreach activities, and immunization planning may not always be proactive or data-driven.
+Furthermore, existing monitoring practices provide limited support for forecasting future immunization risk and explaining the factors contributing to predicted high-risk areas. Although Geographic Information Systems (GIS) can visualize immunization data, they are not commonly integrated with explainable spatio-temporal machine learning models that can forecast future trends while providing interpretable recommendations for healthcare workers. Addressing these limitations may enhance local decision-making by enabling health authorities to identify priority puroks before immunization coverage declines and to optimize the allocation of available vaccines and healthcare resources.
+Specifically, this study seeks to answer the following research questions:
+1. How can historical childhood immunization records be prepared and integrated with spatial and temporal data for forecasting high-risk childhood immunization areas in Pila, Laguna?
+2. Which machine learning algorithm provides the best predictive performance in forecasting high-risk childhood immunization areas based on historical immunization records and spatio-temporal information?
+3. How can Explainable Artificial Intelligence (XAI) explain the factors influencing the prediction of high-risk childhood immunization areas?
+4. How can Geographic Information System (GIS) be integrated with the selected machine learning model to visualize forecasted high-risk childhood immunization areas?
+5. How can the proposed REP (Reaching Every Purok) Framework assist the Rural Health Unit in prioritizing immunization interventions and optimizing the allocation of available vaccines and healthcare resources?
+6. How acceptable is the developed REP Framework in terms of the ISO/IEC 25010 Software Quality Model, specifically its functional suitability, usability, reliability, performance efficiency, compatibility, security, maintainability, and portability?","Objectives: General and Specific General Objective:
+To develop and experimentally evaluate the REP (Reaching Every Purok) Framework, an Explainable Spatio-Temporal Machine Learning and GIS-Based Decision Support System for forecasting high-risk childhood immunization areas in Pila, Laguna, in order to support proactive immunization planning, evidence-based vaccine allocation, and local public health decision-making.
+Specifically, it aims to:
+1. To collect, preprocess, and integrate historical childhood immunization records with spatial and temporal data obtained from the Rural Health Unit of Pila, Laguna, to create a dataset suitable for machine learning experimentation.
+2. To identify the significant factors associated with high-risk childhood immunization areas using historical immunization, demographic, geographic, and temporal information.
+3. To develop and experimentally compare selected Spatio-Temporal Machine Learning algorithms in forecasting high-risk childhood immunization areas and determine the model with the best predictive performance.
+4. To integrate Explainable Artificial Intelligence (XAI) into the selected machine learning model to provide transparent explanations of the factors influencing the prediction of high-risk childhood immunization areas.
+5. To develop a Geographic Information System (GIS)-based visualization module that maps and monitors forecasted high-risk puroks to support spatial analysis and community-level immunization monitoring.
+6. To design and develop the REP Framework as a web-based Decision Support System that assists healthcare workers in prioritizing high-risk puroks, planning catch-up immunization activities, and optimizing the allocation of available vaccines and healthcare resources.
+7. To evaluate the predictive performance of the developed machine learning models using appropriate evaluation metrics such as Accuracy, Precision, Recall, F1-Score, and Area Under the Receiver Operating Characteristic Curve (AUC-ROC).
+8. To evaluate the quality and acceptability of the developed REP Framework using the ISO/IEC 25010 Software Quality Model in terms of functional suitability, performance efficiency, compatibility, usability, reliability, security, maintainability, and portability.","How did others solve the problem?
+Machine Learning & Predictive Analytics in Childhood Immunization
+1. This study evaluated seven supervised machine learning classification algorithms, including Decision Trees, Random Forest, and XGBoost, to predict zero-dose children using historical health and demographic datasets in resource-limited settings. By analyzing data features such as maternal education, socioeconomic status, and healthcare proximity, the research demonstrated that the Random Forest classifier emerged as the top-performing model, achieving an Accuracy of 0.95, Precision of 0.94, and an AUC-ROC score of 0.99. The findings emphasize that predictive algorithms can significantly outperform traditional retrospective reporting when identifying vulnerable, unvaccinated cohorts before they fall through the cracks of public health tracking systems.
+2. The researchers leveraged ten machine learning models to forecast parental vaccine hesitancy based on a combination of behavioral, attitudinal, and demographic features. By utilizing preprocessed clinical survey data and advanced feature engineering, the study demonstrated that Logistic Regression with Bagging and tree-based ensembles could anticipate immunization drop-out rates with an accuracy exceeding 97% on cross-validation sets. The study highlights the critical role of integrating community-level surveys into predictive systems to address behavioral resistance and plan targeted communication campaigns.
+3. The REB strategy was introduced to strengthen immunization services by identifying high-risk barangays and puroks, conducting immunization card checks, monitoring vaccine coverage, and planning catch-up immunization activities. Although the strategy improves local immunization monitoring, it remains dependent on manual analysis and does not utilize predictive analytics for forecasting future immunization risks.
+4. The WHO introduced the Immunization Agenda 2030 framework, which promotes data-driven immunization planning, digital health technologies, and equitable vaccine delivery. The framework emphasizes strengthening health information systems and using digital innovations to improve vaccination coverage but does not prescribe specific machine learning models for local immunization forecasting.
+5. Rao and colleagues applied machine learning algorithms to predict childhood vaccination completion using demographic and healthcare variables. Their findings showed that Random Forest and Gradient Boosting produced higher predictive accuracy than traditional statistical methods. However, the study focused on predicting individual vaccination outcomes rather than identifying spatially distributed high-risk communities.
+Spatio-Temporal Modeling & GIS in Public Health
+6. This scoping review maps subnational immunization coverage inequalities in developing environments, analyzing a wide array of spatial analysis methods. It underscores that while traditional spatial analysis tools like model-based geostatistics successfully uncover hidden pockets of under-immunization, the integration of newer machine learning methods offers substantial predictive gains over static mapping techniques. The authors advocate for combining geographic parameters with predictive analytics to create dynamic public health monitoring systems.
+7. This study analyzed the combination of real-time geospatial visualizations and predictive mapping to eliminate ""immunization deserts"" in vulnerable territories. The authors noted that translating raw machine learning forecasts into actionable localized maps allows mobile healthcare teams to optimize resource deployment and tailor microplanning strategies. The research proves that the synthesis of GIS and machine learning shifts immunization strategies from reactive crisis management to proactive community outreach.
+8. The authors introduced a prior knowledge-enhanced spatio-temporal framework that maps complex interregional relationships and temporal shifts to forecast public health risks. The system uses spatial adjacency matrices and temporal feature encoding to deal with weak signals in smaller community populations, ensuring stable predictions over multi-horizon periods. The results indicate that accounting for both geographic proximity and time-series patterns prevents spatial smoothing errors and yields highly granular forecasting accuracy.
+9. This localized Philippine study utilized GIS tools and Local Indicators of Spatial Association (LISA) to detect hot-spots and cold-spots of routine child vaccinations in municipal environments. The paper advocates for the systematic integration of administrative barangay data to build predictive community dashboards, revealing how socio-economic boundaries align with immunization drops. The authors emphasize that local government units require highly visual, geographically indexed tools to effectively deploy limited health resources.
+Explainable AI (XAI) & Interpretability in Health Informatics
+10. This comprehensive systematic review details the ongoing transition from ""black-box"" systems to transparent models within clinical and public health informatics. The study confirms that SHAP (Shapley Additive Explanations) is used in over 54% of diagnostic and risk-prediction XAI implementations because it provides local, mathematically sound explanations that build clinician trust. The paper outlines how explainability bridges the gap between complex algorithmic outputs and the operational confidence required by healthcare professionals.
+11. This paper details the architectural design and deployment of a web application called CovidXAI, which couples tree-based algorithms like XGBoost and Random Forest with SHAP explanations to prioritize vaccine distribution groups based on user attributes. The developed platform successfully bridges complex backend predictive processing with an intuitive frontend dashboard that translates feature weights into plain language. The framework demonstrates how interactive decision support systems can democratize access to machine learning insights for non-technical health workers.
+12. This paper applied SHAP analysis to look at how feature importances drift over specific time horizons in longitudinal health databases. It proved that Explainable AI could successfully separate temporary acute triggers from structural, long-term risks, allowing decision-makers to understand the root causes of changing risk profiles over time. The study highlights that temporal interpretability is vital for ensuring that predictive models remain accurate and reliable as public health conditions evolve.
+Decision Support Systems (DSS)
+13. The authors created a GIS-integrated Decision Support System (DSS) designed to manage vaccine deployment and logistics during supply constraints. The system outperformed standard population-proportionate allocation models by directing doses straight to highly vulnerable geographic sub-units identified through predictive simulation and spatial analytics. The research concludes that data-driven allocation frameworks significantly minimize vaccine wastage and increase equity in resource-constrained public health environments.
+14. This study examined a digital interface designed to track Expanded Programme on Immunization (EPI) guidelines and schedule age-appropriate vaccines in low- and middle-income settings. The platform was evaluated on its capacity to minimize missed opportunities for vaccination (MOVs) by providing clear, forward-looking alerts and automated risk summaries to rural health units. The mixed-methods evaluation showed high adoption rates among local health staff, proving that digital tools can seamlessly integrate with existing administrative structures.
+Software Quality Assessment Using ISO/IEC 25010
+15. Hussain and Mkpojiogu (2015) evaluated the quality-in-use of the e-Ebola Awareness System, an online health awareness portal, using the ISO/IEC 25010 software quality model. The study recognized the increasing dependence of users on web-based health information and emphasized the importance of ensuring that online health systems satisfy user expectations. The researchers assessed the system using the quality-in-use characteristics of ISO/IEC 25010, including effectiveness, efficiency, satisfaction, freedom from risk, and context coverage. The findings showed that while the e-Ebola Awareness System effectively disseminated health information, several quality issues affecting user experience were identified, indicating the need for further improvements. The study concluded that ISO/IEC 25010 provides a comprehensive framework for evaluating healthcare software from the users' perspective and can guide developers in improving system quality. This study is relevant to the present research because it supports the use of the ISO/IEC 25010 standard in evaluating the proposed REP Framework, particularly in determining whether the developed decision support system satisfies software quality requirements for healthcare professionals.
+16. Barletta et al. (2023) proposed a healthcare application evaluation framework that combines the Analytic Hierarchy Process (AHP) with the ISO/IEC 25010 quality-in-use model to assess the quality of clinical chatbot systems. The researchers developed quantitative measures for each ISO/IEC 25010 quality characteristic and applied the framework to compare two versions of a clinical chatbot used in healthcare services. Their evaluation demonstrated that integrating ISO/IEC 25010 with AHP provides a structured and objective approach to measuring software quality by considering effectiveness, efficiency, satisfaction, freedom from risk, and context coverage. The study highlighted that healthcare applications should not only function correctly but also provide a high-quality user experience that supports clinical decision-making. The findings suggest that standardized software quality evaluation improves the reliability and usability of healthcare systems before deployment. This literature supports the present study because the proposed REP Framework is likewise intended for healthcare professionals and will undergo software quality evaluation using the ISO/IEC 25010 model to ensure that the developed decision support system is functional, usable, reliable, and suitable for supporting childhood immunization planning.","How do you intend to solve the problem?
+The proposed study intends to address the identified problems by developing the REP (Reaching Every Purok) Framework, an Explainable Spatio-Temporal Machine Learning and GIS-Based Decision Support System that enhances the existing Department of Health (DOH) Expanded Program on Immunization (EPI) and Reaching Every Infant in Every Barangay (REB) strategy. While the current REB strategy effectively identifies priority areas through household mapping, Target Client Lists (TCLs), immunization monitoring, and catch-up vaccination activities, it primarily relies on historical records, manual data analysis, and periodic reporting. Consequently, healthcare workers may find it difficult to anticipate future high-risk immunization areas, particularly when vaccine supplies, manpower, and outreach resources are limited.
+Figure 1. REP Framework Architecture
+To overcome these limitations, the proposed REP Framework will integrate historical childhood immunization records from the Rural Health Unit (RHU), survey data collected from barangays, and spatial information such as barangay and purok locations into a centralized database. The collected data will undergo preprocessing, feature engineering, and spatio-temporal encoding to generate a structured dataset suitable for machine learning experimentation. Multiple predictive algorithms, including Decision Tree, Random Forest, and Extreme Gradient Boosting (XGBoost), will be trained and experimentally evaluated to identify the model that provides the most accurate forecasting of high-risk childhood immunization areas.
+Figure 2. AI Analytics Pipeline
+Unlike conventional monitoring systems that only describe current immunization coverage, the proposed framework will incorporate Explainable Artificial Intelligence (XAI) techniques, such as SHAP or feature importance analysis, to explain the factors influencing each prediction. This enables healthcare workers to understand why a particular purok is classified as high-risk, thereby increasing transparency, trust, and confidence in the recommendations generated by the system.
+Figure 3. Public Health Decision Cycle
+The framework will further integrate Geographic Information System (GIS) technology to visualize forecasted immunization risks through interactive digital maps. The GIS module will display the geographical distribution of predicted high-risk puroks, allowing health personnel to identify spatial clusters, monitor immunization trends over time, and prioritize communities requiring immediate intervention. This visualization supports evidence-based planning for outreach activities, catch-up immunization campaigns, and vaccine distribution.
+Figure 4. Explainable AI Framework
+Finally, the developed REP Framework will function as a web-based Decision Support System that complements, rather than replaces, the existing REB strategy. By providing predictive analytics, explainable machine learning outputs, GIS-based visualization, and data-driven recommendations, the framework will assist healthcare workers in proactively identifying high-risk areas, optimizing limited vaccine supplies, improving the allocation of healthcare resources, and strengthening childhood immunization planning throughout Pila, Laguna. Through this approach, the study aims to contribute a practical and innovative Computer Science solution that supports the municipality's efforts to achieve higher immunization coverage and reduce the number of children at risk of vaccine-preventable diseases.
+Figure 5. Conceptual Framework
+Figure 6. illustrates the Input–Process–Output (IPO) Model of the proposed REP Framework: An Explainable Spatio-Temporal Machine Learning and GIS-Based Decision Support System for Forecasting High-Risk Childhood Immunization Areas in Pila, Laguna. The framework begins with the collection of RHU immunization records, household survey data, geo-spatial information, and external or contextual data as the primary inputs. These datasets are then integrated and preprocessed through data cleaning, validation, and feature engineering before being analyzed using Spatio-Temporal Machine Learning to identify patterns and forecast high-risk childhood immunization areas. To ensure transparency and improve user trust, the framework incorporates Explainable Artificial Intelligence (XAI) to provide interpretable prediction results, followed by risk level classification based on the model's outputs. The processed information is then presented through GIS risk maps, prediction explanations, decision support recommendations, and comprehensive reports to assist healthcare workers in planning targeted interventions, catch-up immunization activities, and resource allocation. Furthermore, the framework incorporates a feedback loop wherein updated immunization records and intervention outcomes are continuously integrated into the system, enabling periodic model retraining and improving forecasting accuracy over time while strengthening the implementation of the Department of Health's Expanded Program on Immunization (EPI) and Reaching Every Barangay (REB) strategy.","Target users / Beneficiaries:(Describe each Beneficiary)
+The proposed REP Framework is designed to bridge the gap between advanced spatial-temporal machine learning and grassroots public health operations. The target users and beneficiaries of this system are categorized into direct system users and indirect beneficiaries
+1. Rural Health Unit (RHU) Personnel: As the primary operator of the web-based Decision Support System (DSS), RHU personnel including the Municipal Health Officer (MHO), public health nurses, midwives, and immunization program coordinators will directly interact with the system's dashboard. The REP Framework will assist them in generating machine learning-driven risk forecasts, interpreting spatial-temporal patterns via the GIS module, and explaining predictions through the Explainable AI (XAI) interface. This empowers them to transition from reactive monitoring to proactive, evidence-based planning for vaccine allocation, staffing, and catch-up campaigns.
+2. Barangay Health Workers (BHWs): BHWs serve as the frontline executioners of the DOH's Reaching Every Infant in Every Barangay strategy. Although they may not manage the backend machine learning pipeline, they will directly utilize the exported GIS-based risk maps, prioritized Purok lists, and forecasting reports generated by the system. This allows them to systematically prioritize household mapping, focus their physical visits on flagged high-risk clusters, and update Target Client Lists (TCLs) with optimal efficiency.
+3. Local Government Unit (LGU) of Pila, Laguna: Local policymakers, budget administrators, and the Municipal Health Office will benefit from the high-level insights generated by the system. By leveraging structured risk forecasting and spatial data, the LGU can make informed decisions regarding local healthcare budgets, vaccine procurement, and the strategic deployment of mobile health clinics.
+4. Children and Parents/Guardians in Pila, Laguna: The primary ultimate beneficiaries of the system are the eligible pediatric population and their families. By optimizing local vaccination delivery, minimizing vaccine stockouts, and proactively deploying localized outreach activities to high-risk puroks, the system directly supports the goal of increasing the number of Fully Immunized Children (FIC) and protecting the youth from vaccine-preventable outbreaks.
+5. Department of Health (DOH): At a macro level, the DOH benefits from this study as a validated proof-of-concept. The REP Framework demonstrates how modern computer science methodologies, specifically XAI and spatial-temporal modeling can be integrated into national programs like the Expanded Program on Immunization (EPI) to modernize grassroots public health informatics in municipal settings.","Significance of study: The development of the REP (Reaching Every Purok) Framework offers valuable contributions across theoretical, technological, and practical domains. By integrating Explainable Spatio-Temporal Machine Learning, Geographic Information Systems (GIS), and Decision Support Systems (DSS), this study bridges the gap between complex computational models and grassroots public health workflows.
+The specific significance of this study is outlined below:
+1. To the Field of Computer Science and Information Technology
+This research contributes to the growing body of literature on applied Artificial Intelligence (AI) and spatial data science in public health. While traditional machine learning models often operate as ""black boxes"" that hide their decision-making logic, this study implements Explainable AI (XAI) techniques (such as SHAP) within a spatio-temporal dataset. By doing so, it provides a practical methodology for translating complex, non-linear algorithmic features into human-interpretable explanations. Additionally, it demonstrates a scalable architecture for combining predictive modeling with GIS visualization within a unified, web-based Decision Support System.
+2. To Rural Health Unit (RHU) Personnel of Pila, Laguna
+As the primary users of the system, RHU personnel, including the Municipal Health Officer, nurses, midwives, and immunization program coordinators, will gain a powerful tool that shifts their operations from reactive monitoring to proactive planning. Instead of manually parsing historical logs to identify where coverage has already dropped, the system provides them with predictive risk maps and automated forecasts. This allows health staff to anticipate future high-risk areas, prepare clinical workflows in advance, and verify the reasoning behind each prediction using the XAI interface.
+3. To Barangay Health Workers (BHWs)
+Frontline Health workers rely heavily on localized, manual tracking to implement the DOH's Reaching Every Infant in Every Barangay (REB) strategy. This study provides BHWs with micro-level spatial visualizations of predicted high-risk puroks. Armed with targeted, geographic priority lists rather than broad municipal data, BHWs can optimize their physical resources. They can systematically prioritize household mapping, focus their home visits on high-risk clusters, and manage their Target Client Lists (TCLs) with greater precision and efficiency.
+4. To the Local Government Unit (LGU) of Pila, Laguna
+For municipal administrators, municipal planners, and local policymakers, the REP Framework serves as an evidence-based tool for administrative planning. The generated risk forecasts and spatial-temporal trend analyses provide objective data to justify local healthcare budget allocations, coordinate vaccine procurement, deploy mobile health personnel, and schedule targeted immunization outreach caravans. It establishes a data-driven foundation for drafting municipal health ordinances and policies.
+5. To Parents, Guardians, and Children in Pila, Laguna
+The ultimate beneficiaries of this research are the eligible pediatric population and their families. By helping local health units optimize vaccine logistics and proactively target high-risk areas, the framework directly supports a more reliable and timely supply of routine childhood vaccines. This minimizes missed vaccination opportunities, reduces the risk of vaccine-preventable localized outbreaks, increases the rate of Fully Immunized Children (FIC), and fosters a healthier, more resilient community.
+6. To the Department of Health (DOH)
+At a broader administrative level, this study serves as a validated proof-of-concept showing how national public health frameworks can be modernized at the grassroots level. The REP Framework demonstrates how the DOH's existing Expanded Program on Immunization (EPI) and REB strategies can be computationally enhanced. It provides a blueprint for integrating predictive analytics into municipal health informatics, showing how government health monitoring can move beyond descriptive, historical reporting.
+7. To Future Researchers
+This study establishes a reference architecture for researchers exploring the intersection of machine learning, geospatial analysis, and healthcare informatics. The methodologies detailed in this paper,specifically concerning data preprocessing, spatio-temporal feature engineering at a sub-barangay (purok) scale, and the integration of explainability layers can be adapted, replicated, or scaled to model other infectious diseases or health indicators in similar rural or municipal settings.",""
+"2026-CS-05","BSCS","2026","Weapon and Knife Detection in Public Surveillance Using YOLOv8","","B. Introduction
+Computer vision, a rapidly advancing field within artificial intelligence (AI), focuses on enabling
+machines to interpret and understand visual information from the world, much like the human visual
+system. By leveraging deep learning algorithms and large datasets, computer vision systems can
+analyze images and videos to detect, classify, and track objects in real time. This technology has
+transformed a wide range of domains, including healthcare, autonomous vehicles, industrial
+automation, and public safety. Among these, one of the most critical and socially impactful
+applications lies in public surveillance and security monitoring, where the goal is to detect and
+respond to potential threats before they escalate into dangerous situations.
+In many urban areas today, closed-circuit television (CCTV) cameras are extensively deployed for
+public safety monitoring. However, the effectiveness of these surveillance systems still largely depends
+on human operators, who must continuously observe multiple screens to identify suspicious activities
+or objects. This manual process is not only time-consuming but also prone to fatigue, inattention, and
+human error — particularly when monitoring large areas or extended video footage. As a result,
+potentially life-threatening incidents, such as the appearance of weapons in public spaces, can go
+unnoticed until it is too late.
+The increasing frequency of crimes involving bladed weapons and firearms in crowded areas such as
+schools, transportation terminals, and shopping centers highlights the urgent need for an intelligent,
+automated detection system. With advancements in deep learning-based object detection models, it is
+now possible to enhance the capabilities of traditional surveillance systems by integrating AI-driven
+vision models that can instantly identify threats. Among these models, YOLO (You Only Look Once)
+stands out as one of the most efficient and accurate frameworks for real-time object detection. Its latest
+version, YOLOv8, offers superior accuracy, speed, and adaptability for diverse visual environments,
+making it an ideal choice for security-related applications.
+This project, “Weapon and Knife Detection in Public Surveillance Using YOLOv8,” aims to
+leverage the power of computer vision and deep learning to develop a real-time system capable of
+detecting weapons, particularly knives, in surveillance footage. By automating the recognition process,
+the proposed system seeks to enhance situational awareness, minimize human error, and assist law
+enforcement authorities in responding to potential threats swiftly.
+The relevance of this research lies not only in improving technological innovation but also in
+promoting public safety and community resilience. The implementation of an AI-assisted surveillance
+model could significantly reduce response times during critical incidents and serve as a proactive tool
+for preventing violent crimes. Ultimately, this project contributes to the broader vision of smart
+surveillance systems that use AI to create safer public spaces through real-time monitoring and
+automated threat detection.","Statement of the Problem:
+1. Public safety remains a major concern in crowded areas such as malls, schools, terminals, and
+other public spaces, where violent incidents can occur unexpectedly. Although CCTV cameras
+are widely used to monitor these places, current surveillance systems still rely heavily on
+human operators who manually observe multiple screens for long periods. This manual process
+often leads to fatigue, slow response time, and overlooked threats. As crimes involving
+concealed or visible weapons become more frequent, there is a critical need for an intelligent,
+automated system that can detect weapons in real time and promptly alert authorities. With
+advancements in computer vision and deep learning models like YOLOv8, it is now possible to
+enhance public surveillance through automated weapon detection — reducing human error and
+improving safety.
+1. This study seeks to address the following questions:
+2. How can computer vision and deep learning techniques be applied to automatically detect
+weapons, such as knives, in public surveillance footage?
+3. What specific features and training datasets are needed to improve the accuracy and reliability
+of the YOLOv8 detection model?
+4. How effective is the YOLOv8 model in identifying weapons under varying conditions, such as
+lighting, crowd density, and camera angle?
+5. In what ways can the integration of YOLOv8 into existing surveillance systems assist
+authorities in responding more quickly to potential threats?
+6. What challenges or limitations might arise during the deployment of an AI-based weapon
+detection system in real-world environments, and how can these be mitigated?","Objectives:
+General
+and
+Specific
+General
+Objective:
+The main objective of this project is to develop an intelligent computer vision system capable
+of detecting weapons, particularly knives, in real-time surveillance footage using the YOLOv8
+deep learning model. The system aims to enhance public safety by automating the process of
+threat detection, thereby assisting law enforcement and security personnel in responding to
+potential dangers more effectively and efficiently.
+Specifically, it aims to:
+●
+To collect and preprocess weapon detection datasets from publicly available sources such as
+Kaggle and GitHub.
+●
+To train and fine-tune the YOLOv8 model for accurate detection of knives and similar
+weapons in various environments.
+To evaluate the model’s performance using standard metrics such as precision, recall, F1score, and mean Average Precision (mAP).
+To design and integrate a real-time video surveillance interface capable of displaying live
+detection outputs and alerts.
+To analyze the system’s performance under different conditions (e.g., lighting, crowd density,
+occlusion) and identify potential improvements for real-world deployment.
+●
+●
+●","Background and Literature Review
+In recent years, computer vision and deep learning have become central technologies in advancing
+intelligent surveillance systems. These technologies enable machines to interpret visual data, recognize
+objects, and make decisions based on what they ""see."" With the increasing demand for public safety and
+security, researchers have explored how artificial intelligence (AI) can assist human operators in
+identifying potential threats, particularly those involving weapons. Traditional CCTV surveillance
+systems rely heavily on continuous human monitoring, which is both time-consuming and prone to error.
+As a result, many incidents go unnoticed or are detected too late to prevent harm. This has motivated the
+integration of AI-based models into surveillance systems to enhance real-time threat detection
+capabilities.
+Early works in this field often utilized classical computer vision techniques, such as edge detection,
+feature extraction, and contour analysis. However, these traditional methods struggled to handle complex
+and dynamic scenes, especially in crowded or low-light environments. The emergence of deep learningbased object detection models, such as Faster R-CNN, Single Shot Detector (SSD), and You Only
+Look Once (YOLO), marked a significant improvement in accuracy and efficiency. Among these, the
+YOLO family of models has gained widespread recognition for its real-time performance and
+adaptability to various visual detection tasks.
+Studies such as Gun Detection Using YOLOv5 (Kaggle, 2023) demonstrated the capability of YOLObased models to accurately identify firearms in surveillance footage. Similarly, Knife Detection in
+Surveillance Footage (GitHub, 2022) applied YOLOv5 for bladed weapon recognition and achieved
+notable results in controlled environments. Despite these successes, several limitations remain. Most
+existing systems experience false positives when objects share visual similarities with weapons or when
+lighting and camera angles vary significantly. Moreover, performance often degrades in real-world
+settings involving occlusions, overlapping objects, and fluctuating environmental conditions.
+To address these challenges, newer and more advanced versions of YOLO have been introduced.
+YOLOv8, developed by Ultralytics, represents the latest generation of the YOLO architecture, offering
+superior speed, higher accuracy, and more efficient model scaling. Its enhanced backbone network,
+anchor-free detection mechanism, and better training optimization make it particularly suitable for realtime security applications. Recent research indicates that YOLOv8 can outperform earlier versions like
+YOLOv5 in detecting small and complex objects under variable lighting and motion conditions.
+The proposed project builds upon these advancements by fine-tuning YOLOv8 for the specific purpose
+of detecting knives and other weapons in public surveillance footage. By leveraging transfer learning
+on curated weapon detection datasets, the system aims to reduce false detections and improve recognition
+accuracy across diverse scenarios. Furthermore, the integration of this model into a live surveillance
+framework allows for immediate alert generation upon weapon detection — a feature that can
+significantly enhance emergency response times and potentially prevent violent incidents.
+Overall, this study contributes to the growing field of AI-driven security systems, bridging the gap
+between academic research and practical implementation. Through the use of state-of-the-art deep
+learning models and real-time monitoring capabilities, this project seeks to advance public safety
+technology and support smarter, faster, and more reliable surveillance systems.","Methodology
+Algorithm / Approach:
+YOLOv8 object detection model trained to identify knives and similar weapons in images or
+videos.
+Tools and Technologies:
+Python, OpenCV, Ultralytics YOLOv8, TensorFlow or PyTorch, and Jupyter Notebook.
+Dataset:
+“Weapons Detection Dataset” (available on GitHub and Kaggle), consisting of labeled images
+of knives, guns, and other weapons.
+Steps:
+1.
+2.
+3.
+4.
+Collect and preprocess weapon detection datasets.
+Train YOLOv8 using transfer learning techniques.
+Test and evaluate model accuracy using mAP (mean Average Precision).
+Integrate the trained model with a video surveillance interface for real-time detection.
+Project Scope
+This project focuses exclusively on detecting handheld weapons such as knives in video surveillance.
+It will not include weapon classification beyond object recognition (e.g., distinguishing specific
+weapon types or identifying user intent).
+The system will operate on pre-recorded or live CCTV footage in controlled environments and may
+have limited accuracy under extreme occlusion or poor image qualit
+Phase
+1
+2
+3
+4
+Description
+Dataset collection and
+preprocessing
+YOLOv8 model training and
+validation
+Real time detection
+Integration
+Testing, evaluation, and
+documentation
+Duration
+Week 1
+Week 2
+Week 3
+Week 4
+Expected Outcomes
+The primary expected outcome of this project is the successful development of an intelligent
+weapon and knife detection system that utilizes the YOLOv8 deep learning model to
+identify potential threats in real-time video surveillance. The system is anticipated to
+accurately detect knives and similar weapons within live or recorded CCTV footage and
+generate automated alerts for security personnel. This implementation will demonstrate how
+artificial intelligence and computer vision can enhance existing public surveillance systems by
+reducing human error and improving response time during critical situations.
+The project also aims to produce a trained YOLOv8 model that has been fine-tuned using
+publicly available datasets containing diverse images of weapons under varying lighting,
+angle, and environmental conditions. Through rigorous testing and evaluation, the model is
+expected to achieve high precision, recall, and F1-score metrics, demonstrating its
+capability to identify weapons with minimal false positives and false negatives. Furthermore,
+the system will include a user-friendly interface that can process live video feeds and display
+detection results in real time, providing an accessible tool for integration into existing security
+infrastructures.
+In addition, this study will contribute documentation and analysis detailing the system’s
+architecture, training process, evaluation results, and potential areas for improvement. These
+outputs will serve as a foundation for future research in computer vision–based public safety
+systems, especially those focused on weapon detection and behavior recognition.
+Success will be measured through several key performance indicators (KPIs):
+•
+•
+•
+•
+Detection Accuracy: The model’s ability to correctly identify weapons in surveillance
+footage.
+Precision and Recall Rates: To evaluate the reliability of detections and the rate of
+false alarms.
+Processing Speed: The capability of the system to perform detections in real time
+without significant lag.
+System Robustness: The performance consistency under different environmental
+conditions such as lighting variations, crowd density, and camera angles.
+Ultimately, a successful implementation will demonstrate that the proposed system can
+function as an effective AI-assisted surveillance tool, capable of supporting human operators
+in identifying potential threats promptly and accurately. This will validate the potential of
+YOLOv8-based detection models in enhancing public security and contribute valuable insights
+to the field of intelligent video analytics.
+Feasibility and Risks
+Risks:
+•
+•
+Limited dataset diversity may reduce performance in real-world conditions.
+Hardware limitations could affect real-time inference speed.
+Mitigation Strategies:
+•
+•
+Apply transfer learning with large-scale weapon detection datasets.
+Use lightweight YOLOv8 variants (YOLOv8-nano or YOLOv8-small) to optimize for
+speed and hardware efficiency.
+Resources Required
+Hardware:
+•
+Laptop/PC with NVIDIA CUDA-enabled GPU.
+Software:
+•
+•
+•
+•
+Python 3.10
+OpenCV
+Ultralytics YOLOv8
+TensorFlow or PyTorch
+Datasets:
+•
+Public “Weapons Detection Dataset” from Kaggle or GitHub.
+Other Resources:
+•
+CCTV video samples for testing and validation.","","","References
+•
+•
+•
+Ultralytics. (2023). YOLOv8 Documentation. Retrieved from https://docs.ultralytics.com
+Kaggle. (2023). Weapons Detection Dataset. Retrieved from https://www.kaggle.com
+GitHub Repository. (2022). Knife Detection Using YOLOv5. Retrieved from https://github.com"
+"2026-IT-01","BSIT","2026","Development of a Web and Mobile Geographic Information System for Livestock Health Surveillance and Supply Management in Magdalena","","Introduction Magdalena, Laguna is a fourth-class municipality composed of twenty-four barangays, with agriculture serving as one of the primary sources of livelihood among its residents. Livestock raising, particularly swine and poultry production, plays an important role in supporting local food supply and sustaining the economic activities of many households within the municipality. However, despite the importance of the livestock sector, agricultural management practices in the municipality still rely heavily on manual documentation, fragmented reporting systems, and traditional monitoring procedures. These practices make livestock monitoring, disease surveillance, and supply management inefficient and difficult for the Municipal Agriculture Office (MAO) to manage effectively.
+In recent years, livestock diseases such as African Swine Fever (ASF) have caused significant challenges in the Philippine livestock industry, particularly among small-scale and backyard raisers. ASF outbreaks have resulted in major economic losses, reduced livestock production, disruptions in meat supply chains, and increased concerns regarding food security in various municipalities and provinces, including areas near Laguna. The rapid spread of livestock diseases highlights the need for efficient monitoring systems capable of supporting early detection, rapid reporting, and immediate response from local agricultural authorities.
+Currently, the Municipal Agriculture Office of Magdalena lacks a centralized digital platform that can efficiently integrate livestock records, disease monitoring, geographic visualization, and supply management into a single system. Most livestock-related records are manually processed or stored separately using paper-based documents and spreadsheets, resulting in delayed reporting, inconsistent data management, and difficulty in identifying disease-prone areas. Furthermore, agricultural personnel assigned to remote barangays often experience difficulties in submitting real-time field reports due to unstable internet connectivity and the absence of mobile reporting tools with offline capabilities.
+The advancement of web, mobile, and Geographic Information System (GIS) technologies provides opportunities to modernize agricultural monitoring and improve local government operations. GIS technology enables spatial visualization and geographic analysis through interactive maps, geotagging, and heatmap representations, allowing authorities to identify disease hotspots, monitor livestock distribution, and support data-driven decision-making. Meanwhile, mobile technologies with offline synchronization features can improve field data collection by allowing agricultural personnel to record livestock information even in areas with limited internet access.
+In response to these challenges, this study proposes the development of a Web and Mobile Geographic Information System (GIS) for Livestock Health Surveillance and Supply Monitoring in Magdalena, Laguna. The proposed system aims to provide centralized livestock monitoring, geotagged disease reporting, inventory and supply management, heatmap visualization, and offline-capable mobile data collection. Through the integration of GIS, web, and mobile technologies, the study seeks to improve livestock surveillance operations, enhance agricultural decision-making, and support the modernization of livestock management services within the municipality.","Statement of the Problem The Municipal Agriculture Office (MAO) of Magdalena, Laguna currently relies on manual and fragmented methods in managing livestock records, disease reports, and supply monitoring. Agricultural personnel often use paper-based documentation and isolated spreadsheets, making data retrieval, updating, and monitoring time-consuming and prone to inconsistencies.
+Because of the absence of a centralized Geographic Information System (GIS), the municipality experiences difficulty in identifying livestock disease hotspots, monitoring animal population distribution, and tracking supply-demand conditions across barangays. During disease outbreaks such as African Swine Fever (ASF), delayed reporting and lack of spatial visualization may hinder rapid response and preventive action. ASF outbreaks in Laguna and nearby municipalities demonstrate the need for stronger livestock surveillance and biosecurity monitoring systems at the local government level.
+Additionally, field personnel assigned in geographically distant or low-connectivity barangays encounter challenges in submitting real-time livestock data to the Municipal Agriculture Office. The absence of offline-capable digital tools further contributes to delayed information processing and inefficient monitoring operations.
+Hence, this study seeks to develop a Web and Mobile Geographic Information System (GIS) for Livestock Health Surveillance and Supply Management in Magdalena, Laguna to provide centralized livestock monitoring, geospatial disease tracking, offline mobile reporting, and supply management support for the municipality.","Objective of the Study The study aims to develop, test, and evaluate a Web and Mobile Geographic Information System (GIS) with heatmap visualization and decision-support features for livestock health surveillance and supply management in Magdalena, Laguna. The proposed system generally aims to assist the Municipal Agriculture Office (MAO), agricultural personnel, and livestock stakeholders in monitoring livestock conditions, tracking disease occurrences, and managing livestock inventory and supply distribution more efficiently through web and mobile platforms.
+Specifically, this study aims to:
+1. design and develop a Web and Mobile GIS-based system for livestock health surveillance and supply management to improve data monitoring, reporting, and management efficiency in Magdalena, Laguna;
+2. to test the functionalities of the developed system based on the major features of the developed system:
+a. Livestock Health Monitoring and Tracking
+b. Livestock Inventory and Supply Monitoring
+c. Spatiotemporal Disease Mapping and Heatmap Visualization
+d. Offline-Capable Mobile Data Collection and Web Synchronization
+e. Report Generation and Centralized Data Management
+f. Community Reporting and Emergency Alert System
+g. Targeted Announcement and Advisory Broadcasting
+3. to evaluate the acceptability and usability of the developed system among intended users in terms of:
+a. System Quality
+b. Perceived Ease of Use
+c. Attitude Toward Using
+d. Behavioral Intention to Use
+e. User Experience
+Scope and Limitation This study focuses on the development, testing, and evaluation of a Web and Mobile Geographic Information System (GIS) for Livestock Health Surveillance and Supply Management in Magdalena, Laguna. The system is intended to assist the Municipal Agriculture Office (MAO) in monitoring livestock conditions, tracking disease occurrences, managing livestock inventory, and visualizing geographic data through GIS-based mapping and heatmap visualization. The study covers the system development process, functionality testing, and user acceptability evaluation among intended users such as agricultural personnel and livestock inspectors.
+The study specifically covers the following:
+• The development of a web-based dashboard and mobile application for livestock health surveillance and supply management in Magdalena, Laguna.
+• The implementation of livestock health monitoring and disease reporting features, which specifically digitize the data logging for Veterinary Consultations, Deworming, and Clinical Treatments. The system will record patient history, reported symptoms, field/farm visitation logs, and administered veterinary medicines to track health trends across different barangays.
+• The management of localized livestock inventory and market supply baselines. This includes digitizing Slaughterhouse Inspection Logs (Ante-Mortem and Post-Mortem) from the local abattoir to dynamically update living livestock headcounts and record meat supply data, while flagging any condemned carcasses showing signs of communicable diseases for immediate geographic mapping.
+• The integration of Geographic Information System (GIS) features such as interactive mapping, geotagging, and heatmap visualization for identifying livestock disease hotspots and monitoring affected areas.
+• The implementation of offline-capable mobile data collection allowing field personnel to record and store data in areas with limited internet connectivity and synchronize records once connectivity becomes available.
+• The generation of centralized reports and analytics to support data-driven decision-making for the Municipal Agriculture Office (MAO).
+• The implementation of Role-Based Access Control (RBAC) to manage user access and protect administrative and livestock-related records.
+• The conduct of system testing and user acceptability evaluation among selected agricultural personnel, livestock inspectors, and intended users within Magdalena, Laguna.
+• The digitization of field data collection for Farm Technical Assistance visits allows agricultural technologists to utilize the offline-capable mobile application to log livestock population updates, structural biosecurity statuses, and agronomic observations directly from remote farms.
+The study is limited to the following conditions:
+• The system will only cover livestock monitoring and surveillance activities within the municipality of Magdalena, Laguna, and will not include neighboring municipalities or provincial-wide operations.
+• The study will primarily focus on livestock such as swine and poultry and may not comprehensively include all animal categories managed by the municipality.
+• The system will not provide automated veterinary diagnosis, medical treatment recommendations, or prescription services, as animal health assessment will remain under the responsibility of licensed veterinarians and agricultural officers.
+• The system will not include online payment processing, e-commerce transactions, or livestock trading functionalities.
+• The accuracy of disease mapping and reports will depend on the correctness and completeness of the data submitted by authorized users and field personnel.
+• Real-time synchronization and web-based functionalities may be affected by unstable internet connectivity in remote barangays.
+• The study will only evaluate the system based on functionality, usability, and user acceptability during the research period and will not cover long-term deployment or maintenance after implementation.
+• Advanced predictive analytics, artificial intelligence, and machine learning-based forecasting are not included in the current version of the system and may be considered for future enhancement.
+• The system will only record the veterinary health inspection data required prior to animal transit; it will not handle the legal issuance, digital signing, or payment collection for official Regulatory Shipping Permits or printed Veterinary Health Certificates.
+• The system focuses strictly on health surveillance and overall supply inventory; it does not include administrative modules for managing the Animal Dispersal Program's beneficiary contracts, waitlists, or the tracking of physical 'payback' offspring distribution.
+• While the system monitors disease occurrences, it excludes the processing of Philippine Crop Insurance Corporation (PCIC) applications, ear-tag identification databases, and the legal filing or compensation processing of 'Notice of Loss' claims.","Review of Literatures and Related Systems The researchers collected information that is greatly related to the study. These related studies and literature are compiled in this section as a basis for the development of the system. Related studies and projects are listed below in thematic order.
+Theme 1: Geographic Information Systems (GIS) in Agricultural and Livestock Monitoring
+Geographic Information Systems (GIS) have become essential tools in agricultural management and livestock disease surveillance because of their ability to collect, manage, analyze, and visualize geographically referenced data. GIS technologies allow agricultural agencies and local government units to monitor livestock populations, identify disease hotspots, and support data-driven decision-making through spatial analysis and interactive mapping.
+According to Gordon et al. (2022), spatiotemporal analysis plays an important role in monitoring and controlling livestock diseases because it enables authorities to analyze disease occurrences based on geographic location and time intervals. Through GIS-based visualization and mapping, agricultural and veterinary personnel can identify high-risk areas, monitor the spread of outbreaks, and implement preventive interventions more efficiently. The study emphasized that spatial analysis improves disease surveillance capabilities and supports faster outbreak response.
+Similarly, GIS technologies support centralized agricultural monitoring by integrating geographic visualization with data management systems. Interactive maps, geotagging, and heatmap representations allow authorities to monitor livestock distribution and identify outbreak concentrations within specific locations. These functionalities are important for local government operations because they improve monitoring accuracy and simplify data interpretation.
+Several studies also highlighted the effectiveness of GIS-based systems in improving operational efficiency and resource allocation in agricultural environments. GIS technologies have been used in environmental monitoring, agricultural planning, and public health surveillance because of their capability to organize and visualize large amounts of geographic information. In livestock management, GIS can help agricultural offices identify affected barangays, monitor livestock populations, and improve disease response planning.
+In the context of Magdalena, Laguna, the integration of GIS technology can strengthen livestock surveillance operations by providing spatial visualization and centralized geographic monitoring tools. The reviewed literature demonstrates that GIS-based systems are effective in supporting agricultural management and disease monitoring activities.
+The reviewed studies demonstrate that GIS technologies significantly improve livestock monitoring, disease surveillance, and geographic analysis through spatial visualization and mapping functionalities. However, most existing studies focus on large-scale agricultural implementations and lack localized systems specifically designed for municipal-level livestock surveillance in rural areas. This gap highlights the need for a localized Web and Mobile GIS that can support livestock monitoring, disease mapping, and supply management operations within the Municipality of Magdalena, Laguna.
+Theme 2: Livestock Health Surveillance and Disease Monitoring Systems
+Livestock diseases continue to threaten agricultural sustainability, food security, and the economic stability of farming communities. Disease outbreaks such as African Swine Fever (ASF) have caused significant losses in livestock production and disrupted supply chains in several regions of the Philippines. As a result, modern livestock management increasingly relies on digital technologies to improve disease monitoring, reporting, and biosecurity implementation.
+According to Adeyeye et al. (2025), modern livestock management systems utilize digital technologies to improve productivity, monitoring efficiency, and biosecurity operations within livestock industries. The study emphasized that digital monitoring systems enable faster data collection, centralized information management, and improved analysis compared to traditional paper-based monitoring methods. The researchers also highlighted the importance of integrating information systems into livestock management to support timely decision-making and disease prevention.
+Traditional livestock monitoring practices often rely on manual documentation and delayed communication between field personnel and administrative offices. These practices may result in inconsistent records, delayed outbreak detection, and inefficient monitoring operations. Digital livestock surveillance systems address these issues by centralizing livestock information and enabling faster reporting and data sharing.
+Gordon et al. (2022) further explained that disease surveillance systems incorporating spatial and temporal analysis provide more effective outbreak monitoring because they allow authorities to visualize disease movement and identify emerging hotspots. Through centralized disease surveillance systems, agricultural authorities can conduct faster preventive actions and improve outbreak response strategies.
+In addition, wearable biosensor technologies and digital livestock monitoring devices are increasingly being explored in livestock management systems. Lee and Seo (2021) discussed the use of wireless biosensor technologies for monitoring cattle health conditions, emphasizing that digital monitoring technologies improve livestock observation and disease detection. Although the proposed study does not include wearable technologies, the research demonstrates the growing importance of technology-driven livestock monitoring systems.
+The reviewed literature supports the development of a centralized livestock surveillance system capable of improving disease reporting, monitoring efficiency, and outbreak management. Through digital monitoring and centralized reporting, local agricultural offices can improve operational efficiency and strengthen biosecurity management.
+The reviewed studies show that digital livestock surveillance systems improve disease reporting, centralized monitoring, and outbreak response efficiency. Existing systems emphasize the importance of centralized databases, digital reporting, and disease tracking technologies in agricultural management. However, many existing livestock monitoring systems focus primarily on disease reporting and lack integrated GIS visualization, mobile synchronization, and localized municipal implementation. These research gaps support the development of the proposed Web and Mobile GIS for Livestock Health Surveillance and Supply Monitoring in Magdalena, Laguna.
+Theme 3: Offline-Capable Mobile Data Collection and Synchronization
+Mobile applications with offline data collection capabilities have become important tools in field-based operations where internet connectivity is unstable or unavailable. In agricultural environments and remote locations, offline-capable mobile systems allow personnel to continue collecting and storing data even without internet access. Once connectivity becomes available, stored records can be synchronized with centralized databases.
+According to Reichold et al. (2021), offline electronic data collection systems improve operational efficiency and data reliability by enabling users to record information locally on mobile devices during field operations. The study emphasized that offline-capable applications reduce interruptions caused by unstable internet connectivity and support continuous data collection in geographically distant areas.
+Similarly, Nandyal et al. (2021) explained that synchronization frameworks are important in maintaining data consistency between mobile and centralized systems. Synchronization technologies allow multiple devices to upload and consolidate records into centralized databases while minimizing the risks of data duplication and information loss. These technologies are particularly useful in monitoring systems that require real-time or field-based reporting.
+Offline-capable mobile systems are highly beneficial in local government operations and agricultural monitoring because many rural areas experience inconsistent internet connectivity. Through offline data collection and delayed synchronization, field personnel can continue monitoring activities and submit reports once connectivity becomes available.
+In the Municipality of Magdalena, Laguna, agricultural inspectors assigned to geographically distant barangays may encounter internet connectivity limitations during field operations. The integration of offline-capable mobile reporting and synchronization features can improve data collection efficiency and ensure continuous livestock monitoring activities.
+The reviewed studies demonstrate that offline-capable mobile systems improve field data collection, operational continuity, and synchronization efficiency in environments with unstable internet connectivity. Existing research supports the importance of synchronization mechanisms and mobile reporting technologies in geographically distributed operations. However, limited studies focus on integrating offline-capable mobile reporting with GIS-based livestock surveillance systems at the municipal level. This research gap strengthens the relevance of the proposed system for Magdalena, Laguna.
+Theme 4: Centralized Information Systems for Local Government Operations
+Local government units increasingly adopt centralized information systems to improve administrative efficiency, data management, and service delivery. Centralized systems reduce dependence on fragmented manual records by integrating multiple operational processes into a unified digital platform. Through centralized databases and dashboards, government personnel can access updated information more efficiently and support data-driven decision-making.
+Studies on digital governance systems emphasize that centralized information systems improve information accessibility, reduce data inconsistencies, and support faster report generation for administrative operations. Centralized systems also improve communication between departments and reduce delays associated with manual processing.
+In agricultural management, centralized systems improve livestock inventory monitoring, disease reporting, and data consolidation by allowing authorized users to access and manage records through a single platform. Through centralized dashboards and analytics, agricultural personnel can monitor livestock trends, identify operational concerns, and support planning activities more effectively.
+The implementation of Role-Based Access Control (RBAC) is also important in centralized systems because it helps protect sensitive records and restrict system access based on user responsibilities. RBAC improves system security and ensures that only authorized users can manage administrative and livestock-related information.
+The proposed Web and Mobile GIS align with these technological developments by integrating centralized livestock monitoring, GIS visualization, mobile reporting, and data management functionalities into a unified system. The system aims to support the modernization of agricultural operations and improve livestock surveillance activities within the Municipality of Magdalena, Laguna.
+The reviewed literature demonstrates that centralized information systems improve operational efficiency, record management, and decision-making processes within local government operations. Existing systems support centralized reporting and administrative monitoring but often lack integrated GIS visualization and offline mobile reporting capabilities for livestock surveillance. These limitations support the need for the proposed Web and Mobile GIS that combines centralized monitoring, geographic visualization, and mobile synchronization within a single platform.
+Theme 5: System Usability, User Experience, and Technology Acceptance
+System usability and user acceptance are important factors in determining the successful implementation of information systems, particularly in government and agricultural operations where users rely on digital platforms for monitoring and reporting activities. Aside from technical functionalities, systems must also be easy to understand, operate, and integrate into users’ daily tasks. Because of this, usability evaluation and technology acceptance assessment are commonly included in information system development.
+According to Latif et al. (2025), the Technology Acceptance Model (TAM) is widely used in evaluating user acceptance of digital systems. The study emphasized that perceived ease of use, system quality, and behavioral intention significantly influence users’ willingness to adopt and continuously use information systems. Systems that are user-friendly and efficient are more likely to achieve successful implementation within organizations.
+Similarly, studies on web and mobile information systems highlighted that user experience and system usability contribute to user satisfaction and operational efficiency. Ofori et al. (2023) explained that perceived ease of use and user satisfaction positively influence users’ intention to continue using information systems. Evaluating user acceptance also helps determine whether users can effectively maximize system functionalities for monitoring, reporting, and decision-making activities.
+In the context of the proposed Web and Mobile GIS for Livestock Health Surveillance and Supply Management, usability and technology acceptance evaluation are important in determining whether intended users can efficiently operate and utilize the system within municipal agricultural operations. Evaluating system quality, perceived ease of use, attitude toward using, behavioral intention to use, and user experience can help measure the overall acceptability of the developed system.
+The reviewed literature demonstrates that usability, user experience, and technology acceptance significantly influence the successful implementation of information systems. However, limited studies focus on evaluating user acceptance within localized GIS-based livestock monitoring systems designed for municipal agricultural operations. This research gap supports the relevance of evaluating the acceptability and usability of the proposed system for Magdalena, Laguna.
+Theme 6: Community Reporting and Emergency Alert Systems in Livestock Surveillance
+The integration of community reporting mechanisms and automated emergency alert systems has emerged as a vital component in modernizing agricultural surveillance and disaster mitigation frameworks. Digital communication channels allow local government units and agricultural offices to establish participatory networks that decentralize data collection, transforming ordinary livestock raisers from passive observers into active participants in biosecurity defense. These systems bridge the information gap between rural communities and centralized agricultural authorities, fostering a cooperative environment that enhances the overall sensitivity of monitoring operations.
+According to McGowan et al. (2022), community based surveillance networks serve as crucial mechanisms for early outbreak identification because of their ability to leverage the observant capacity of local community members to gather and share information about infectious threats. By integrating localized observations into formal agricultural frameworks, digital reporting tools establish participatory communication paths that increase the overall sensitivity of disease surveillance operations. The study emphasized that early reporting from the ground level is highly critical in managing highly contagious livestock diseases before they escalate into widespread epidemics.
+Similarly, the application of geoinformation technologies combined with smartphone applications allows for the deployment of decision support systems capable of sending real time alerts directly to livestock owners. Panda et al. (2024) highlighted that these instantaneous notification capabilities empower local farmers to execute immediate containment measures, safeguarding nearby holdings from rapid disease transmission. Through automated alert dissemination based on threat thresholds, agricultural authorities can push localized warnings and biosecurity advisories directly to affected zones, significantly reducing the transmission velocity of livestock infections. Furthermore, empirical evaluations by Beyene et al. (2018) demonstrated that transitioning from traditional paper based reporting to smartphone surveillance systems dramatically increases data completeness and reporting speed, directly counteracting data transmission delays typical of rural agricultural settings.
+In the context of Magdalena, Laguna, the implementation of a community reporting and emergency alert system can significantly optimize how the Municipal Agriculture Office interacts with local backyard raisers. By providing farmers with a direct digital line to report suspected disease incidents and a localized alert system to receive immediate biosecurity warnings, the municipality can transform its reactive disease management approach into a proactive and preventative containment strategy.
+The reviewed studies demonstrate that community based digital reporting and emergency alert systems are highly effective in reducing information delays, maximizing field data accuracy, and accelerating institutional response times during agricultural crises. However, most existing applications are implemented as broad national programs or generalized disaster warning tools that lack a tight integration with municipal level livestock supply tracking and localized geographic mapping. This gap highlights the need for a localized Web and Mobile GIS that seamlessly combines community reporting modules and emergency alert functionalities with geographic information system capabilities tailored specifically for the livestock sector of Magdalena, Laguna.
+Theme 7: Targeted Announcement and Advisory Broadcasting in Agricultural Extension
+The modernization of agricultural advisory systems through digital broadcasting has transformed how public offices disseminate critical information to rural farming communities. Traditional approaches to agricultural extension often rely on mass media or generalized print materials, which fail to address the specific, localized needs of different farming sectors. Through targeted digital broadcasting, local agricultural authorities can segment their communications, ensuring that biosecurity updates, technical guides, and administrative notices are sent exclusively to the specific geographical zones or stakeholder groups that require them.
+According to a global assessment by the Food and Agriculture Organization (FAO, 2023), digital extension and advisory services utilize interactive messaging and specialized application platforms to connect dispersed smallholder populations with highly actionable multimedia content. The deployment of these digital channels facilitates immediate information exchange, minimizes the cost of traditional extension delivery, and addresses the systemic resource constraints faced by public agricultural agencies. By leveraging digital tools, local agricultural offices can transition from passive information providers into dynamic operations capable of sending critical notices based on immediate field demands (FAO, 2023).
+The operational efficacy of utilizing mobile infrastructure for targeted biosecurity communication is further validated by experimental research in livestock management. A randomized controlled study by PMC (2021) demonstrated that utilizing mobile voice and messaging channels to deliver targeted biosecurity protocols to smallholder pig farmers resulted in a substantial and immediate increase in disease management knowledge. The study emphasized that mobile based advisory delivery functions as an efficient mechanism for reinforcing biosecurity awareness, proving highly flexible and resource saving for both agricultural extension officers and local livestock raisers during disease containment operations.
+Furthermore, empirical findings from digital extension implementations within Southeast Asia, including the Philippines, highlight that the perceived usefulness and ease of access of digital communication platforms significantly drive their adoption among rural farmers (Taylor & Francis, 2024). Digital extension services allow farmers to access science based information directly through mobile interfaces, bridging the gap between centralized institutional knowledge and day to day farming practices. By formatting advisories into clear digital broadcasts, local government units can effectively influence protective behaviors among farmers, encouraging the rapid adoption of preventive measures when animal health threats are detected in specific localities (Taylor & Francis, 2024).
+In the context of Magdalena, Laguna, a targeted announcement and advisory broadcasting module enables the Municipal Agriculture Office to move away from uncoordinated public posts and manual notices. The office can instantly broadcast location specific quarantine guidelines, vaccination schedules, and biosecurity protocols directly to the mobile devices of swine or poultry raisers within affected barangays. This ensures that critical instructions reach the intended audience immediately, preventing information overload in unaffected areas while maximizing the speed of community containment.
+The reviewed literature establishes that targeted digital broadcasting and mobile advisory systems are critical instruments for improving knowledge retention, reducing operational communication costs, and accelerating compliance with agricultural directives. However, existing digital extension systems are frequently designed as generic countrywide information repositories or agricultural market platforms that operate independently from localized municipal livestock tracking databases. This gap emphasizes the necessity of developing a localized Web and Mobile GIS that integrates targeted announcement modules directly with real time livestock inventory and spatial disease mapping tools for the specific operational context of Magdalena, Laguna.","Conceptual Framework
+Figure 1. Conceptual Framework of Web and Mobile Geographic Information System for Livestock Health Surveillance and Supply Management in Magdalena
+The conceptual framework of the study illustrates how the research will be conducted. The framework reflects the research objectives and activities to be conducted
+SWOT ANALYSIS
+Strengths Weaknesses
+Opportunities Threats • Centralizes livestock records, disease reports, and supply monitoring into a single digital platform.
+• Integrates web, mobile, and GIS technologies for efficient livestock monitoring and geographic visualization.
+• Provides geotagging and heatmap visualization for identifying livestock disease hotspots and affected areas.
+• Supports offline-capable mobile data collection for field personnel assigned in low-connectivity areas.
+• Improves reporting efficiency and supports data-driven decision-making through centralized dashboards and analytics.
+• Initial migration of manual records into a digital database may require significant time and validation.
+• Real-time synchronization and web functionalities depend on internet connectivity, which may be unstable in remote barangays.
+• Agricultural personnel and users accustomed to manual processes may require training and technical assistance.
+• System maintenance and technical support may require additional resources from the Municipal Agriculture Office (MAO).
+• The accuracy of reports and analytics depends on the correctness and completeness of submitted data.
+• Supports the digital transformation initiatives of local government units and agricultural offices.
+• Can improve livestock disease surveillance and biosecurity management within the municipality.
+• Provides opportunities for future enhancement through integration of predictive analytics, artificial intelligence, and machine learning technologies.
+• May serve as a model for other municipalities seeking localized GIS-based agricultural monitoring systems.
+• The project may qualify for government-supported digitalization and agricultural modernization programs.
+• Cybersecurity risks and unauthorized access may threaten sensitive livestock and administrative records.
+• Resistance to technology adoption among some livestock raisers and personnel may affect system implementation.
+• Changes in local government administration or funding priorities may affect long-term sustainability of the system.
+• Technical failures, server downtime, or data loss may disrupt monitoring operations if backup mechanisms are insufficient.
+• Limited availability of devices or internet access among some users may reduce system accessibility.","","","References
+1. Adeyeye, A. O., Oshikoya, S. O., Adeyeye, O. E., & Obebe, O. A. (2025). Revolutionizing Livestock Management: The Role Of AI And IoT In Enhancing Productivity And Biosecurity. Journal of Novel Research and Innovative Development, 3(4).
+2. Beyene, T. J., Asfaw, F., Getachew, Y., Tufa, T. B., Collins, I., Beyi, A. F., & Revie, C. W. (2018). A Smartphone Based Application Improves the Accuracy, Completeness, and Timeliness of Cattle Disease Reporting and Surveillance in Ethiopia. Frontiers in Veterinary Science, 5, 2
+3. Dione, M., Kangethe, E., Poole, E. J., Ndiwa, N., Ouma, E., & Dror, I. (2021). Digital Extension Interactive Voice Response mLearning: Lessons Learnt From Uganda Pig Value Chain. Frontiers in Veterinary Science, 8, 611263.
+4. FAO. (2023). Strengthening digital agricultural extension and advisory services in smallholder farming. Food and Agriculture Organization Knowledge Repository.
+5. Gordon, C. A., Cheng, Z., Magalhães, R. J. S., Sly, P. D., & Clements, A. C. (2022). Spatiotemporal analysis of foot and mouth disease outbreaks: A scoping review. Transboundary and Emerging Diseases, 69(6), e3419–e3434.
+6. Latif, I. S., Saputro, R. E., & Barkah, A. S. (2025). Technology Acceptance Model (TAM) using Partial Least Squares Structural Equation Modeling (PLS SEM): A systematic literature review. Journal of Information Systems and Informatics, 7(2), 1376–1399.
+7. Lee, M., & Seo, S. (2021). Wearable wireless biosensor technology for monitoring cattle: A review. Animals, 11(10), 2779.
+8. McGowan, C. R., Takahashi, E., Romig, L., Bertram, K., Kadir, A., Cummings, R., & Cardinal, L. J. (2022). Community based surveillance of infectious diseases: a systematic review of drivers of success. BMJ Global Health, 7(8), e009934.
+9. Nandyal, A. B., Rafi, M., & Siddappa, M. (2021). Improving data services of mobile cloud storage with support for large data objects using OpenStack Swift. International Journal of Advanced Computer Science and Applications, 12(6).
+10. Ofori, K. S., et al. (2023). Re examining post acceptance model of information systems continuance: A revised theoretical model using MASEM approach. International Journal of Information Management, 68, 102571.
+11. Panda, S. S., Terrill, T. H., Siddique, A., Mahapatra, A. K., Morgan, E. R., Pech Cervantes, A. A., & Van Wyk, J. A. (2024). Development of a Decision Support System for Animal Health Management Using Geo Information Technology: A Novel Approach to Precision Livestock Management. Agriculture, 14(5),
+12. Reichold, M., Heß, M., & Kolominsky Rabas, P. L. (2021). Usability evaluation of an offline electronic data capture app in a prospective multicenter dementia registry (digiDEM Bayern): Mixed method study. JMIR Formative Research, 5(11), e31649.
+13. Thi Hoa Sen, L., Chou, P., Dacuyan, F. B., Nyberg, Y., & Wetterlind, J. (2024). Barriers and enablers of digital extension services adoption among smallholder farmers: the case of Cambodia, the Philippines and Vietnam. International Journal of Agricultural Sustainability, 22(1)."
+"2026-IT-02","BSIT","2026","CoopLink: A Centralized Management Information System with Automated Financial Computation for Rinalisa Transport Service and Multi-Purpose Cooperative","","Introduction
+Rinalisa Transport Service and Multi-Purpose Cooperative currently handles
+financial processes involving patronage refunds, diesel and gasoline rebates,
+membership fees, and driver-related records through spreadsheet-based
+computations and manually coordinated workflows. The cooperative’s secretary,
+clerk, bookkeeper, and treasurer rely on one another’s outputs before proceeding
+with their respective tasks, making the overall process time-consuming and
+inefficient.
+The proposed system introduces a centralized management information system
+that automates financial computations and synchronizes operational workflows
+within the cooperative. The system aims to replace fragmented Excel-based
+processes with a centralized digital platform that enables real-time data access,
+automated report generation, intelligent financial monitoring, and secure records
+management. Through centralized automation and intelligent data processing,
+CoopLink seeks to improve operational efficiency, reduce human error, and
+enhance transparency within the cooperative’s daily operations.","Statement of the Problem
+There are several concerns encountered by the cooperative relating to its
+current financial management and operational processes. Presently, the
+cooperative relies heavily on Microsoft Excel spreadsheets and manual record
+management, making it difficult to maintain synchronized and accurate records
+among departments. Financial computations such as patronage refunds, rebates,
+and membership fees are manually computed using formulas, increasing the
+possibility of human error and inconsistent outputs.
+There are also workflow coordination issues between the secretary, clerk,
+bookkeeper, and treasurer because each department depends on manually shared
+outputs before continuing their respective tasks. As a result, report generation,
+record validation, and financial monitoring become time-consuming and
+inefficient.
+Additionally, the lack of a centralized digital system makes it difficult to
+monitor transactions, retrieve records quickly, and maintain real-time financial
+updates. Without automated computation and centralized synchronization,
+operational delays and duplicated records continue to affect the cooperative’s
+daily processes.
+The study aims to develop, test, and evaluate the CoopLink system for Rinalisa
+Transport Service and Multi-Purpose Cooperative. Specifically, this study aims:","Objective of the Study
+Scope and Limitation of
+the Study
+1.​ To design and develop a centralized management information system with
+automated financial computation for operational efficiency and
+centralized records management.
+2.​ To test the functionalities of the developed system based on the major
+features of the developed system:
+a.​ Automated Financial Computation
+b.​ Centralized Records Management
+c.​ Role-Based Workflow Synchronization
+2.​ To evaluate user acceptance and behavioral intention to use of the
+developed system
+a.​ Quality Factors
+b.​ Perceive Ease of Use
+c.​ Attitude Toward Using
+d.​ Behavioral Intention to Use
+e.​ Experience
+In this proposal, there were three main points focused on namely:
+1.) development of the system 2.) system testing and 3.) user acceptance
+testing. The proposal has its scope and set limitations in terms of data collection
+and methodology. The following are the scope of the study:
+●​ The system will cover the centralized management of cooperative
+financial records, member information, and transaction monitoring.
+●​ The system will automate financial computations involving patronage
+refunds, diesel and gasoline rebates, and membership fees.
+●​ The system will support role-based workflows for the secretary, clerk,
+bookkeeper, and treasurer.
+●​ The system will generate automated financial reports and transaction
+summaries.
+Yet, the study still has its own limitations:
+●​ The system is highly dependent on internet connectivity and the accuracy
+of encoded financial and operational records.
+●​ The system does not cover nationwide cooperative integration.
+●​ The study is limited only to the operational processes and financial
+management of Rinalisa Transport Service and Multi-Purpose
+Cooperative.
+The researchers collected the information that are greatly related to the study.
+These related studies and literature are compiled in this section as a basis in the
+development of the system. Related studies and projects are listed below in
+thematic order:
+Theme 1: Automated Financial Computation
+According to Kishor et al. (2025), advancements in automation technologies
+have significantly transformed accounting and auditing by improving the
+efficiency of bookkeeping and financial management processes. The integration
+of artificial intelligence (AI), machine learning, and blockchain enables
+organizations to automate routine accounting tasks, reducing manual intervention
+while increasing the accuracy and speed of financial operations. As more
+organizations adopt automated accounting systems, these technologies continue to
+enhance operational efficiency and reshape the roles of accounting professionals
+in managing financial information.","Review of Literatures and
+Related Systems
+According to Chipriyanova and Krasteva-Hristova (2023), accounting
+automation systems play a significant role in supporting the financial management
+of organizations by streamlining accounting processes and improving operational
+efficiency. These systems help reduce errors in financial calculations, accounting
+records, and transactions, resulting in more accurate and timely financial reports.
+Additionally, they facilitate the efficient storage, management, and protection of
+financial data, making accounting, reporting, and financial analysis more
+effective. The study also emphasizes that automating accounting processes
+reduces operational costs by minimizing manual data entry, paper-based
+documentation, and the need to correct human errors.
+Theme 2: Centralized Records Management
+According to John et al. (2026), Electronic Records Management Systems
+(ERMS) provide organizations with a structured and systematic approach to
+managing records throughout their lifecycle, including their creation, storage,
+organization, retrieval, and preservation. The study emphasizes that implementing
+an ERMS improves the accessibility, accuracy, and security of organizational
+records while supporting effective information governance and administrative
+efficiency. By maintaining records in a centralized digital environment,
+organizations can minimize data duplication, facilitate faster information retrieval,
+and enhance decision-making through reliable and well-managed records. These
+benefits demonstrate the importance of centralized records management in
+improving operational performance and ensuring efficient recordkeeping
+practices.
+According to Orlov (2024), a Document Management System (DMS) serves
+as a centralized repository that enables organizations to store, organize, and
+manage documents efficiently while supporting the automation and integration of
+business processes. The study emphasizes that implementing a DMS enhances
+organizational flexibility, productivity, and operational efficiency by improving
+document accessibility and streamlining information management. Furthermore,
+integrating document management with other organizational systems allows
+institutions to optimize workflows and support more effective administrative and
+strategic decision-making. These findings highlight the importance of centralized
+records management in improving the efficiency and reliability of organizational
+operations.
+Theme 3: Role-Based Workflow Synchronization
+According to the study of Ndzi (2022), a role type defines the specific
+responsibilities assigned to a contributor within a system. A contributor performs
+a role based on these predefined responsibilities, while the role represents the
+functions and tasks carried out by the contributor. Separating contributors from
+their assigned roles enables organizations to clearly define responsibilities,
+improve task coordination, and provide flexibility in managing organizational
+processes. This role-based approach allows workflows to be organized efficiently
+by ensuring that each contributor performs only the tasks associated with their
+designated role.
+According to Al-Sammarrae (2025), a workflow management system supports
+project and task management by integrating role-based access control, task
+tracking, and project monitoring within a single platform. The study explains that
+workflow management enables users to coordinate activities, monitor progress,
+and collaborate effectively while ensuring that responsibilities are assigned
+according to user roles. These capabilities improve workflow efficiency and help
+organizations manage business processes in a more structured and organized
+manner.","Conceptual Framework
+Figure 3. Conceptual Framework of CoopLink: Centralized Management Information System with
+Automated Financial Computation for Rinalisa Transport Service and Multi-Purpose Cooperative
+The input of the study includes the existing manual and Excel-based processes
+used by the cooperative for financial computation, records management, and
+workflow coordination. The process includes system planning, requirements
+gathering, database design, system development, testing, and evaluation. The
+output of the study is a centralized management information system with
+automated financial computation and synchronized operational workflows for the
+cooperative.
+Strengths
+●​ The system
+centralizes
+financial
+records and
+operational
+workflows into
+a single
+synchronized
+platform.
+SWOT ANALYSIS
+●​ Automated
+financial
+computation
+minimizes
+human error and
+improves
+computational
+accuracy.
+Weaknesses
+●​ The system
+requires stable
+internet
+connectivity
+for real-time
+synchronizatio
+n and
+accessibility.
+●​ The system
+relies heavily
+on accurate
+data encoding
+and validation
+from users.
+Opportunities
+Threats
+●​The system
+●​Resistance
+architecture can
+from employees
+be expanded and
+who are more
+adapted by other
+comfortable
+transport
+using traditional
+cooperatives in
+Excel-based
+neighboring
+processes may
+municipalities.
+affect system
+adoption.
+●​The cooperative
+●​Technical
+can modernize
+its operations
+issues such as
+and improve
+server
+service
+downtime or
+efficiency
+network
+through digital
+interruptions
+transformation.
+may temporarily
+disrupt
+●​Centralized
+operations.
+management
+improves
+organizational
+transparency and
+operational
+coordination.
+1.​ Al Samarrae, H. (2025). Tasksync: Task Management System with Task
+Dependencies [Bachelor’s thesis]. In Bachelor’s Thesis (p. 45). Turku
+University of Applied Sciences.
+2.​ Chipriyanova, G., & Krasteva-Hristova, R. (2023). Technological Aspects
+of Accounting Automation System as a Decision Support System.
+Environment Technology Resources Proceedings of the International
+Scientific and Practical Conference, 2, 28–33.","","","References
+https://doi.org/10.17770/etr2023vol2.7309
+3.​ Djeumen Djatcha, R. A. (2022). A formal approach for role-based
+modeling of business collaboration processes. In University of Douala, L.
+Nneme Nneme, A. Agostini, G. E. Kouamou, & J. G. Tamba, University
+of Douala [Thesis].
+4.​ John, D. R., Hsu, F., & Chen, Y. (2026b). Electronic Records
+Management Systems: A Literature Review. Information, 17(7),
+629. https://doi.org/10.3390/info17070629
+5.​ Kishor, K., Bansal, A., Gupta, A., Tyagi, A., & Singhal, A. (2025).
+Automated accounting system using artificial intelligence. In Lecture
+notes in networks and systems (pp. 289–300).
+https://doi.org/10.1007/978-981-96-3725-6_25
+6.​ Orlov, I. (2024). Role of document management system for business
+processes optimization. Problems of Theory and Methodology of
+Accounting Control and Analysis, 2(58), 45–49.
+https://doi.org/10.26642/pbo-2024-2(58)-45-49"
+"2026-IT-03","BSIT","2026","Animal Inventory and Health Monitoring System with Machine Learning-Based Anomaly Detection for APA Wildlife Rescue and Conservation Park","","Introduction
+They are currently experiencing human error as a significant issue,
+especially in recording sex ratios, while late submissions and inaccurate
+data entry are also common problems. This reflects a broader pattern, as
+studies have found that manual, paper-based record-keeping is generally
+more prone to human error compared to digital systems (Preethi &
+Bhoomadevi, 2021). To address this, machine learning techniques such as
+anomaly detection have been increasingly used to detect problems earlier
+than would be possible through manual observation alone (Liu, Ting, &
+Zhou, 2008). Specifically, Isolation Forest works by recursively partitioning
+the dataset using randomly selected features and split values to isolate
+individual points, since anomalies are fewer in number and have highly
+distinct attribute values compared to normal data, making them much
+easier to isolate closer to the root of the tree with fewer random splits.
+APA Wildlife Rescue and Conservation Park is located in Majayjay, Laguna,
+Philippines, and operates as a wildlife sanctuary and rehabilitation facility
+dedicated to rescuing, caring for, and promoting the conservation of
+diverse animal species. Currently, the park's animal inventory and
+monitoring process is conducted manually. Animal keepers first record
+their daily observations, feeding logs, and health updates by hand on
+paper checklists. These handwritten sheets are then photographed and
+sent to the team's group chat for sharing among staff. At the end of the
+week, a designated team member manually reviews the messages,
+transcribes the information from the photos, and consolidates the data
+into a weekly summary report. While this process allows the park to
+maintain some record of its animals, it increases the risk of human error
+and inaccurate data collected from the animals.
+This study proposes the development of an Animal Inventory and Health
+Monitoring System with Machine Learning-Based Anomaly Detection for
+APA Wildlife Rescue and Conservation Park, which aims to address the
+problems of manual recording that lead to human error and inaccurate
+records. Specifically, the system aims to centralize animal records into a
+single database, monitor the health and wellness of each animal, provide
+automatic cloud backup to reduce the risk of data loss, and apply machine
+learning-based anomaly detection to identify potential health concerns
+early.
+APA Wildlife Rescue and Conservation Park encounters several
+problems when it comes to its current manual method of recording and
+managing animal data; keepers sometimes make errors in recording an
+animal's sex, which affects the accuracy of the sex ratio used to assess
+breeding readiness. Also, the facility lacks an automated reminder system,
+so staff must rely entirely on memory to track when breeding seasons start
+or when medication doses are due. Also, the system currently has no rolebased access control, meaning all animal data and sensitive logs are shared
+openly among everyone instead of restricting keepers to viewing only their
+specifically assigned animals. Additionally, animal records are currently
+scattered across physical paper files, group chat photos, and Google Sheets
+or Excel spreadsheets, making it impossible to maintain a single, reliable
+source of truth for the animals' history.","Statement of the
+Problem
+So the proposed system will consist of a centralized, web-based
+database that replaces the fragmented paper, group chat, and spreadsheet
+records with a single, reliable repository for all animal inventory and health
+data. This also includes an automated reminder feature that will actively
+notify staff about upcoming breeding seasons and medication schedules,
+removing the reliance on memory and ensuring timely animal care. The
+system will also have role-based access control, allowing keepers to access
+and update logs specifically for their assigned animals while restricting
+unauthorized personnel from viewing or modifying sensitive administrative
+and veterinary data. Through machine learning-based anomaly detection,
+the system will automatically analyze daily feeding and behavioral logs to
+flag early warning signs of illness, catching health issues before human
+error or delayed manual reviews can overlook them. Lastly, the system will
+provide centralized cloud-based storage with automatic backups, reducing
+the risk of data loss compared to the current fragmented, manual storage
+methods.
+The proponent will use Agile Methodology for iterative, rapid, and
+feedback-driven system development. Testing and user evaluation will be
+conducted after the development of the system to ensure the viability and
+usability for the possible implementation.
+The study aimed to develop, test, and evaluate the Animal Inventory
+and Health Monitoring System with Machine Learning-Based Anomaly
+Detection for APA Wildlife Rescue and Conservation Park. This system
+generally aimed to centralize fragmented animal records, streamline daily
+monitoring operations, and proactively identify health concerns through
+machine learning-based anomaly detection to improve overall animal care.
+Specifically, this study aimed to generate conclusions for the
+following objectives;
+1. To design and develop the Animal Inventory and Health Monitoring
+System with Machine Learning-Based Anomaly Detection for APA Wildlife
+Rescue and Conservation Park for accurate, centralized record-keeping and
+proactive, early health detection.""
+2. To test the functionalities of the developed system based on the
+following features:","Objective of the Study
+a. Animal Inventory Management
+b. Automated Reminder System
+c. Role-Based Access Control
+d. Machine Learning-Based Anomaly Detection
+e. Cloud Backup and centralized Data Storage
+3. To evaluate the developed system's level of user acceptance based
+on the Technology Acceptance Model (TAM) using the following criteria:
+a. Quality Factors
+b. Perceive Ease of Use
+c. Attitude Toward Using
+d. Behavioral Intention to Use
+e. Experience
+Scope and Limitation
+of the Study
+In this proposal, there were three main points focused on namely:
+1.) development of the system 2.) system testing and 3.) user
+acceptance testing.
+The following are the scope of the study:
+● The system will cover the tracking of animal details such as
+species and sex, as well as digital records of daily wellness and
+feeding logs, breeding information, and medication schedules.""
+● The system will implement role-based access control, allowing
+keepers to record daily feeding and wellness logs for their
+assigned animals, while restricting administrative settings and
+medical records to curators and veterinary staff.
+● The system will apply machine learning-based anomaly
+detection to analyze daily feeding and behavioral logs, alerting
+curators and veterinary staff when an abnormal pattern is
+detected that could indicate early signs of illness.
+● The system will provide automated reminders for upcoming
+breeding seasons and scheduled medication times to help staff
+stay on top of critical care tasks.
+● The system will provide secure, centralized cloud storage and
+will generate weekly and quarterly reports for park
+management and regulatory agencies such as the DENR.
+Yet, the study still has its own limitations:
+● The system will not provide accurate health anomaly detection
+immediately, as sufficient historical feeding and behavioral data
+must first be collected for a newly registered animal.
+● The study will not cover the actual physical deployment, staff
+training logistics, or ongoing system maintenance and updates
+after the initial testing and evaluation phase.""","Review of Literatures
+and Related Systems
+The researchers collected the information that are greatly related to
+the study. These related studies and literature are compiled in this
+section as a basis in the development of the system. Related studies
+and projects are listed below in thematic order:
+Theme 1: Data Management in Wildlife/Ecological Monitoring
+According to Sutter et al. (2015), structured data management
+practices — such as standardizing how information is entered and
+organizing it in a central repository — are essential for ensuring that
+ecological monitoring data remains reliable and accessible over long
+periods of time. In this study, this principle is applied by replacing the
+park's traditional manual logbooks with a centralized digital system,
+ensuring that critical animal profiles and history logs are preserved
+securely and remain easily searchable over time.
+Theme 2: Manual vs. Digital Record-Keeping
+According to Preethi and Bhoomadevi (2021), manual record-keeping is
+highly prone to physical damage, transcription errors, and slow retrieval
+times, while electronic and digital systems streamline data entry, improve
+information accuracy, and make records instantly searchable. This is
+directly relevant to APA Wildlife's current process, where keepers rely on
+handwritten logbooks that can easily be misplaced, physically damaged,
+or difficult to search quickly, highlighting the need for a transition to a
+digital system that secures these records and makes retrieving animal
+histories instant.
+Theme 3: Machine Learning-Based Anomaly Detection
+According to Liu, Ting, and Zhou (2008), Isolation Forest is
+a machine learning algorithm that isolates anomalies instead of profiling
+normal data points, making it particularly effective for detecting unusual
+patterns in large datasets with high speed and low memory usage. In this
+study, Isolation Forest is applied to analyze daily animal feeding and
+behavioral logs, allowing the system to flag sudden deviations from
+established baselines and alert veterinary staff to potential early-onset
+health issues before physical symptoms become obvious.
+Theme 4: Proposed NIST standard for role-based access
+control
+According to Ferraiolo, Sandhu, Gavrila, and Kuhn (2001), role-based
+access control (RBAC) is a method of restricting system access to
+authorized users based on their specific job roles within an organization,
+and it is widely recognized for simplifying security administration and
+ensuring users only access the data necessary for their tasks. In the
+context of this study, RBAC is applied by assigning distinct permission
+levels to keepers, curators, and veterinarians, ensuring that sensitive
+animal health records and system settings are protected from
+unauthorized changes while still allowing keepers to log daily care data
+easily.""
+Theme 5: Automated Reminder Systems
+According to Perri-Moore et al. (2016), automated reminder systems
+have been shown to significantly improve compliance and task
+execution rates, reducing the reliance on human memory for timesensitive tasks. In this study, this concept is applied by implementing
+automated notifications for upcoming breeding seasons and
+scheduled medication times, ensuring that wildlife park staff can
+administer critical care and manage breeding programs on time
+without relying on manual tracking.""
+Theme 6: Cloud-Based Data Storage
+Arora and Gupta (2012), cloud-based databases reduce the
+need for expensive upfront hardware investments and local
+server maintenance, which is particularly beneficial for budgetconscious organizations since they can scale their storage as
+needed using a flexible, pay-as-you-go model. This directly
+addresses APA Wildlife's concern about data loss and high
+subscription costs, as a cloud-based solution provides secure,
+automatic backups and reliable data storage without requiring
+massive upfront IT infrastructure investments or expensive local
+server maintenance.","Conceptual
+Framework
+Figure 1. Conceptual Framework of Animal Inventory and Health Monitoring System with Machine LearningBased Anomaly Detection for APA Wildlife Rescue and Conservation Park
+This diagram illustrates the iterative methodological approach of the
+study, beginning with initialization for gathering client requirements,
+followed by system development using Agile methodology, testing of
+the system's core features, and finally user acceptance evaluation
+using the Technology Acceptance Model (TAM). The looping arrow
+indicates that the entire cycle repeats for further refinement based on
+user feedback.
+Strengths
+Weaknesses
+●
+the system is its integration of ●
+One weakness of the system
+machine learning-based anomaly
+is the machine learning model's
+detection, which allows veterinary
+'cold-start' problem with new or
+staff to proactively identify early
+rare animals, since the Isolation
+signs of animal illness instead of
+Forest algorithm requires a
+waiting for physical symptoms to
+baseline of historical health and
+emerge. Another strength is the
+behavioral data before it can
+integration of centralized cloud
+accurately flag anomalies without
+storage with role-based access
+generating false alerts. Another
+control, which ensures that animal weakness is the system's strict
+records are highly organized and
+dependency on consistent daily
+instantly searchable while
+manual data entry by keepers, as
+remaining securely protected from any missed or inaccurate logs will
+unauthorized modifications..
+degrade the machine learning
+model's accuracy and potentially
+delay the detection of critical
+health anomalies.
+Opportunities
+SWOT ANALYSIS
+Threats
+● An opportunity for the system is ● A potential threat to the system
+to expand its reporting module
+is the unreliable internet
+to automatically generate
+connectivity typical of rural park
+compliance reports for
+locations, which could prevent
+regulatory bodies like the
+keepers from accessing the
+DENR, which could drastically
+cloud-based system in real-time
+reduce administrative
+and temporarily disrupt the sync
+workloads and ensure the park
+of daily animal logs. Another
+consistently meets
+threat is user resistance and
+environmental and wildlife
+reluctance to adopt the new
+safety standards. Additionally,
+digital platform among staff,
+the scalable design of this
+since keepers have spent years
+digital and machine learning
+relying on a familiar paperframework makes it highly
+based workflow and may find
+adaptable for other zoos,
+transitioning to a web-based
+rescue centers, or wildlife
+system intimidating or
+sanctuaries, which could
+disruptive to their daily routines.
+standardize modern, proactive
+animal care and data-driven
+husbandry across the entire
+wildlife conservation sector.","","","References
+1. Arora, I., & Gupta, A. (2012). Cloud databases: A paradigm shift
+in databases. International Journal of Computer Science Issues,
+9(4), 77-83.
+2. Ferraiolo, D. F., Sandhu, R., Gavrila, S., Kuhn, D. R., &
+Chandramouli, R. (2001). Proposed NIST standard for rolebased access control. ACM Transactions on Information and
+System Security, 4(3), 224-274.
+https://doi.org/10.1145/501978.501980
+3. Liu, F. T., Ting, K. M., & Zhou, Z.-H. (2008). Isolation forest.
+Proceedings of the 2008 Eighth IEEE International Conference on
+Data Mining, 413-422.
+4. Perri-Moore, S., Kapsandoy, S., Doyon, K., Hill, B., Archer, M.,
+Shane-McWhorter, L., Bray, B. E., & Zeng-Treitler, Q. (2016).
+Automated alerts and reminders targeting patients: A review
+of the literature. Patient Education and Counseling, 99(6), 953959. https://doi.org/10.1016/j.pec.2015.12.010
+5. Preethi, M. M., Bhoomadevi, A., & Amutha, A. (2021). Electronic
+medical records (EMR) over manual documentation of inpatient records: A scientific insight. Turkish Journal of Computer
+and Mathematics Education, 12(11), 3274-3285.
+https://doi.org/10.17762/turcomat.v12i11.6371
+6. Sutter, R. D., Wainscott, S. B., Boetsch, J. R., Palmer, C. J., &
+Rugg, D. J. (2015). Practical guidance for integrating data
+management into long-term ecological monitoring projects.
+Wildlife Society Bulletin, 39(3), 451-463."
+"2026-IT-04","BSIT","2026","Beneficiary Records and Referral Reporting System for the Autism Society Philippines – Laguna Chapter","","Introduction
+The Autism Society Philippines- Laguna Chapter currently manages the
+information of beneficiaries using the Microsoft Excel file which contains basic
+information of individuals with ASD, guardian information, service referrals they
+received on different sessions, and the attendance sheet. However, in the process
+of using the MS excel file, much manual processing is still needed especially
+during preparation of weekly and monthly reports, requiring additional hours of
+work and has higher chances of incurring errors such as incomplete data,
+inconsistencies, and missed information (Fernandez, n.d.). Thus, the research
+intends to develop a Beneficiary Records and Referral Reporting System for
+Autism Society Philippines – Laguna Chapter that will serve as a one-stop
+solution in maintaining all information pertaining to the individuals served,
+recording all referral events, and generating all needed reports to aid staff in
+organizing, monitoring, and making more-informed decisions with the help of the
+system in service delivery (Liu, n.d.).
+The Autism Society Philippines-Laguna Chapter (ASP-Laguna Chapter)
+currently keeps the records of fewer than 50 beneficiaries using Microsoft Excel.
+While using Excel is sufficient to store records, managing the data has become
+inefficient as the organization continues to generate reports and track records of
+beneficiaries. The administrative personnel spend a lot of time creating weekly and
+monthly reports due to the need to consolidate data from various files in a tedious
+and manually driven process. This has resulted to a higher likelihood of errors,
+duplicate records and discrepancies and as a result reduced report accuracy
+(Fernandez, 2025).","Statement of the Problem
+Moreover, the present system lacks any dashboards or visual reports that help in
+monitoring referral patterns, analyzing needs of beneficiaries which is significant
+in fostering improved communications operations and strategic decision making
+through a data-driven environment with data visualizations and integrated display
+screens (Vornhagen, 2026).
+Identifying the details for a specific beneficiary’s records is also a cumbersome
+process requiring manual scanning and utilization of complex Excel functions. On
+the contrary, the organization is not properly equipped to ensure adequate access
+management or a thorough audit trail. It has been challenging to set and maintain
+user access restrictions, track amendments and enforce accountability in the usage
+of sensitive beneficiaries’ details (Ismaylov, 2026; Mohammed, 2025). All these
+demonstrate the importance of a centralized system that will allow for streamlined
+management of records, automated reporting, increased data security, and
+efficiency of everyday operations at ASP- Laguna Chapter.
+The general objective of this study is to design and develop a Beneficiary
+Records and Referral Reporting System that will enable the administrative staff of
+the Autism Society Philippines – Laguna Chapter to efficiently manage beneficiary
+records, document session-based service referrals, and automatically generate
+weekly and monthly summary reports, while providing an interactive dashboard
+and enforcing role-based access control and data accountability.","Objective of the Study
+Scope and Limitation of
+the Study
+Specifically, this study aimed to generate conclusions for the following objectives:
+1. To design and develop a Beneficiary Records and Referral Reporting
+System for the Autism Society Philippines – Laguna Chapter that allows
+administrative staff to manage beneficiary profiles, record per-session
+service referrals, generate automated weekly and monthly summary
+reports with charts, and view referral trends through a filterable
+dashboard — all within a secure, LAN-based platform with role-based
+access and an audit trail.
+2. To test the functionalities of the developed system based on the major
+features of the developed system:
+a. Beneficiary Profile Management
+b. Referral Recording per Session
+c. Automated Weekly and Monthly Report Generation
+d. Interactive Dashboard with Filters
+e. PDF and Excel Export
+f. Role-Based Access Control and Audit Log
+3. To evaluate user acceptance and behavioral intention to use of the
+developed system
+a. Quality Factors
+b. Perceive Ease of Use
+c. Attitude Toward Using
+d. Behavioral Intention to Use
+e. Experience
+The system covers the full administrative workflow of the ASP–Laguna Chapter as
+it relates to beneficiary record management and referral reporting. Specifically, it
+includes:
+• Enrollment and maintenance of beneficiary profiles, including
+demographic information (name, age, address), diagnosis-related details,
+guardian contact information, and attendance logs
+• Per-session recording of service referrals issued to beneficiaries, including
+referral type (e.g., occupational therapy, speech therapy, behavioral
+intervention) and date
+• Automated generation of weekly and monthly summary reports containing
+referral counts by type, by beneficiary, by age group, and over time,
+presented with charts
+• An interactive dashboard with filters by date range, referral type, and age
+group
+• Export of reports to PDF and Excel formats
+• User authentication with role-based access control distinguishing between
+admin and encoder roles
+• An audit log tracking all record modifications, including the user
+responsible and the timestamp
+•
+•
+Database backup and export functionality
+LAN-based deployment accessible from multiple computers on the same
+network at the ASP–Laguna Chapter office
+Limitations of the Study
+• The system is validated against the specific workflow of ASP–Laguna
+only. Deployment to other ASP chapters or similar organizations would
+require adaptation and may not be straightforward without modification.
+• The system is deployed on a local area network and does not support
+internet or cloud access. Staff who work off-site cannot access the system
+remotely.
+• No mobile application is included. Staff must access the system through a
+networked desktop or laptop computer.
+• Migration of historical data from existing Excel files is a one-time, manual
+process. The accuracy of migrated records is contingent on the quality of
+the existing Excel data.
+• Initial stakeholder interviews were conducted informally and without
+formal documentation. While the identified problems reflect real
+operational conditions, a structured requirements validation would
+strengthen the evidence base.
+• The system does not integrate with any external health information
+systems, government databases, or other organizational platforms.
+• The system has no clinical, diagnostic, or therapeutic functions. It is strictly
+limited to administrative record-keeping and reporting.
+The researchers collected the information that are greatly related to the study. These
+related studies and literature are compiled in this section as a basis in the
+development of the system. Related studies and projects are listed below in
+thematic order:","Review of Literatures and
+Related Systems
+Theme 1: Beneficiary Profile Management
+The implementation of a sound Beneficiary Profile Management feature is
+indispensable for optimizing operational workflows and ensuring continuity of care
+within non-profit and community-based organizations. When tracking
+developmental disabilities such as autism spectrum disorder (ASD), centralized and
+granular demographic and clinical profiles are paramount for personalized
+intervention planning and continuous monitoring. As supported by Cresswell et al.
+(2020), the digitalization of beneficiary intake and profiling processes dramatically
+reduces errors associated with manual data manipulation and assures that key
+demographic indicators remain easily accessible to coordinators. Moreover,
+standardized digital profiling contributes to enhanced data integrity across multiple
+organizational branches, which aids in more precise tracking of beneficiary
+milestones and service eligibility (MacDonald et al., 2022).
+This architectural optimization is clearly evident in specific human services
+information systems such as Apricot by Social Solutions and Salesforce Nonprofit
+Cloud. Apricot functions as an all-inclusive case management platform for nongovernmental organizations (NGOs), featuring a basic participant profiling
+functionality that captures detailed demographic information, contact history, and
+service eligibility criteria. In a similar vein, Salesforce Nonprofit Cloud offers a
+highly scalable stakeholder management system that tracks individual journeys of
+various stakeholders and accommodates complex, multi-tiered data sets, ranging
+from basic family profiles to specialized program participation records.
+These systems bear a direct parallel to the proposed system's underlying
+functionality in that both focus on a centralized information hub, eliminating the
+fragmented nature of distributed data and easing manual data entry burdens.
+Nevertheless, while commercial systems like Apricot and Salesforce Nonprofit
+Cloud are constructed as general-purpose, extremely customizable platforms
+capable of adapting to a wide range of global social services operations, they tend
+to involve significant learning curves, prohibitive costs, and an excess of features
+that are incongruent with local operating scales. This contrasts sharply with the
+proposed Beneficiary Records and Referral Reporting System for the Autism
+Society Philippines (ASP) - Laguna Chapter, which prioritizes a local, lightweight,
+and domain-specific profiling system that constrains its data structure to the
+specific socioeconomic, regional, and clinical profile of families in the Philippines
+affected by ASD, focusing on localized community and regional chapter resources.
+All in all, current literature and exemplary platforms strongly underscore the
+necessity of a centralized Beneficiary Profile Management component within the
+planned system. As emphasized by researchers like Puri et al. (2023), the transition
+from fractured, manually managed paper records or spreadsheets to standardized
+digital profiling is an absolute must for enabling reliable organizational reporting
+and facilitating longitudinal progress assessment. By adopting the data
+centralization principles that underpin leading systems such as Apricot and
+Salesforce, while concurrently customizing their application scope to the specific
+operating processes of the ASP Laguna Chapter, this feature provides the crucial
+data foundation required for effective referral management, multi-agency
+reporting, and effective localized advocacy endeavors.
+Theme 2: Referral Recording per Session
+Referral Recording per Session presents the crucial operational lever point
+for coordinating, tracking, and closing out externally referred interventions to
+persons with neurodevelopmental disorders. In specialized care management, a
+referral to outside services is rarely merely a document; instead, it is a journey that
+needs to be consistently tracked at every interaction or session point to stop
+participants from falling between cracks in the system. Longitudinal recording of
+external referral commitments has been demonstrated to reduce communication
+breakdowns among primary care organizations, families, and specialized therapists
+(Ancker et al., 2021). Tracking the completion milestone of each externally referred
+intervention throughout the participant’s time series can further allow organizations
+to identify system barriers (e.g., cost, availability), inform advocacy efforts, and
+make real-time adjustments to interventions (Katz et al., 2022).
+This form of longitudinal care tracking can be found in large-scale social
+infrastructure platforms such as DHIS2 Tracker module within the public sector
+and commercial case management platforms such as the Case Management Hub in
+Social Work Portal. DHIS2 Tracker, a popular, free web-based application
+commonly configured by non-governmental organizations (NGOs) and public
+health departments, helps program implementers to monitor journeys of
+beneficiaries over time, enabling community workers to log out-referrals and their
+progress during every visit. The Case Management Hub from Social Work Portal,
+on the other hand, supports localized community social service agencies by offering
+specialty referral modules to document outbound services to partner organizations,
+monitor responses from providers, and track progress through follow-up events all
+within the context of a participant session. As demonstrated by the success of DHIS
+2 Tracker and Case Management Hub, our proposed system shares similar
+principles regarding: 1. The Need for Persistent Tracking: both platforms
+demonstrate that a referral should be treated as an action requiring persistent
+tracking through to the completion of service delivery. In both cases, a referral
+cannot exist simply as an archive of past records but must be dynamically linked to
+the participant's record. 2. Application Universality vs Domain-Specificity: Unlike
+DHIS2 Tracker which require highly technical system administration to create
+customized workflow processes for multi-sectoral organizations and Case
+Management Hub that provides relatively broad, generalizable intake models for
+community services (e.g., housing, legal), our proposed Beneficiary Records and
+Referral Reporting System for the Autism Society Philippines (ASP) - Laguna
+Chapter has been specifically designed with its operational constraints and the
+specific needs of neurodevelopmental care networks in mind. It offers localized
+variable tracking such as specific types of therapies (e.g., occupational therapy,
+speech therapy, applied behavior analysis therapy), local developmental
+pediatricians, and specific local healthcare finance constraints (e.g. PhilHealth
+coverage details unique to the province). Therefore, existing literature and
+international practice clearly support the use of a per-session approach for tracking
+referral completion.
+Information informatics has conclusively indicated that capturing events related to
+care pathways over each interaction encounter reduces information fragmentation
+and increases administrative transparency (Ancker et al., 2021). By adopting the
+core principles of the widely adopted and reliable tracking mechanisms
+implemented in systems such as DHIS2 and Case Management Hub into a
+streamlined and locally relevant design, we empower the ASP Laguna Chapter with
+the data capacity to produce consistent weekly statistics and streamline reporting
+while minimizing manual tracking activities and driving effective participant
+outcomes.
+Theme 3: Automated Weekly and Monthly Report Generation
+Automated Weekly and Monthly Report Generation is vital for data
+compilation and timely administrative oversight in non-profit healthcare and social
+services organizations. These processes are frequently marred by human errors,
+significant administrative delays, and fragmented data, which inhibit effective
+strategic planning and swift reporting to stakeholders. Studies by Al-Busaidi and
+Al-Badi (2021) and Martinez-Garcia et al. (2022) assert that automating the data
+consolidation pipeline, particularly for operational summaries such as the
+programmatic reports required at the non-profit level, offers considerable
+efficiency gains with reduced reporting time and improved data accuracy.
+As reported by Sligo et al. (2021), automating administrative reporting is a crucial
+component of modern data systems as required by various funding and multiagency committees. Automation such as this has been implemented in commercial
+enterprise systems like Bonterra Case Management (formerly Social Solutions
+Apricot), which boasts a built-in reporting engine, and open-source solutions like
+OpenEMR, which provides administrative and epidemiological reporting
+capabilities using data aggregated across a specific timeframe. The design of these
+existing solutions has some conceptual similarity with our proposed system since
+both utilize batch aggregation algorithms which retrieve transaction data directly
+from a relational database, thus avoiding manual counting. The enterprise-level
+approach of both systems is grounded in an understanding that the reporting module
+should be able to adjust to an operational cadence, such as weekly and monthly
+report deadlines. Bonterra is configured to support global charities with a large
+tenant pool and multiple data streams, leading to interface bloat and increased
+complexity.
+Overall, the evidence gathered from existing literature and enterprise-level
+reporting solutions provides justification for incorporating automated weekly and
+monthly reporting into the proposed system. As argued by Al-Busaidi and Al-Badi
+(2021), automating the consolidation of performance metrics grants the
+organization the ability to assess progress reliably and frees valuable staff hours for
+essential programmatic tasks. Adopting the data aggregation methodologies found
+in systems such as Bonterra and OpenEMR, yet tailoring the data collection and
+aggregation to the specific, granular requirements of the ASP Laguna Chapter, will
+allow ASP chapter managers to produce consistently accurate and readily available
+high-level reports for institutional oversight and decision-making.
+Theme 4: Interactive Dashboard with Filters
+The integration of an Interactive Dashboard with Filters is essential for
+translating complex transactional database entities into high-level, actionable
+intelligence for non-profit care coordination. In tracking neurodevelopmental
+conditions, stakeholders require more than static, text-based records; they require
+dynamic, real-time macro-perspectives of service metrics to instantly spot
+operational bottlenecks and resource deficits. According to Khairat et al. (2021),
+data-driven decision-making powered by interactive business intelligence
+interfaces optimizes organizational resource management and significantly
+enhances care delivery structures. Incorporating granular filtering mechanics
+allows administrators to perform instantaneous multidimensional analysis,
+transforming broad datasets into targeted subsets based on regional, demographic,
+or temporal variables (Franklin et al., 2022). This visual synthesis of data points
+ensures that administrators are not overwhelmed by raw numbers, allowing them
+to isolate specific trends, such as shifting referral rates or fluctuating program
+enrollments, before operational gaps expand (Vaghefi & Tulu, 2020). This visual
+intelligence framework is a staple in leading data management platforms such as
+District Health Information Software 2 (DHIS2) Interactive Dashboards and
+Salesforce CRM Analytics. The DHIS2 Interactive Dashboard provides public
+health and social service entities with customizable visualization widgets equipped
+with dynamic drill-down filters for regional and temporal categorization. Similarly,
+Salesforce CRM Analytics serves non-profit setups by providing highly
+configurable, filter-driven visual charts that track constituent engagement, program
+distribution, and active referral channels in real time.
+These existing platforms share a fundamental technical parallel with the proposed
+system, as both leverage relational database queries to feed responsive visualization
+components, enabling users to isolate target metrics without manual script
+execution. By using global, regional, or category-based parameters, both DHIS2
+and Salesforce empower administrators to filter large volumes of stakeholder
+records on the fly. However, because both platforms are designed as broad-market,
+enterprise-grade architectures, they require heavy custom engineering, specialized
+training, and expensive licensing tiers to render basic operations usable for local
+organizational branches. The proposed Beneficiary Records and Referral Reporting
+System for the Autism Society Philippines (ASP) – Laguna Chapter differs by
+introducing an embedded, lightweight, and pre-configured dashboard module.
+Instead of requiring users to construct data pipelines or design visual layouts from
+scratch, its filtering mechanisms are structurally hardcoded around the localized
+operational parameters of the Laguna chapter, such as filtering beneficiaries by
+specific Laguna municipalities, tracking active referrals to distinct provincial
+therapy partners, and monitoring age-bracket distributions tailored to localized
+ASD support programs.
+Ultimately, the surrounding academic literature and established visual analytics
+applications provide strong justification for embedding an Interactive Dashboard
+with Filters into the proposed system. As demonstrated by recent research,
+interactive dashboards successfully bridge the gap between back-end data storage
+and real-world administrative decision-making (Khairat et al., 2021). By drawing
+on the robust, responsive filtering principles found in enterprise engines like DHIS2
+and Salesforce, while stripping away the administrative bloat to fit the precise
+organizational realities of a local NGO chapter, this feature gives ASP Laguna
+leaders a powerful diagnostic view of their operations. The resulting dashboard will
+immediately streamline internal monitoring, allowing chapter coordinators to see
+exactly where resources are distributed, track which referral links are most active,
+and dynamically tailor their community initiatives to better serve Filipino families
+managing autism spectrum disorder.
+Theme 5: PDF and Excel Export
+To facilitate the transfer of data across internal database storage to external
+entities for reporting and collaborative care needs, an adequate PDF and Excel
+Export functionality is critical for the successful deployment and operational
+efficiency of any welfare and health information system, particularly in a
+community-based setting. Data export functionality, according to the World Health
+Organization [WHO] (2021), provides a necessary inter-agency connection to
+exchange information whenever a full API integration is technically or financially
+infeasible. A static PDF representation serves to preserve document authenticity
+for administrative and legal purposes, while data in a tabular format like Excel
+allows for extensive off-site analysis and audits. Such a cross-platform compatible
+system architecture is commonly observed in prevalent open-source and
+government-backed health informatics platforms, such as OpenEMR and the
+District Health Information Software 2 (DHIS2).
+In OpenEMR, its internal document generation module collates discrete clinical
+entries into static PDF sheets and/or exports raw transactional parameters into CSV
+and Excel documents for administrative use. DHIS2, too, makes use of an exported
+application to enable users such as program supervisors to export longitudinal
+tracking parameters into spreadsheets for local and secondary statistical analysis.
+Existing systems such as OpenEMR and DHIS2 demonstrate the direct technical
+parallel to the proposed system: both extract relevant relational table data to be
+output into universally readable flat user files, effectively coupling table records to
+rendering libraries. This process, when used in conjunction with a well-structured
+data warehouse, allows health facility staff to provide portable data to any external
+parties without directly compromising security of raw database records. However,
+the global or clinical level complexity of these system models means data would
+require significant mapping to align to user specifications, and would potentially
+impose overly stringent server permissions to achieve. Unlike enterprise systems
+that are designed for maximal feature sets, the proposed Beneficiary Records and
+Referral Reporting System for the Autism Society Philippines (ASP) - Laguna
+Chapter introduces a direct, pre-mapped export pipeline wherein its output
+mechanisms are programmed to provide the specific data metrics required by their
+municipal partners in a ready-to-use format.
+This avoids requiring users to perform time-consuming manual field mappings, and
+simplifies data access for reporting purposes to include metrics like localized
+therapy center mappings, municipal categories within Laguna, and membership
+types.
+Overall, a robust PDF and Excel Export functionality is justifiable based on existing
+health informatics platforms and academic literature emphasizing the importance
+of portable document representation for minimizing data duplication and ensuring
+the continuity of care across various units (WHO, 2021). Adhering to data
+extraction practices used by DHIS2 and OpenEMR, but providing specific output
+templates geared towards the reporting needs of the ASP Laguna Chapter provides
+chapter workers with an easy and efficient means of reporting their progress to
+external stakeholders. The ability for chapter staff to provide an unalterable PDF
+summary of a beneficiary case to a developmental pediatrician or a data dump of
+organized tracking information in Excel to a local government unit significantly
+enhances the care process tracking and the chapter’s accountability in serving
+families with autism spectrum disorder in the Philippines.
+Theme 6: Role-Based Access Control and Audit Log
+RBAC (Role-Based Access Control) and Audit Logs are the foundation
+upon which both operational transparency and accountability are based and provide
+fine-grained access controls necessary for managing sensitive beneficiary
+information for a specialty CBIS. When systems handle neurodevelopmental and
+socio-economic data profiles, they need a balance between fluid information
+accessibility for authorized staff members and stringent security mechanisms
+against unauthorized access or alterations. Cryptographic RBAC ensures that only
+authorized users gain access to the data aligned with their permission levels,
+minimizing internal security breaches significantly (Oleshchuk, 2021). Likewise,
+an unalterable Audit Log enables administrators to monitor and track every system
+activity (e.g., insertions, view histories, modifications), along with the specific user
+and timestamp, which is critical in the context of digital forensics and auditing
+(Zhang et al., 2022).
+The addition of automated access monitoring controls also helps ensure stakeholder
+trust in a social care registry and adheres to data privacy policies, such as the
+Philippine Data Privacy Act of 2012 (Solanas et al., 2021). This approach to
+security-a dual layer-is featured in several enterprise systems: Microsoft Cloud for
+Healthcare and the open-source Electronic Medical Record (EMR) platform,
+OpenEMR. Microsoft Cloud for Healthcare provides precise role-based access
+control via Azure Active Directory and extensive audit trails via Azure Monitor.
+OpenEMR, on the other hand, includes its own set of built-in user role permissions
+and administrative audit logging capabilities, logging user interactions down to the
+level of individual database records.
+These existing systems and their technical alignment with the proposed project rely
+on access validation performed programmatically prior to serving information
+through the User Interface and logging concurrent to rendering the page. Despite
+being technically aligned through unified IAM and programmatic security
+measures, enterprise health platforms are extremely expensive, excessively featurerich, and generally bloated with medical billing information and other corporate
+compliances unsuitable for the scope of a provincial non-governmental
+organization (NGO). Instead of generic configurations, a bespoke RBAC structure
+with specialized roles for the Autism Society Philippines (ASP)-Laguna Chapter
+will be implemented, supporting Chapter Officers, Care Coordinators, and System
+Administrators. This configuration restricts interactive data access to authorized
+individuals while generating deterministic log trails, satisfying foundational
+security models highlighted by researchers to guarantee that operations remain
+verified, auditable, and secure (Oleshchuk, 2021).","Conceptual Framework
+Figure 1. Conceptual Framework of the Proposed Beneficiary Records and Referral Reporting System
+Figure 1 presents the conceptual framework of the proposed Beneficiary Records
+and Referral Reporting System for the Autism Society Philippines – Laguna
+Chapter, which is based on the Agile development methodology. The framework
+begins with the Initialization phase, where the project requirements, objectives, and
+user needs are identified. These requirements guide the iterative Agile development
+process, which includes planning, designing, developing, testing, deploying,
+reviewing, and launching system features. After development, the system
+undergoes System Testing to ensure that all functionalities operate correctly and
+meet the specified requirements. It is then evaluated through User Acceptance,
+where users assess the system's usability and effectiveness. The feedback gathered
+from users is used to refine and improve the system, creating a continuous
+development cycle that ensures the proposed system remains responsive to the
+operational needs of the Autism Society Philippines – Laguna Chapter.
+Strengths
+SWOT ANALYSIS
+●
+Directly
+addresses a
+documented
+operational
+need of ASP–
+Laguna
+●
+Eliminates
+manual, errorprone Excelbased reporting
+●
+Generates both
+weekly and
+monthly referral
+summaries
+automatically
+•
+•
+•
+Weaknesses
+Opportunities
+Informal
+stakeholder
+interviews lack
+formal
+documentation,
+weakening the
+evidence base
+●
+Small beneficiary
+count (under 50)
+may limit the
+system’s
+perceived
+scalability
+LAN-only
+deployment
+prevents remote
+access for staff
+working off-site
+●
+Formal
+interview
+documentation
+can be
+completed
+before defense
+to strengthen
+the evidence
+base
+System
+architecture can
+be extended to
+other ASP
+chapters with
+minimal
+modification
+Threats
+●
+Staff resistance to
+adopting a new
+system after
+years of relying
+on Excel
+●
+Low technical
+literacy among
+administrative
+staff may
+increase training
+time
+●
+Absence of
+internet
+connectivity
+backup may
+cause disruption
+●
+●
+●
+Role-based
+access control
+and audit
+logging ensure
+data
+accountability
+LAN
+deployment
+eliminates
+internet
+dependency and
+subscription
+costs
+Covers all core
+data fields:
+demographics,
+diagnosis,
+referrals,
+attendance,
+guardian
+contacts
+•
+•
+•
+No mobile access
+— staff must be at
+a networked
+computer to use
+the system
+Historical data
+migration from
+Excel files is
+manual and
+dependent on
+existing data
+quality
+Team must
+maintain the
+system postdeployment
+without
+guaranteed
+technical support
+●
+●
+●
+●","","","References
+Dashboard
+analytics may
+surface referral
+trends that
+inform program
+planning and
+funding
+proposals
+Could serve as
+a model for
+other disabilityfocused NGOs
+managing
+similar
+beneficiary data
+Agile
+development
+methodology
+allows iterative
+refinement
+based on staff
+feedback
+Potential to add
+cloud
+deployment or
+mobile access
+in a future
+iteration
+during network
+failures
+●
+Project scope
+may expand
+(scope creep) if
+additional
+features are
+requested middevelopment
+●
+Data privacy
+risks if
+beneficiary
+information is not
+properly secured
+at the database
+level
+●
+Organizational
+changes at ASP–
+Laguna (staff
+turnover,
+restructuring)
+may affect
+project continuity
+1. Al-Busaidi, A. M., & Al-Badi, A. H. (2021). The role of automated reporting
+systems in enhancing organizational performance. Journal of Information &
+Knowledge Management, 20(03), Article 2150031.
+https://doi.org/10.1142/S021964922150031X
+2. Ancker, J. S., Reider, A. C., & Silver, M. (2021). Closing the loop: Tracking
+referrals in community health centers. Annals of Family Medicine, 19(4),
+312–319. https://doi.org/10.1370/afm.2694
+3. Bonterra. (2024). Bonterra case management: Advanced reporting and
+analytics for non-profit performance tracking. https://www.bonterratech.com/
+4. Cresswell, K., Sheikh, A., Franklin, B. D., Krasuska, M., Nguyen, H. T.,
+Hinder, S., Lane, W., Mozaffar, H., Mason, K., Eason, S., Cudmore, B., &
+Williams, R. (2020). Key challenging factors in the implementation of
+electronic health record systems of hospitals: A systematic review. BMC
+Medical Informatics and Decision Making, 20(1), 1–12.
+https://doi.org/10.1186/s12911-020-01142-2
+5. DHIS2. (2023). DHIS2 Tracker: Managing individual longitudinal data for
+public health and social programs (Version 2.40). DHIS2 Documentation.
+https://docs.dhis2.org/
+6. Franklin, M., Johnson, L., & Smith, T. (2022). Interactive data visualization
+dashboards for tracking developmental disability services. Journal of Special
+Education Technology, 37(2), 211–224.
+https://doi.org/10.1177/01626434211021340
+7. Katz, A. S., Green, M. E., & Carroll, J. C. (2022). Closing the loop: A multisite study on electronic referral tracking and its impact on care coordination
+continuity. International Journal of Care Coordination, 26(1), 12–24.
+https://doi.org/10.1177/20534345221089012
+8. Khairat, S., Coleman, C., & Newlin, T. (2021). Designing an interactive
+dashboard for tracking community health outcomes. Applied Clinical
+Informatics, 12(03), 670–679. https://doi.org/10.1055/s-0041-1731739
+9. MacDonald, A., Johnstone, S., & Taylor, P. (2022). Standardization of data
+elements for developmental and neurodevelopmental conditions within health
+records. International Journal of Medical Informatics, 160, Article 104692.
+https://doi.org/10.1016/j.ijmedinf.2022.104692
+10. Microsoft. (2023). Security and compliance in Microsoft Cloud for
+Healthcare: Managing access control and audit tracking. Microsoft Tech
+Documentation. https://learn.microsoft.com/en-us/industry/healthcare/
+11. Oleshchuk, V. (2021). Access control in health information systems: A
+security review. IEEE Access, 9, 84321–84335.
+https://doi.org/10.1109/ACCESS.2021.3087211
+12. OpenEMR. (2023). OpenEMR standard data modules: Clinical and
+administrative tracking (Version 7.0.1). OpenEMR Project Documentation.
+https://www.open-emr.org/
+13. Puri, J., Rathore, S., & Kapoor, R. (2023). Digitalization of monitoring and
+evaluation systems in non-governmental organizations. Evaluation and
+Program Planning, 97, Article 102213.
+https://doi.org/10.1016/j.evalprogplan.2023.102213
+14. Salesforce. (2022). Nonprofit Cloud data model: Managing constituents and
+program participants. Salesforce Developer Documentation.
+https://developer.salesforce.com/docs/
+15. Sligo, J., Gauld, R., & Vila, V. (2021). Automated data aggregation and
+reporting in community care. Health Informatics Journal, 27(2), 1–15.
+https://doi.org/10.1177/14604582211011234
+16. Social Work Portal. (2024). Case Management Hub: Client journey, referral
+workflows, and session tracking for social service agencies.
+https://www.socialworkportal.com/
+17. Solanas, A., Casino, F., & Patsakis, C. (2021). Privacy-preserving social
+welfare and healthcare registries: Challenges, requirements, and architectural
+design principles. Computer Standards & Interfaces, 76, Article 103509.
+https://doi.org/10.1016/j.csi.2021.103509
+18. Vaghefi, I., & Tulu, B. (2020). Guidelines for designing interactive health
+dashboards: A systematic review. Communications of the Association for
+Information Systems, 47, 560–585. https://doi.org/10.17705/1CAIS.04724
+19. World Health Organization. (2021). Digital health platform handbook:
+Building a digital information infrastructure for health. World Health
+Organization. https://www.who.int/publications/i/item/9789240020948
+20. Zhang, L., Wang, T., & Liu, Y. (2022). Designing tamper-evident audit
+logging mechanisms for cloud-based electronic medical records. Journal of
+Systems Architecture, 129, Article 102615.
+https://doi.org/10.1016/j.sysarc.2022.102615
+21. Carraro, L., Robinson, A., Hakeem, B., Manlapaz, A., & Agcaoili, R. (2023).
+Disability related costs of children with disabilities in the Philippines. MDPI
+AG. https://doi.org/10.20944/preprints202304.1132.v1 Cited by: 17
+22. Cordero Jr., D. A. (n.d.). Children with intellectual and developmental
+disabilities in the Philippines: Challenges and interventions. Global Pediatric
+Health. https://pmc.ncbi.nlm.nih.gov/articles/PMC10958795/
+23. Fernandez, J. J. (n.d.). Implementation of manual records management
+system. International Journal of Advanced Multidisciplinary Studies.
+https://www.ijams-bbp.net/wp-content/uploads/2026/01/6-IJAMS-JUNE2025-930-938.pdf
+24. Fernandez, J. J. (2025). Implementation of manual records management
+system. International Journal of Advanced Multidisciplinary Studies, 5(6),
+930–938. https://www.ijams-bbp.net/wp-content/uploads/2026/01/6-IJAMSJUNE-2025-930-938.pdf
+25. Ismayılov, I. (2026). Centralized identity and access management for
+distributed services. The Scientific Heritage, (183), 12–19.
+https://www.scientific-heritage.com/wp-content/uploads/2026/04/Thescientific-heritage-No-183-183-2026.pdf
+26. Mohammed, U. M. (2025). Cyber threat in drone systems: Bridging real-time
+security, legal admissibility, and digital forensic solution readiness. Frontiers
+in Communications and Networks, 6, 1–15.
+https://www.frontiersin.org/journals/communications-andnetworks/articles/10.3389/frcmn.2025.1661928/full Cited by: 13
+27. Vornhagen, H. (2026). Design practices for data dashboards in health care:
+Scoping review. Journal of Medical Internet Research, 28(1), e77361.
+https://www.jmir.org/2026/1/e77361/ Cited by: 5"

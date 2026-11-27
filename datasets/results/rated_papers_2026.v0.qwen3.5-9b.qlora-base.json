@@ -1,0 +1,72 @@
+{
+ "2026-CS-01": {
+  "score": 72,
+  "verdict": "Disapproved",
+  "seconds": 37,
+  "model": "qwen3.5:9b",
+  "quotes": [
+   7,
+   7
+  ]
+ },
+ "2026-CS-03": {
+  "score": 68,
+  "verdict": "Disapproved",
+  "seconds": 39,
+  "model": "qwen3.5:9b",
+  "quotes": [
+   4,
+   7
+  ]
+ },
+ "2026-CS-05": {
+  "score": 62,
+  "verdict": "Disapproved",
+  "seconds": 32,
+  "model": "qwen3.5:9b",
+  "quotes": [
+   4,
+   8
+  ]
+ },
+ "2026-IT-01": {
+  "score": 72,
+  "verdict": "Disapproved",
+  "seconds": 45,
+  "model": "qwen3.5:9b",
+  "quotes": [
+   3,
+   7
+  ]
+ },
+ "2026-IT-02": {
+  "score": 72,
+  "verdict": "Disapproved",
+  "seconds": 34,
+  "model": "qwen3.5:9b",
+  "quotes": [
+   3,
+   6
+  ]
+ },
+ "2026-IT-03": {
+  "score": 72,
+  "verdict": "Disapproved",
+  "seconds": 47,
+  "model": "qwen3.5:9b",
+  "quotes": [
+   4,
+   8
+  ]
+ },
+ "2026-IT-04": {
+  "score": 72,
+  "verdict": "Disapproved",
+  "seconds": 48,
+  "model": "qwen3.5:9b",
+  "quotes": [
+   3,
+   10
+  ]
+ }
+}

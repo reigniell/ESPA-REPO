@@ -1,0 +1,142 @@
+<!doctype html>
+<!-- Level 1 data flow diagram of ESPA (Gane–Sarson notation). Rendered to thesis/figures/dfd_level1.png by
+     scripts/render_figures.py. Laid out by Graphviz (Viz.js, loaded at a pinned version, so rendering needs internet).
+     One row per process: outside parties on the left, the process, its data stores on the right. A party or store used
+     by several processes is drawn in each row, and every copy carries the Gane–Sarson duplicate mark: a diagonal line in
+     a party's lower right corner, an extra vertical line in a store's ID box.
+     Processes match the server modules (backend/modules/*); stores group the tables in backend/db.ts:
+     D1 users + sessions, D2 proposals + assigned_reviewers, D7 chats + chat_messages.
+     Balanced with the context diagram (context_diagram.html): every flow there appears here.
+     Colours, the same in every thesis diagram: people green, ESPA's processes blue, data stores gray, the AI model amber. -->
+<meta charset="utf-8">
+<style>body { margin: 0; background: #fff; } svg { display: block; }</style>
+<script src="https://cdn.jsdelivr.net/npm/@viz-js/viz@3.31.0/dist/viz-global.js"></script>
+<script>
+const proc = (id, num, name) => `${id} [shape=box, style="rounded,filled", fillcolor="#eaf1f8", color="#2f5d8a", width=2.2, height=1.0, label=<<TABLE BORDER="0" CELLSPACING="0" CELLPADDING="4" COLOR="#2f5d8a"><TR><TD BORDER="1" SIDES="B">${num}</TD></TR><TR><TD>${name}</TD></TR></TABLE>>];`;
+const store = (id, num, name) => `${id} [class="store", shape=plain, label=<<TABLE BORDER="0" CELLSPACING="0" CELLPADDING="6" COLOR="#555555" BGCOLOR="#f1f1f1"><TR><TD BORDER="1" SIDES="TBLR" WIDTH="40">${num}</TD><TD BORDER="1" SIDES="TB" WIDTH="130" ALIGN="LEFT">${name}</TD></TR></TABLE>>];`;
+const party = (id, name) => `${id} [class="party", shape=box, style=filled, fillcolor="#e6f2ef", color="#00695c", penwidth=2, width=1.5, height=0.6, label=<<B>${name}</B>>];`;
+const ai = (id) => `${id} [class="party", shape=box, style=filled, fillcolor="#fdf1dc", color="#9a6b00", penwidth=2, width=1.5, height=0.6, label=<<B>Local AI model<BR/>(Ollama, Qwen 3.5 9B)</B>>];`;
+
+// Every edge is written left to right (party → process → store) so the layout keeps that column order;
+// dir=back draws the arrow the other way, for data going to a party or read from a store.
+const dot = `digraph DFD {
+  graph [rankdir=LR, fontname="Arial", nodesep=0.35, ranksep=1.7, pad=0.3, splines=true, newrank=true];
+  node [fontname="Arial", fontsize=14];
+  edge [fontname="Arial", fontsize=11, arrowsize=0.8];
+
+  ${party('s1', 'Student')} ${party('f1', 'Faculty')} ${party('a1', 'Admin')}
+  ${proc('p1', '1.0', 'Manage accounts')}
+  ${store('d1', 'D1', 'Users')}
+  s1 -> p1 [label="registration, login,\\nprofile changes"];
+  f1 -> p1 [label="login, profile changes"];
+  a1 -> p1 [label="login, profile changes,\\naccount details"];
+  a1 -> p1 [dir=back, label="account list"];
+  p1 -> d1 [label="new and changed\\naccounts, sessions"];
+  p1 -> d1 [dir=back, label="stored accounts"];
+
+  ${party('s2', 'Student')}
+  ${proc('p2', '2.0', 'Write proposal and<BR/>request reviews')}
+  ${store('d1b', 'D1', 'Users')} ${store('d2', 'D2', 'Proposals')} ${store('d5', 'D5', 'Notifications')}
+  s2 -> p2 [label="concept paper,\\nchosen reviewers"];
+  s2 -> p2 [dir=back, label="saved proposals"];
+  p2 -> d1b [dir=back, label="faculty list"];
+  p2 -> d2 [label="proposals,\\nreview requests"];
+  p2 -> d2 [dir=back, label="saved proposals"];
+  p2 -> d5 [label="review request"];
+
+  ${party('s3', 'Student')}
+  ${proc('p3', '3.0', 'Evaluate proposal')}
+  ${store('d2b', 'D2', 'Proposals')} ${store('d6', 'D6', 'Past research')} ${store('d3', 'D3', 'Evaluations')} ${ai('o1')}
+  s3 -> p3 [label="evaluation request"];
+  s3 -> p3 [dir=back, label="results, feedback,\\nsimilar studies"];
+  p3 -> d2b [dir=back, label="concept paper"];
+  p3 -> d6 [dir=back, label="past titles\\nand abstracts"];
+  p3 -> d3 [label="evaluation"];
+  p3 -> o1 [label="scoring and\\nduplicate prompts"];
+  p3 -> o1 [dir=back, label="model answers"];
+
+  ${party('f2', 'Faculty')} ${party('s4', 'Student')}
+  ${proc('p4', '4.0', 'Review proposal')}
+  ${store('d2c', 'D2', 'Proposals')} ${store('d3b', 'D3', 'Evaluations')} ${store('d4', 'D4', 'Reviews')} ${store('d5b', 'D5', 'Notifications')}
+  f2 -> p4 [label="review: score,\\nverdict, comments"];
+  f2 -> p4 [dir=back, label="papers to review"];
+  s4 -> p4 [dir=back, label="faculty reviews"];
+  p4 -> d2c [dir=back, label="assigned papers"];
+  p4 -> d3b [dir=back, label="ESPA evaluation"];
+  p4 -> d4 [label="review"];
+  p4 -> d5b [label="review notice"];
+
+  ${party('s5', 'Student')}
+  ${proc('p5', '5.0', 'Brainstorm with<BR/>AI personas')}
+  ${store('d2d', 'D2', 'Proposals')} ${store('d3c', 'D3', 'Evaluations')} ${store('d6b', 'D6', 'Past research')} ${store('d7', 'D7', 'Chats')} ${ai('o2')}
+  s5 -> p5 [label="chat message"];
+  s5 -> p5 [dir=back, label="persona replies"];
+  p5 -> d2d [dir=back, label="concept paper"];
+  p5 -> d3c [dir=back, label="latest evaluation"];
+  p5 -> d6b [dir=back, label="related studies"];
+  p5 -> d7 [label="new messages"];
+  p5 -> d7 [dir=back, label="conversation history"];
+  p5 -> o2 [label="chat prompt"];
+  p5 -> o2 [dir=back, label="reply"];
+
+  ${party('a2', 'Admin')}
+  ${proc('p6', '6.0', 'Manage past research')}
+  ${store('d6c', 'D6', 'Past research')}
+  a2 -> p6 [label="past research\\n(CSV file)"];
+  a2 -> p6 [dir=back, label="past research list"];
+  p6 -> d6c [label="past research"];
+
+  ${party('s6', 'Student')} ${party('f3', 'Faculty')}
+  ${proc('p7', '7.0', 'Show notifications')}
+  ${store('d5c', 'D5', 'Notifications')}
+  s6 -> p7 [label="marked as read"];
+  s6 -> p7 [dir=back, label="notifications"];
+  f3 -> p7 [label="marked as read"];
+  f3 -> p7 [dir=back, label="notifications"];
+  p7 -> d5c [dir=back, label="notifications"];
+  p7 -> d5c [label="read status"];
+
+  ${party('a3', 'Admin')}
+  ${proc('p8', '8.0', 'Oversee the system')}
+  ${store('d1c', 'D1', 'Users')} ${store('d2e', 'D2', 'Proposals')} ${store('d3d', 'D3', 'Evaluations')} ${store('d4b', 'D4', 'Reviews')} ${store('d6d', 'D6', 'Past research')}
+  a3 -> p8 [dir=back, label="overview, all proposals\\nand evaluations"];
+  p8 -> d1c [dir=back, label="account counts"];
+  p8 -> d2e [dir=back, label="proposals"];
+  p8 -> d3d [dir=back, label="evaluations"];
+  p8 -> d4b [dir=back, label="reviews"];
+  p8 -> d6d [dir=back, label="study count"];
+
+  // Keep the processes in one column, in number order from top to bottom.
+  { rank=same; p1; p2; p3; p4; p5; p6; p7; p8; }
+  p1 -> p2 -> p3 -> p4 -> p5 -> p6 -> p7 -> p8 [style=invis];
+}`;
+
+const NS = 'http://www.w3.org/2000/svg';
+const line = (parent, x1, y1, x2, y2, color) => {
+  const l = document.createElementNS(NS, 'line');
+  Object.entries({ x1, y1, x2, y2, stroke: color, 'stroke-width': 1.5 }).forEach(([k, v]) => l.setAttribute(k, v));
+  parent.appendChild(l);
+};
+
+Viz.instance().then((viz) => {
+  const svg = viz.renderSVGElement(dot);
+  document.body.appendChild(svg);
+  // Duplicate marks on every copy of a party or store drawn more than once.
+  // Match copies by their visible text, not by the node id in <title>, which is unique per copy.
+  const nodes = [...svg.querySelectorAll('g.node')].map((g) => ({ g }));
+  const nameOf = (g) => [...g.querySelectorAll('text')].map((t) => t.textContent).join(' ');
+  const counts = {};
+  for (const { g } of nodes) counts[nameOf(g)] = (counts[nameOf(g)] || 0) + 1;
+  for (const { g } of nodes) {
+    if (counts[nameOf(g)] < 2) continue;
+    const box = g.getBBox();
+    if (g.classList.contains('party')) {
+      // A diagonal across the lower right corner.
+      line(g, box.x + box.width - 16, box.y + box.height - 1, box.x + box.width - 1, box.y + box.height - 16, '#00695c');
+    } else if (g.classList.contains('store')) {
+      // A second vertical line inside the ID box, near its left edge.
+      line(g, box.x + 7, box.y + 1, box.x + 7, box.y + box.height - 1, '#555555');
+    }
+  }
+});
+</script>

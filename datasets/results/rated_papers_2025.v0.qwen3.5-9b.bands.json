@@ -1,0 +1,20 @@
+{
+ "2025-CS-01": {
+  "score": 72,
+  "verdict": "Disapproved",
+  "seconds": 271,
+  "model": "qwen3.5:9b"
+ },
+ "2025-CS-05": {
+  "score": 78,
+  "verdict": "Approved with Revisions",
+  "seconds": 321,
+  "model": "qwen3.5:9b"
+ },
+ "2025-CS-08": {
+  "score": 78,
+  "verdict": "Approved with Revisions",
+  "seconds": 310,
+  "model": "qwen3.5:9b"
+ }
+}

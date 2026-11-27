@@ -1,0 +1,5 @@
+Thu Oct 29 01:45:33 PM UTC 2026
+Tesla T4
+ollama version is 0.40.13
+v22.23.4
+0ee29dd Add the trained calibration script and its Colab notebook, before any run

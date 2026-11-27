@@ -1,0 +1,122 @@
+{
+ "2025-CS-01": {
+  "score": 68,
+  "verdict": "Disapproved",
+  "seconds": 288,
+  "model": "qwen3.5:9b"
+ },
+ "2025-CS-05": {
+  "score": 62,
+  "verdict": "Disapproved",
+  "seconds": 322,
+  "model": "qwen3.5:9b"
+ },
+ "2025-CS-08": {
+  "score": 78,
+  "verdict": "Approved with Revisions",
+  "seconds": 354,
+  "model": "qwen3.5:9b"
+ },
+ "2025-CS-16": {
+  "score": 68,
+  "verdict": "Disapproved",
+  "seconds": 358,
+  "model": "qwen3.5:9b"
+ },
+ "2025-CS-17": {
+  "score": 62,
+  "verdict": "Disapproved",
+  "seconds": 131,
+  "model": "qwen3.5:9b"
+ },
+ "2025-CS-18": {
+  "score": 62,
+  "verdict": "Disapproved",
+  "seconds": 162,
+  "model": "qwen3.5:9b"
+ },
+ "2025-CS-20": {
+  "score": 42,
+  "verdict": "Disapproved",
+  "seconds": 164,
+  "model": "qwen3.5:9b"
+ },
+ "2025-CS-21": {
+  "score": 62,
+  "verdict": "Disapproved",
+  "seconds": 179,
+  "model": "qwen3.5:9b"
+ },
+ "2025-CS-23": {
+  "score": 68,
+  "verdict": "Disapproved",
+  "seconds": 246,
+  "model": "qwen3.5:9b"
+ },
+ "2025-CS-03": {
+  "score": 72,
+  "verdict": "Disapproved",
+  "seconds": 209,
+  "model": "qwen3.5:9b"
+ },
+ "2025-CS-06": {
+  "score": 68,
+  "verdict": "Disapproved",
+  "seconds": 359,
+  "model": "qwen3.5:9b"
+ },
+ "2025-CS-07": {
+  "score": 42,
+  "verdict": "Disapproved",
+  "seconds": 192,
+  "model": "qwen3.5:9b"
+ },
+ "2025-CS-09": {
+  "score": 62,
+  "verdict": "Disapproved",
+  "seconds": 252,
+  "model": "qwen3.5:9b"
+ },
+ "2025-CS-10": {
+  "score": 62,
+  "verdict": "Disapproved",
+  "seconds": 279,
+  "model": "qwen3.5:9b"
+ },
+ "2025-CS-13": {
+  "score": 68,
+  "verdict": "Disapproved",
+  "seconds": 202,
+  "model": "qwen3.5:9b"
+ },
+ "2025-CS-14": {
+  "score": 42,
+  "verdict": "Disapproved",
+  "seconds": 235,
+  "model": "qwen3.5:9b"
+ },
+ "2025-10": {
+  "score": 62,
+  "verdict": "Disapproved",
+  "seconds": 214,
+  "model": "qwen3.5:9b"
+ },
+ "2025-16": {
+  "score": 62,
+  "verdict": "Disapproved",
+  "seconds": 136,
+  "model": "qwen3.5:9b"
+ },
+ "2025-17": {
+  "score": 42,
+  "verdict": "Disapproved",
+  "seconds": 175,
+  "model": "qwen3.5:9b"
+ },
+ "2025-18": {
+  "score": 42,
+  "verdict": "Disapproved",
+  "seconds": 124,
+  "model": "qwen3.5:9b"
+ }
+}

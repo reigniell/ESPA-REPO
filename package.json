@@ -1,0 +1,32 @@
+{
+  "name": "espa",
+  "private": true,
+  "type": "module",
+  "workspaces": [
+    "backend",
+    "frontend"
+  ],
+  "engines": {
+    "node": ">=22.18"
+  },
+  "scripts": {
+    "dev": "node scripts/dev.ts",
+    "test": "node --test \"backend/**/*.test.ts\"",
+    "typecheck": "tsc -p backend && tsc -p frontend",
+    "build": "npm run build -w frontend",
+    "start": "node backend/index.ts",
+    "seed": "node backend/seed.ts",
+    "evaluate": "node backend/evaluate.ts",
+    "calibrate": "node backend/calibrate.ts",
+    "qlora-data": "node backend/qlora-data.ts",
+    "qlora-compare": "node backend/qlora-compare.ts",
+    "compare-pilot": "node backend/compare-pilot.ts",
+    "trials": "node backend/trials.ts",
+    "duplicate-test": "node backend/duplicate-test.ts",
+    "performance": "node backend/performance.ts"
+  },
+  "devDependencies": {
+    "@types/node": "^26.6.5",
+    "typescript": "^7.0.2"
+  }
+}

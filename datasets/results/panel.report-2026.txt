@@ -1,0 +1,50 @@
+
+> evaluate
+> node backend/evaluate.ts datasets/final/rated_papers_2026 v0 panel
+
+[1/7] 2026-CS-01 … (node:12493) ExperimentalWarning: SQLite is an experimental feature and might change at any time
+(Use `node --trace-warnings ...` to show where the warning was created)
+72 Disapproved (70 s)
+[2/7] 2026-CS-03 … 68 Disapproved (51 s)
+[3/7] 2026-CS-05 … 62 Disapproved (47 s)
+[4/7] 2026-IT-01 … 72 Disapproved (62 s)
+[5/7] 2026-IT-02 … 78 Approved with Revisions (55 s)
+[6/7] 2026-IT-03 … 78 Approved with Revisions (53 s)
+[7/7] 2026-IT-04 … 78 Approved with Revisions (54 s)
+
+ESPA vs. the panel — rated_papers_2026, version v0, prompt evaluation-panel.md, model qwen3.5:9b
+Papers: 6 with panel scores, 1 Disapproved without a score, 0 not scored by ESPA
+
+Scored papers (n = 6)
+  MAE                12.09  [95% CI 9.24 to 14.66] points
+  Pearson r          0.80  [95% CI -0.25 to 1.00]
+  QWK                0.19  [95% CI -0.02 to 0.39]
+  Baseline MAE       3.06 points (always predicting the panel's mean, 83.8); ESPA must beat this
+
+Verdicts (n = 7)
+  Agreement          14  [95% CI 0 to 43] %
+  By text source     original files (2025-CS-NN): 1 of 7; old workbook sections only (2025-NN): 0 of 0
+  Disapproved papers scored below 75 by ESPA: 0 of 1
+  Pass/fail          ESPA 2 of 7; length only 6 of 7
+  Pass/fail, original files only   ESPA 2 of 7; length only 6 of 7
+                     (length only: pass when the paper is longer than a cutoff fitted on the other papers; ESPA must beat this)
+  Ranking AUC        ESPA 0.17; length only 0.17
+  Ranking AUC, original files only   ESPA 0.17; length only 0.17
+                     (chance a paper the panel passed scores above one it failed; 0.5 = chance)
+
+Panelist to panelist (the realistic best; papers with 2+ scores: 6)
+  MAE                2.14 points
+  ICC(1,1)           0.82 (one-way random, absolute agreement, single rater)
+
+Time per paper: 56 s average, 70 s slowest
+
+Per paper (panel average → ESPA):
+  2026-CS-01  83.3 → 72.0
+  2026-CS-03  84.0 → 68.0
+  2026-CS-05  75.0 → 62.0
+  2026-IT-01  87.8 → 72.0
+  2026-IT-02  88.0 → 78.0
+  2026-IT-03  84.4 → 78.0
+  2026-IT-04  Disapproved → 78.0
+
+Version v0 (SPEC "Versions to compare"). With this few papers the intervals are wide; see SPEC "Minimum size".

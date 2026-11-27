@@ -1,0 +1,20 @@
+{
+ "date": "2026-10-27T06:13:44.664Z",
+ "machine": {
+  "hostname": "jetragon",
+  "cpu": "AMD Ryzen 5 5600G with Radeon Graphics",
+  "threads": 12,
+  "ramGb": 31.2,
+  "os": "Linux 6.18.55-2-cachyos-lts"
+ },
+ "model": "qwen3.5:9b",
+ "modelSizeGb": 6.1,
+ "modelInGpuGb": 0,
+ "paper": "2026-IT-01",
+ "program": "BSIT",
+ "loadSeconds": 3,
+ "evaluationSeconds": 411,
+ "ramUsedBeforeLoadGb": 5.4,
+ "ramUsedPeakGb": 12.8,
+ "score": 72
+}

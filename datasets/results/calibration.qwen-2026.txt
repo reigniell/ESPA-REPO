@@ -1,0 +1,10 @@
+> evaluate
+> node backend/evaluate.ts datasets/final/rated_papers_2026 v0
+
+[1/7] 2026-CS-01 … 72 Disapproved (160 s)
+[2/7] 2026-CS-03 … 68 Disapproved (44 s)
+[3/7] 2026-CS-05 … 62 Disapproved (38 s)
+[4/7] 2026-IT-01 … 72 Disapproved (51 s)
+[5/7] 2026-IT-02 … 72 Disapproved (39 s)
+[6/7] 2026-IT-03 … 72 Disapproved (54 s)
+[7/7] 2026-IT-04 … 72 Disapproved (55 s)

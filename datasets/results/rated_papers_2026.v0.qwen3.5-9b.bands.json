@@ -1,0 +1,44 @@
+{
+ "2026-CS-01": {
+  "score": 78,
+  "verdict": "Approved with Revisions",
+  "seconds": 264,
+  "model": "qwen3.5:9b"
+ },
+ "2026-CS-03": {
+  "score": 78,
+  "verdict": "Approved with Revisions",
+  "seconds": 366,
+  "model": "qwen3.5:9b"
+ },
+ "2026-CS-05": {
+  "score": 78,
+  "verdict": "Approved with Revisions",
+  "seconds": 232,
+  "model": "qwen3.5:9b"
+ },
+ "2026-IT-01": {
+  "score": 78,
+  "verdict": "Approved with Revisions",
+  "seconds": 376,
+  "model": "qwen3.5:9b"
+ },
+ "2026-IT-02": {
+  "score": 78,
+  "verdict": "Approved with Revisions",
+  "seconds": 218,
+  "model": "qwen3.5:9b"
+ },
+ "2026-IT-03": {
+  "score": 78,
+  "verdict": "Approved with Revisions",
+  "seconds": 262,
+  "model": "qwen3.5:9b"
+ },
+ "2026-IT-04": {
+  "score": 82,
+  "verdict": "Approved with Revisions",
+  "seconds": 410,
+  "model": "qwen3.5:9b"
+ }
+}

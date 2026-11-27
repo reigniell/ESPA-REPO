@@ -1,0 +1,738 @@
+{
+ "exact|2026-CS4A-01": {
+  "similarTitles": [
+   {
+    "code": "2026-CS4A-01",
+    "title": "IMAGE-BASED ANALYSIS FOR EARLY DETECTION AND CLASSIFICATION OF FELINE DERMATOLOGICAL DISORDERS USING CONVOLUTIONAL NEURAL NETWORKS",
+    "program": "BSCS",
+    "year": 2026,
+    "similarityPercent": 100
+   }
+  ],
+  "shortlist": [
+   {
+    "code": "2026-CS4A-01",
+    "title": "IMAGE-BASED ANALYSIS FOR EARLY DETECTION AND CLASSIFICATION OF FELINE DERMATOLOGICAL DISORDERS USING CONVOLUTIONAL NEURAL NETWORKS",
+    "abstract": "In the welfare of animals, feline dermatological problems remain to be considered a common but sometimes disregarded issue, especially in household cats where early symptoms may be challenging to detect without professional assessment. Cats with ringworm, feline acne, general dermatitis, and mange may have severe skin diseases and pain if these conditions are not identified promptly. Despite its effectiveness, manual diagnosis by visual inspection by veterinarians may not always be readily available, particularly in distant places or limited resources. This study offers a deep learning and computer vision-based artificial intelligence method for the early identification and categorization of feline skin conditions. The system was created using a PyTorch-implemented Convolutional Neural Network (CNN) framework that made use of the ResNet, EfficientNet, and MobileNet transfer learning models. Annotated photos of feline skin problems collected from verified databases and internet sources like Kaggle, Roboflow, Github Repositories and other social media platforms that are later validated by veterinary professionals, constitute the dataset. In order to identify the best architecture for classification performance across four disease categories: ringworm, feline acne, general dermatitis, and mange, the models were trained and assessed. The models that were put into practice showed similar performance across architectures, with EfficientNetV2s achieving the best accuracy at 85%, followed by ResNet50 at 84% and MobileNetV2 at 84%. In order to enable real-time derivation and accessibility, the trained model was deployed by integrating it into a mobile application using Flutter Software, utilizing a Flask API and hosting it on Hugging Face's free hosting services. By offering a technological tool that improves veterinary assessment rather than replacing the place of expert diagnosis, the system intends to promote early detection and awareness of feline skin conditions. Overall, the study shows how artificial intelligence may be used to improve animal welfare by providing easily accessible and effective disease detection methods.",
+    "program": "BSCS",
+    "year": 2026,
+    "similarityPercent": 100
+   },
+   {
+    "code": "2026-CS4A-06",
+    "title": "TOMVTO: A WEB-BASED APPLICATION UTILIZING AN IMAGE-BASED DEEP LEARNING APPROACH IN CLASSIFYING AND PREDICTING TOMATO SEEDS VIABILITY",
+    "abstract": "Tomato is a staple ingredient that made it a high demand crop in the Philippines. Many farmers plant tomato seeds manually which results in a problem of some seeds not being successfully germinated, this results in waste of resources and time. This study aims to develop a web-based application that uses image-based deep learning models in classifying and predicting tomato seed’s viability. To implement the study, the researchers experimented with ResNet50, MobileNetV2, EfficientNetB0, Custom Convolutional Neural Networks (CNN), and YOLOv11s using the online Cherry Tomato dataset from Kaggle and curated Roma and Rio Grande dataset resulting to 5,354 images per single seed. After different testing, the Custom CNN shows an effective prediction and classification in single seed with balanced 98% performance metrics. On the multiple seed detection and prediction, YOLOv11s was the model used with 99% mAP50. In the system, Custom CNN was implemented in single seed prediction and YOLOv11s + Custom CNN was implemented in the multi-seed prediction, both showing their effective prediction and classification in tomato seed's viability.",
+    "program": "BSCS",
+    "year": 2026,
+    "similarityPercent": 21
+   },
+   {
+    "code": "2026-CS4A-05",
+    "title": "INTELLIGENT SYSTEM FOR QUEEN CELL MATURITY TRACKING AND BROOD PATTERN ANALYSIS TO DETECT EARLY COLONY COLLAPSE IN HONEY BEE APICULTURE",
+    "abstract": "Honeybee colony collapse remains a pressing concern in modern apiculture, often caused by queen failure, brood irregularities, and the delayed detection of reproductive instability within hives. Manual inspections are the most common method of checking, but they are labor-intensive, time-consuming, and prone to human errors, making early interventions difficult. This study offers a modern approach using deep learning and computer vision to support early detection through queen cell stage maturity detection and brood pattern anomaly analysis. The system was built following an iterative system development methodology and trained using 4,565 annotated queen cell images and 4,500 brood images from beekeeping farms and online sources. Multiple deep learning models were implemented and compared, determining the most effective method. Initially, Mask R-CNN and Faster R-CNN, were used as the baseline models and achieved moderate performance scores (overall AP ~54–57%). While Mask R-CNN performed better in generating segmentation masks for matured cells, Faster R-CNN showed stronger classification performance for failed and matured cells but struggled with predicting capped and small cells. Through employing RF-DETR, the model achieved improved results (mAP@50: 94.3%, precision: 95.0%, recall: 92.6%), emphasizing the significance of the dataset and preprocessing. The YOLO v11 Large and Medium models were also employed to detect and segment queen cell features. The Medium model slightly outperformed the Large model across five cell classes (mAP@50: 98.5% vs. 98.1%, precision: 95.6% vs. 94.7%, recall: 95.0% vs. 95.2%). Overall, YOLO v11 Medium ranked the highest for queen cell maturity classification (mAP@50 of 91.3%, precision of 97.6%, and recall of 90.4%). For brood stage analysis, the same model detected eggs, larvae, and pupae, achieving an overall mAP@50 of 87.2%, precision of 81.2%, and recall of 84.9%, though egg detection remained challenging due to small size and subtle features.",
+    "program": "BSCS",
+    "year": 2026,
+    "similarityPercent": 19
+   }
+  ],
+  "warnings": [
+   {
+    "kind": "similar-title",
+    "code": "2026-CS4A-01",
+    "title": "IMAGE-BASED ANALYSIS FOR EARLY DETECTION AND CLASSIFICATION OF FELINE DERMATOLOGICAL DISORDERS USING CONVOLUTIONAL NEURAL NETWORKS",
+    "program": "BSCS",
+    "year": 2026,
+    "similarityPercent": 100
+   },
+   {
+    "kind": "research-overlap",
+    "code": "2026-CS4A-01",
+    "title": "IMAGE-BASED ANALYSIS FOR EARLY DETECTION AND CLASSIFICATION OF FELINE DERMATOLOGICAL DISORDERS USING CONVOLUTIONAL NEURAL NETWORKS",
+    "year": 2026,
+    "severity": "high",
+    "reason": "The new proposal and study 2026-CS4A-01 are identical in title, problem statement, methodology (CNN with ResNet/EfficientNet/MobileNet), dataset sources, performance metrics (EfficientNetV2s at 85%), deployment stack (Flutter/Flask/Hugging Face), and overall goal. This is essentially the same project."
+   }
+  ],
+  "seconds": 126
+ },
+ "exact|2026-CS4A-05": {
+  "similarTitles": [
+   {
+    "code": "2026-CS4A-05",
+    "title": "INTELLIGENT SYSTEM FOR QUEEN CELL MATURITY TRACKING AND BROOD PATTERN ANALYSIS TO DETECT EARLY COLONY COLLAPSE IN HONEY BEE APICULTURE",
+    "program": "BSCS",
+    "year": 2026,
+    "similarityPercent": 100
+   }
+  ],
+  "shortlist": [
+   {
+    "code": "2026-CS4A-05",
+    "title": "INTELLIGENT SYSTEM FOR QUEEN CELL MATURITY TRACKING AND BROOD PATTERN ANALYSIS TO DETECT EARLY COLONY COLLAPSE IN HONEY BEE APICULTURE",
+    "abstract": "Honeybee colony collapse remains a pressing concern in modern apiculture, often caused by queen failure, brood irregularities, and the delayed detection of reproductive instability within hives. Manual inspections are the most common method of checking, but they are labor-intensive, time-consuming, and prone to human errors, making early interventions difficult. This study offers a modern approach using deep learning and computer vision to support early detection through queen cell stage maturity detection and brood pattern anomaly analysis. The system was built following an iterative system development methodology and trained using 4,565 annotated queen cell images and 4,500 brood images from beekeeping farms and online sources. Multiple deep learning models were implemented and compared, determining the most effective method. Initially, Mask R-CNN and Faster R-CNN, were used as the baseline models and achieved moderate performance scores (overall AP ~54–57%). While Mask R-CNN performed better in generating segmentation masks for matured cells, Faster R-CNN showed stronger classification performance for failed and matured cells but struggled with predicting capped and small cells. Through employing RF-DETR, the model achieved improved results (mAP@50: 94.3%, precision: 95.0%, recall: 92.6%), emphasizing the significance of the dataset and preprocessing. The YOLO v11 Large and Medium models were also employed to detect and segment queen cell features. The Medium model slightly outperformed the Large model across five cell classes (mAP@50: 98.5% vs. 98.1%, precision: 95.6% vs. 94.7%, recall: 95.0% vs. 95.2%). Overall, YOLO v11 Medium ranked the highest for queen cell maturity classification (mAP@50 of 91.3%, precision of 97.6%, and recall of 90.4%). For brood stage analysis, the same model detected eggs, larvae, and pupae, achieving an overall mAP@50 of 87.2%, precision of 81.2%, and recall of 84.9%, though egg detection remained challenging due to small size and subtle features.",
+    "program": "BSCS",
+    "year": 2026,
+    "similarityPercent": 100
+   },
+   {
+    "code": "2026-IRREG02",
+    "title": "MORTISCOPE: AN INTELLIGENT FORENSIC SYSTEM FOR PMI ESTIMATION BASED ON THE LIFE CYCLE OF CHRYSOMYA MEGACEPHALA IN FORENSIC IMAGES USING COMPUTER VISION AND MACHINE LEARNING",
+    "abstract": "Forensic entomology in the Philippines is found to be severely limited by the lack of available experts on this field, as well as the unavailability of insect developmental rate data within their surrounding environments. These limitations necessitate labor-intensive manual identification, resulting in delayed analyses and inconsistencies in Post-Mortem Interval (PMI) estimation. To address it, this study designed and developed MORTISCOPE, an intelligent web-based system that applies computer vision and machine learning to handle the identification of Chrysomya megacephala, classify its life stages, and estimate specimen age to support Accumulated Degree Hours (ADH) calculations. A quantitative experimental design was done using a dataset consisted of 40 real-field forensic images, 6,460 larval and pupal images from controlled environment, and 1,407 adult images from iNaturalist. Four object detection architectures which are YOLO11, YOLOv8-P2, Faster R-CNN, and RT-DETR were trained and evaluated, along with Slicing Aided Hyper Inference (SAHI) applied to improve detection of small specimens. Results showed that YOLO11 achieved the best performance, with an F1-score of 69.2% and mAP@50 of 72.0%. Automated and expert evaluations confirmed the system’s technical stability and functional suitability as a preliminary forensic triage tool. Thus, serving as the foundation for modernization of forensic entomology within resource-constrained environments.",
+    "program": "BSCS",
+    "year": 2026,
+    "similarityPercent": 19
+   },
+   {
+    "code": "2026-CS4A-01",
+    "title": "IMAGE-BASED ANALYSIS FOR EARLY DETECTION AND CLASSIFICATION OF FELINE DERMATOLOGICAL DISORDERS USING CONVOLUTIONAL NEURAL NETWORKS",
+    "abstract": "In the welfare of animals, feline dermatological problems remain to be considered a common but sometimes disregarded issue, especially in household cats where early symptoms may be challenging to detect without professional assessment. Cats with ringworm, feline acne, general dermatitis, and mange may have severe skin diseases and pain if these conditions are not identified promptly. Despite its effectiveness, manual diagnosis by visual inspection by veterinarians may not always be readily available, particularly in distant places or limited resources. This study offers a deep learning and computer vision-based artificial intelligence method for the early identification and categorization of feline skin conditions. The system was created using a PyTorch-implemented Convolutional Neural Network (CNN) framework that made use of the ResNet, EfficientNet, and MobileNet transfer learning models. Annotated photos of feline skin problems collected from verified databases and internet sources like Kaggle, Roboflow, Github Repositories and other social media platforms that are later validated by veterinary professionals, constitute the dataset. In order to identify the best architecture for classification performance across four disease categories: ringworm, feline acne, general dermatitis, and mange, the models were trained and assessed. The models that were put into practice showed similar performance across architectures, with EfficientNetV2s achieving the best accuracy at 85%, followed by ResNet50 at 84% and MobileNetV2 at 84%. In order to enable real-time derivation and accessibility, the trained model was deployed by integrating it into a mobile application using Flutter Software, utilizing a Flask API and hosting it on Hugging Face's free hosting services. By offering a technological tool that improves veterinary assessment rather than replacing the place of expert diagnosis, the system intends to promote early detection and awareness of feline skin conditions. Overall, the study shows how artificial intelligence may be used to improve animal welfare by providing easily accessible and effective disease detection methods.",
+    "program": "BSCS",
+    "year": 2026,
+    "similarityPercent": 19
+   }
+  ],
+  "warnings": [
+   {
+    "kind": "similar-title",
+    "code": "2026-CS4A-05",
+    "title": "INTELLIGENT SYSTEM FOR QUEEN CELL MATURITY TRACKING AND BROOD PATTERN ANALYSIS TO DETECT EARLY COLONY COLLAPSE IN HONEY BEE APICULTURE",
+    "program": "BSCS",
+    "year": 2026,
+    "similarityPercent": 100
+   },
+   {
+    "kind": "research-overlap",
+    "code": "2026-CS4A-05",
+    "title": "INTELLIGENT SYSTEM FOR QUEEN CELL MATURITY TRACKING AND BROOD PATTERN ANALYSIS TO DETECT EARLY COLONY COLLAPSE IN HONEY BEE APICULTURE",
+    "year": 2026,
+    "severity": "high",
+    "reason": "Identical title and abstract content indicate this is the exact same project proposal."
+   }
+  ],
+  "seconds": 4
+ },
+ "exact|2026-CS4B-13": {
+  "similarTitles": [
+   {
+    "code": "2026-CS4B-13",
+    "title": "AI-ASSISTED EARLY SCREENING AND MATERNAL RISK STRATIFICATION USING MATERNAL BIOMETRICS AND HEALTH RECORDS IN MUNICIPAL HEALTH OFFICE BAY, LAGUNA",
+    "program": "BSCS",
+    "year": 2026,
+    "similarityPercent": 100
+   }
+  ],
+  "shortlist": [
+   {
+    "code": "2026-CS4B-13",
+    "title": "AI-ASSISTED EARLY SCREENING AND MATERNAL RISK STRATIFICATION USING MATERNAL BIOMETRICS AND HEALTH RECORDS IN MUNICIPAL HEALTH OFFICE BAY, LAGUNA",
+    "abstract": "Maternal mortality remains a critical public health challenge in rural Philippine communities, where limited access to obstetric specialists and diagnostic resources prevents timely identification of high-risk pregnancies. Barangay health workers in municipalities like Bay, Laguna lack clinical decision support tools for preliminary risk assessment, often resulting in delayed referrals and preventable complications. This study developed an AI-assisted maternal risk screening system to address this gap, enabling early detection and stratification of pregnancy risks using routinely collected biometric and health record data. The system implements a dual-model machine learning architecture designed to accommodate varying resource availability across rural health facilities. A comprehensive dataset of 986 maternal health records from the Municipal Health Office of Bay, Laguna was collected, preprocessed, and enhanced with controlled statistical noise to simulate real-world measurement variability. Five clinical features (BMI, systolic blood pressure, diastolic blood pressure, blood glucose level, and hemoglobin level) were selected through multi-method feature analysis incorporating correlation analysis, ANOVA F-scores, mutual information, and Random Forest feature importance rankings. Three supervised learning algorithms (Logistic Regression, Decision Tree, and Random Forest) were comparatively evaluated using stratified train-test splitting. The optimal Model A (Full Model) utilizing all five features achieved 90.58% balanced accuracy with Logistic Regression. To ensure functionality in resource-constrained settings without laboratory capabilities, Model B (Basic Model) was developed using only three readily-measurable features (BMI and blood pressure), achieving 89.90% balanced accuracy, demonstrating that preliminary risk assessment remains highly accurate demonstrating that preliminary risk assessment remains highly accurate even without blood test results. The system was implemented as a hybrid desktop application combining PyQt5 native functionality with HTML/CSS/JavaScript frontend, connected through QWebChannel for bidirectional communication. This architecture provides offline operation, modern responsive interface design, and straightforward deployment as a standalone executable requiring no Python installation. The application features four functional modules (New Assessment, Dashboard, History, and About), with colorcoded risk visualization, population-level analytics, and clinical recommendation generation. Results demonstrate that machine learning-based maternal risk screening is feasible and effective for deployment in rural Philippine healthcare settings. Both models significantly exceed the 85% clinical utility threshold, providing reliable preliminary assessments that can guide referral decisions by frontline health workers. The dualmodel approach ensures system usability across the full spectrum of barangay health infrastructure, from well-equipped municipal health offices to remote rural health stations with minimal diagnostic equipment. This work contributes a practical, deployment-ready solution for reducing maternal mortality through early risk detection and improved clinical decision support in underserved communities.",
+    "program": "BSCS",
+    "year": 2026,
+    "similarityPercent": 100
+   },
+   {
+    "code": "2026-IT-A01",
+    "title": "THE DEVELOPMENT OF A WEB-BASED HOA MANAGEMENT SYSTEM FOR ENHANCED GOVERNANCE AND MEMBER ENGAGEMENT USING FEEDBACK WITH SENTIMENT ANALYSIS AND WORD FREQUENCY-BASED TOPIC CATEGORIZATION IN LYNVILLE HOMES 8",
+    "abstract": "In many residential communities, particularly in developing countries like the Philippines, Homeowners’ Associations (HOAs) continue to rely on manual processes for communication, record-keeping, and governance resulting in inefficiencies, low resident engagement, and limited transparency. This study presents The Development of a Web-based Hoa Management System for Enhanced Governance and Member Engagement Using Feedback With Sentiment Analysis and Word Frequency-based Topic Categorization in Lynville Homes 8, designed to address these challenges through Information and Communication Technology (ICT). The system provides a centralized digital platform that automates core HOA operations, including meeting and event coordination through a shared calendar, structured comment and suggestion handling with NLP-assisted categorization, project payment tracking, and analytics for data-driven decision-making. Developed using the Agile methodology in partnership with the Lynville Homes 8 HOA board, the project emphasizes user-centered design to improve communication efficiency, data accuracy, and community participation. Through comprehensive testing and user evaluation, the system received a “Highly Acceptable” rating in usability, effectiveness, and readiness for implementation. Findings demonstrate that the system can successfully replace manual workflows, enhance operational transparency, and strengthen resident involvement. Overall, the project highlights how digital transformation and the integration of NLP can significantly support improved governance and sustainable community development.",
+    "program": "BSIT",
+    "year": 2026,
+    "similarityPercent": 15
+   },
+   {
+    "code": "2026-CS4B-05",
+    "title": "PROBABILISTIC DETECTION OF SYSTEMIC DISEASES USING DEEP LEARNING ON FINGERNAIL BIOMARKERS",
+    "abstract": "Fingernails act as accessible biomarkers for systemic health, often revealing early signs of conditions such as cardiovascular disease and diabetes through subtle architectural changes. However, these indicators are frequently overlooked in standard diagnoses, and existing AI solutions often stop at classification without inferring underlying risks. This study aimed to develop a deep learning-based system that classifies nail features and utilizes Bayesian inference to calculate the probabilistic likelihood of systemic diseases. The researchers utilized a labeled dataset of 7,258 fingernail images across 10 distinct classes (e.g., Clubbing, Koilonychia, Terry’s Nails), verified by a dermatologist. To bridge visual recognition with clinical diagnosis, a statistical dataset was curated from peer-reviewed literature to map nail features to systemic diseases using conditional probabilities. Five deep learning architectures—VGG-16, ResNet-50, EfficientNetV2-S, SwinV2-T, and ConvNeXt-Tiny—were trained using various transfer learning strategies, including full fine-tuning and gradual unfreezing. Performance evaluation demonstrated that modern architectures utilizing a Gradual Unfreezing strategy yielded the best results. ConvNeXt-Tiny achieved the highest accuracy at 88.93%, followed closely by the vision transformer SwinV2-T at 88.27%, significantly outperforming the VGG-16 baseline of 74.92%. The study successfully deployed these models into a web-based prototype that integrates user demographics (age and sex) with Bayesian inference to output ranked probabilities of systemic conditions, providing an interpretable and non-invasive health screening tool. The findings conclude that combining deep learning with probabilistic modeling enhances diagnostic utility by filtering implausible conditions and providing scientifically grounded risk assessments.",
+    "program": "BSCS",
+    "year": 2026,
+    "similarityPercent": 15
+   }
+  ],
+  "warnings": [
+   {
+    "kind": "similar-title",
+    "code": "2026-CS4B-13",
+    "title": "AI-ASSISTED EARLY SCREENING AND MATERNAL RISK STRATIFICATION USING MATERNAL BIOMETRICS AND HEALTH RECORDS IN MUNICIPAL HEALTH OFFICE BAY, LAGUNA",
+    "program": "BSCS",
+    "year": 2026,
+    "similarityPercent": 100
+   },
+   {
+    "kind": "research-overlap",
+    "code": "2026-CS4B-13",
+    "title": "AI-ASSISTED EARLY SCREENING AND MATERNAL RISK STRATIFICATION USING MATERNAL BIOMETRICS AND HEALTH RECORDS IN MUNICIPAL HEALTH OFFICE BAY, LAGUNA",
+    "year": 2026,
+    "severity": "high",
+    "reason": "Identical title and abstract content indicate this is the exact same project proposal."
+   }
+  ],
+  "seconds": 4
+ },
+ "exact|2026-CW02": {
+  "similarTitles": [
+   {
+    "code": "2026-CW02",
+    "title": "LSPU UNIFY: A SPORTS AND SOCIO-CULTURAL OFFICE MANAGEMENT PLATFORM AND TABULATION SYSTEM",
+    "program": "BSIT",
+    "year": 2026,
+    "similarityPercent": 100
+   }
+  ],
+  "shortlist": [
+   {
+    "code": "2026-CW02",
+    "title": "LSPU UNIFY: A SPORTS AND SOCIO-CULTURAL OFFICE MANAGEMENT PLATFORM AND TABULATION SYSTEM",
+    "abstract": "LSPU Unify: A Sports and Socio-Cultural Office Management Platform and Tabulation System was developed to address the manual, paper-based processes in facility scheduling, equipment tracking, athlete management, class management, and event tabulation at the Sports and Socio-Cultural Office of LSPU Santa Cruz, Laguna. These manual methods caused scheduling conflicts due to overlapping reservations, misplaced records due to paper-based logging, inefficient workflows due to lack of automation, and scoring errors due to manual tabulation. To solve these problems, the researchers employed a descriptive-developmental research design combined with the Rapid Application Development (RAD) methodology, allowing for iterative design, development, testing, and improvement based on continuous user feedback. The system architecture follows a role-based design with two main components: LSPU Unify, a web-based management platform accessed by the System Administrator, Coaches, and PATHFIT Faculty for managing facilities, equipment, athletes, classes, and generating reports; and LSPU Tabufy, a mobile tabulation application used by the Tabulation Admin, Organizers, and Judges for creating competition events, managing contestants and judges, and submitting real-time scores. For system validation, black box testing was conducted with 10 IT experts from the Management Information Systems Office (MISO) at the Municipal Hall of Santa Cruz, Laguna, and the Laguna Provincial Capitol. All 10 testers successfully passed every test case across all user roles (Admin, Coach, PATHFIT Faculty, Tabulation Admin, Organizer, and Judge), achieving a 100% pass rate, which significantly exceeded the minimum target of 85%. For the user acceptance evaluation, TAM model was used involving 41 participants which consisted of one Sports and Socio-Cultural Office Head, 14 Coaches, 14 PATHFIT Faculty members, 1 Tabulation Admin, 1 Tabulation Organizer, and 10 Tabulation Judges. The evaluation involved five factors which are quality factors with a mean of 4.48, perceived ease of use with a mean of 4.71, perceived usefulness with a mean of 4.48, attitude toward using with a mean of 4.41, and behavioral intention to use with a mean of 4.53. The overall mean value for all five factors is 4.52 which signifies very satisfied with low standard deviation values ranging from 0.03 to 0.10. These findings clearly prove that LSPU Unify is acceptable, functional, and ready to be implemented in the Sports and Socio-Cultural Office of LSPU Santa Cruz, Laguna.",
+    "program": "BSIT",
+    "year": 2026,
+    "similarityPercent": 100
+   },
+   {
+    "code": "2026-IT3A-05",
+    "title": "DEVELOPMENT OF A REAL TIME WEB AND MOBILE TRACKING SYSTEM FOR SANTA CRUZ TRAFFIC MANAGEMENT OFFICE (SCTMO) TRAFFIC ENFORCERS IN STA. CRUZ, LAGUNA",
+    "abstract": "Effective urban traffic management is critical for public safety and economic vitality, yet the Santa Cruz Traffic Management Office (SCTMO) in Sta. Cruz, Laguna, faces challenges from reliance on manual processes, which compromise real-time visibility, deployment verification, and personnel accountability. This study aimed to design, develop, and evaluate a Real-Time Web and Mobile Tracking System for SCTMO traffic enforcers to transition operations to a transparent, data-driven solution. A descriptive-developmental research design was utilized, following the Rapid Application Development (RAD) Model for iterative development. The system's core features include real-time GPS location tracking, geofencing for checkpoint validation, a centralized supervisor web dashboard, and a mobile application supporting digital ticket capture and communication. System functionality was validated through blackbox testing by IT experts. User acceptance and effectiveness were rigorously evaluated using the Technology Acceptance Model (TAM) and guided by ISO/IEC 25010 software quality standards, administered to 35 SCTMO personnel. Results indicated strong user acceptance, with weighted mean scores for all TAM constructs (Quality Factors, Perceived Ease of Use, Perceived Usefulness, and Behavioral Intention to Use) consistently interpreted as Strongly Agree (ranging from 4.65 to 4.73). The findings confirm that the developed system is functional, reliable, and highly acceptable, demonstrating its potential to significantly enhance SCTMO operational efficiency, transparency, and overall accountability in traffic management.",
+    "program": "BSIT",
+    "year": 2026,
+    "similarityPercent": 27
+   },
+   {
+    "code": "2026-CW05",
+    "title": "CENTRALIZED COMPUTER LABORATORY NETWORK MANAGEMENT SYSTEM FOR COLLEGE OF COMPUTER STUDIES.",
+    "abstract": "Managing multiple computer labs at LSPU’s College of Computer Studies has always been a challenge—teachers couldn’t easily see what students were doing, students sometimes installed games during class, and inventory checks took forever. To solve this, we developed a Centralized Computer Laboratory Network Management System. This desktop-based system allows one administrator or instructor to monitor all lab PCs in real time, remotely shut down or lock computers, block unauthorized apps, and track who logged in and when. We built it using Python for the interface and MySQL for the database, following the Rapid Application Development (RAD) approach. We tested the system with ten IT experts using black box testing, and it passed every function with a 100% success rate. We then surveyed 96 actual users—80 students, 15 instructors, and 1 lab custodian—using the Technology Acceptance Model (TAM). Across all six categories we measured (Quality, Ease of Use, Usefulness, User Experience, Attitude, and Behavioral Intention), users strongly agreed that the system works well and is easy to use. In short, the system makes lab management easier, keeps students more accountable, and offers a practical solution that other schools could also use. Future improvements could include adding inventory tracking, automatic violation alerts, and more remote-control options.",
+    "program": "BSIT",
+    "year": 2026,
+    "similarityPercent": 23
+   }
+  ],
+  "warnings": [
+   {
+    "kind": "similar-title",
+    "code": "2026-CW02",
+    "title": "LSPU UNIFY: A SPORTS AND SOCIO-CULTURAL OFFICE MANAGEMENT PLATFORM AND TABULATION SYSTEM",
+    "program": "BSIT",
+    "year": 2026,
+    "similarityPercent": 100
+   },
+   {
+    "kind": "research-overlap",
+    "code": "2026-CW02",
+    "title": "LSPU UNIFY: A SPORTS AND SOCIO-CULTURAL OFFICE MANAGEMENT PLATFORM AND TABULATION SYSTEM",
+    "year": 2026,
+    "severity": "high",
+    "reason": "Identical title and abstract content indicating the exact same project."
+   }
+  ],
+  "seconds": 4
+ },
+ "exact|2026-CW05": {
+  "similarTitles": [
+   {
+    "code": "2026-CW05",
+    "title": "CENTRALIZED COMPUTER LABORATORY NETWORK MANAGEMENT SYSTEM FOR COLLEGE OF COMPUTER STUDIES.",
+    "program": "BSIT",
+    "year": 2026,
+    "similarityPercent": 100
+   }
+  ],
+  "shortlist": [
+   {
+    "code": "2026-CW05",
+    "title": "CENTRALIZED COMPUTER LABORATORY NETWORK MANAGEMENT SYSTEM FOR COLLEGE OF COMPUTER STUDIES.",
+    "abstract": "Managing multiple computer labs at LSPU’s College of Computer Studies has always been a challenge—teachers couldn’t easily see what students were doing, students sometimes installed games during class, and inventory checks took forever. To solve this, we developed a Centralized Computer Laboratory Network Management System. This desktop-based system allows one administrator or instructor to monitor all lab PCs in real time, remotely shut down or lock computers, block unauthorized apps, and track who logged in and when. We built it using Python for the interface and MySQL for the database, following the Rapid Application Development (RAD) approach. We tested the system with ten IT experts using black box testing, and it passed every function with a 100% success rate. We then surveyed 96 actual users—80 students, 15 instructors, and 1 lab custodian—using the Technology Acceptance Model (TAM). Across all six categories we measured (Quality, Ease of Use, Usefulness, User Experience, Attitude, and Behavioral Intention), users strongly agreed that the system works well and is easy to use. In short, the system makes lab management easier, keeps students more accountable, and offers a practical solution that other schools could also use. Future improvements could include adding inventory tracking, automatic violation alerts, and more remote-control options.",
+    "program": "BSIT",
+    "year": 2026,
+    "similarityPercent": 100
+   },
+   {
+    "code": "2026-CW02",
+    "title": "LSPU UNIFY: A SPORTS AND SOCIO-CULTURAL OFFICE MANAGEMENT PLATFORM AND TABULATION SYSTEM",
+    "abstract": "LSPU Unify: A Sports and Socio-Cultural Office Management Platform and Tabulation System was developed to address the manual, paper-based processes in facility scheduling, equipment tracking, athlete management, class management, and event tabulation at the Sports and Socio-Cultural Office of LSPU Santa Cruz, Laguna. These manual methods caused scheduling conflicts due to overlapping reservations, misplaced records due to paper-based logging, inefficient workflows due to lack of automation, and scoring errors due to manual tabulation. To solve these problems, the researchers employed a descriptive-developmental research design combined with the Rapid Application Development (RAD) methodology, allowing for iterative design, development, testing, and improvement based on continuous user feedback. The system architecture follows a role-based design with two main components: LSPU Unify, a web-based management platform accessed by the System Administrator, Coaches, and PATHFIT Faculty for managing facilities, equipment, athletes, classes, and generating reports; and LSPU Tabufy, a mobile tabulation application used by the Tabulation Admin, Organizers, and Judges for creating competition events, managing contestants and judges, and submitting real-time scores. For system validation, black box testing was conducted with 10 IT experts from the Management Information Systems Office (MISO) at the Municipal Hall of Santa Cruz, Laguna, and the Laguna Provincial Capitol. All 10 testers successfully passed every test case across all user roles (Admin, Coach, PATHFIT Faculty, Tabulation Admin, Organizer, and Judge), achieving a 100% pass rate, which significantly exceeded the minimum target of 85%. For the user acceptance evaluation, TAM model was used involving 41 participants which consisted of one Sports and Socio-Cultural Office Head, 14 Coaches, 14 PATHFIT Faculty members, 1 Tabulation Admin, 1 Tabulation Organizer, and 10 Tabulation Judges. The evaluation involved five factors which are quality factors with a mean of 4.48, perceived ease of use with a mean of 4.71, perceived usefulness with a mean of 4.48, attitude toward using with a mean of 4.41, and behavioral intention to use with a mean of 4.53. The overall mean value for all five factors is 4.52 which signifies very satisfied with low standard deviation values ranging from 0.03 to 0.10. These findings clearly prove that LSPU Unify is acceptable, functional, and ready to be implemented in the Sports and Socio-Cultural Office of LSPU Santa Cruz, Laguna.",
+    "program": "BSIT",
+    "year": 2026,
+    "similarityPercent": 23
+   },
+   {
+    "code": "2026-IT3A-05",
+    "title": "DEVELOPMENT OF A REAL TIME WEB AND MOBILE TRACKING SYSTEM FOR SANTA CRUZ TRAFFIC MANAGEMENT OFFICE (SCTMO) TRAFFIC ENFORCERS IN STA. CRUZ, LAGUNA",
+    "abstract": "Effective urban traffic management is critical for public safety and economic vitality, yet the Santa Cruz Traffic Management Office (SCTMO) in Sta. Cruz, Laguna, faces challenges from reliance on manual processes, which compromise real-time visibility, deployment verification, and personnel accountability. This study aimed to design, develop, and evaluate a Real-Time Web and Mobile Tracking System for SCTMO traffic enforcers to transition operations to a transparent, data-driven solution. A descriptive-developmental research design was utilized, following the Rapid Application Development (RAD) Model for iterative development. The system's core features include real-time GPS location tracking, geofencing for checkpoint validation, a centralized supervisor web dashboard, and a mobile application supporting digital ticket capture and communication. System functionality was validated through blackbox testing by IT experts. User acceptance and effectiveness were rigorously evaluated using the Technology Acceptance Model (TAM) and guided by ISO/IEC 25010 software quality standards, administered to 35 SCTMO personnel. Results indicated strong user acceptance, with weighted mean scores for all TAM constructs (Quality Factors, Perceived Ease of Use, Perceived Usefulness, and Behavioral Intention to Use) consistently interpreted as Strongly Agree (ranging from 4.65 to 4.73). The findings confirm that the developed system is functional, reliable, and highly acceptable, demonstrating its potential to significantly enhance SCTMO operational efficiency, transparency, and overall accountability in traffic management.",
+    "program": "BSIT",
+    "year": 2026,
+    "similarityPercent": 21
+   }
+  ],
+  "warnings": [
+   {
+    "kind": "similar-title",
+    "code": "2026-CW05",
+    "title": "CENTRALIZED COMPUTER LABORATORY NETWORK MANAGEMENT SYSTEM FOR COLLEGE OF COMPUTER STUDIES.",
+    "program": "BSIT",
+    "year": 2026,
+    "similarityPercent": 100
+   },
+   {
+    "kind": "research-overlap",
+    "code": "2026-CW05",
+    "title": "CENTRALIZED COMPUTER LABORATORY NETWORK MANAGEMENT SYSTEM FOR COLLEGE OF COMPUTER STUDIES.",
+    "year": 2026,
+    "severity": "high",
+    "reason": "Identical title and abstract text indicating the exact same project."
+   }
+  ],
+  "seconds": 3
+ },
+ "exact|2026-DW08": {
+  "similarTitles": [
+   {
+    "code": "2026-DW08",
+    "title": "INAGCARLAN:AI-POWERED CITIZEN ASSISTANCE AND E-GOVERNMENT CHATBOT FOR THE MUNICIPALITY OF NAGCARLAN, LAGUNA",
+    "program": "BSIT",
+    "year": 2026,
+    "similarityPercent": 100
+   }
+  ],
+  "shortlist": [
+   {
+    "code": "2026-DW08",
+    "title": "INAGCARLAN:AI-POWERED CITIZEN ASSISTANCE AND E-GOVERNMENT CHATBOT FOR THE MUNICIPALITY OF NAGCARLAN, LAGUNA",
+    "abstract": "This study presents the development of INAGCARLAN: A Citizen Assistance and E-Government Chatbot for the Municipality of Nagcarlan, Laguna. The system was designed to improve the delivery of government services by providing faster and more accessible information, along with online service request features. The project addresses common issues in municipal offices such as slow response time, limited manpower, and reliance on manual processes. Citizens often need to visit the office or wait for responses to basic inquiries regarding permits, requirements, and services. To address these concerns, a web-based system was developed to assist users in accessing information and government services more efficiently. The system also includes an E-Mayor module that allows users to request services such as Mayor’s Clearance, facility reservations, marriage license applications, vehicle requests, and appointment scheduling. This feature reduces the need for physical visits and simplifies transactions. The study used developmental and descriptive research methods in designing and evaluating the system. Testing was conducted with IT experts and selected citizens of Nagcarlan. The results showed that the system functioned properly and was well accepted in terms of usability and efficiency. The findings suggest that the system can improve service delivery and support more efficient communication between the local government and its citizens.",
+    "program": "BSIT",
+    "year": 2026,
+    "similarityPercent": 100
+   },
+   {
+    "code": "2026-DW03",
+    "title": "HRSYNC: SMART HR PLATFORM FOR EMPLOYEE PERFORMANCE, RECRUITMENT, AND HR WORKFLOW AUTOMATION IN VICTORIA, LAGUNA",
+    "abstract": "This study presents the development of the Smart Human Resource Information System (HRIS) for the Human Resource office in Victoria, Laguna, aimed to streamline the administrative workflows within the organization specifically in managing recruitment, HR document requests, and employee performance. It responds to the operational challenges faced by the HR office due to the heavy reliance on manual and paper-based processes that demands extensive human effort with multiple documentation and approval steps. The study utilized the developmental and descriptive methods of research to design and understand the features, functionalities and user requirements in the system ensuring that the developed system is user-friendly and aligns with the goals of the municipal HRMO. A key component of the system involved the integration of the Gemini API to generate insights to support the decisionmaking of the HR office related to the employee performance and job application’s approval process. The evaluation process of the study consists of functionality testing and validation by the IT experts and HR professionals, as well as User-acceptance and satisfactory survey among the HR personnel and employees in Victoria, Laguna. Results of the system functionality testing and validation received a favorable passing rate from the IT experts and HR professionals verifying that the system is aligned with the technical standards and HR processes in the Local Government Units (LGUs). Furthermore, the result of the user acceptance and satisfactory survey conducted revealed that the intended users of the system are “Very Satisfied” with the developed system which validates that the system’s features, usability and functionality is aligned with the HRMO processes in Victoria, Laguna.",
+    "program": "BSIT",
+    "year": 2026,
+    "similarityPercent": 23
+   },
+   {
+    "code": "2026-IT-B01",
+    "title": "DEVELOPMENT OF AN ONLINE DOCUMENT TRACKING SYSTEM PNP REGION 4A: ENHANCING EFFICIENCY AND TRANSPARENCY IN DOCUMENT MANAGEMENT",
+    "abstract": "This study presents the design and development of a Document Management System (DMS) for the Philippine National Police (PNP) Regional Office IV-A. The project was conducted to improve the current process of handling document and booking requests, which is mostly done manually and often results in delays and difficulty in tracking request status. The proposed system aims to make the process faster, more organized, and more transparent for both staff and requestors. The development of the system included identifying the specific needs of the office, designing the system structure, building the application, and testing its performance. The system was evaluated based on its functionality, usability, security, and overall user satisfaction. It includes a simple and easy-to-use interface, a secure database for storing records, and an automated email notification feature that updates requestors about the progress of their requests. Testing results showed that the system functions properly in managing document requests and monitoring booking progress. The evaluation also indicated that users are willing to use the system and find it helpful in improving their daily tasks. Overall, the developed DMS helps enhance efficiency, improve communication, and provide better service within PNP Regional Office IV-A.",
+    "program": "BSIT",
+    "year": 2026,
+    "similarityPercent": 22
+   }
+  ],
+  "warnings": [
+   {
+    "kind": "similar-title",
+    "code": "2026-DW08",
+    "title": "INAGCARLAN:AI-POWERED CITIZEN ASSISTANCE AND E-GOVERNMENT CHATBOT FOR THE MUNICIPALITY OF NAGCARLAN, LAGUNA",
+    "program": "BSIT",
+    "year": 2026,
+    "similarityPercent": 100
+   },
+   {
+    "kind": "research-overlap",
+    "code": "2026-DW08",
+    "title": "INAGCARLAN:AI-POWERED CITIZEN ASSISTANCE AND E-GOVERNMENT CHATBOT FOR THE MUNICIPALITY OF NAGCARLAN, LAGUNA",
+    "year": 2026,
+    "severity": "high",
+    "reason": "Identical title and abstract content indicate this is the exact same project proposal."
+   }
+  ],
+  "seconds": 3
+ },
+ "exact|2026-EW07": {
+  "similarTitles": [
+   {
+    "code": "2026-EW07",
+    "title": "TRASH TO TREASURE: A SMART BOTTLE RECYCLING AND REWARD SYSTEM FOR LSPU-SCC USING A FLUTTER-BASED MOBILE APP",
+    "program": "BSIT",
+    "year": 2026,
+    "similarityPercent": 100
+   }
+  ],
+  "shortlist": [
+   {
+    "code": "2026-EW07",
+    "title": "TRASH TO TREASURE: A SMART BOTTLE RECYCLING AND REWARD SYSTEM FOR LSPU-SCC USING A FLUTTER-BASED MOBILE APP",
+    "abstract": "Under the title “Trash to Treasure: A Smart Bottle Recycling and Reward System for LSPU-SCC Using a Flutter-Based Mobile App,” this set out to put together a smart recycling system for Laguna State Polytechnic University students that would see them dispose of plastic bottles in the right way. What we have is a system that combines a smart vending machine with a mobile app built on Flutter; with it, a user can scan a QR code, turn in a bottle, rack up points and even cash in on incentives like school supplies. We went about this with a developmental research design of the descriptive-evaluative sort. The hardware and software were put through their paces using an Agile methodology so we could test and refine as we went. For our respondents we had 50 from the Santa Cruz Campus of LSPU, and we called on IT professionals to act as system testers and judge the system’s reliability and performance. To get at the major features of the app things like logging in, registering, detecting a bottle or syncing in real time with the vending machine we did some black box testing. We also turned to the Technology Acceptance Model (TAM) to measure how the system was received, looking at everything from its quality and usefulness to the users’ overall attitude and intention to make use of it. The results speak for themselves: the system works well and has been very well received. Our conclusion is that you can foster environmental awareness and better waste management on campus by combining the two rewards and mobile tech.",
+    "program": "BSIT",
+    "year": 2026,
+    "similarityPercent": 100
+   },
+   {
+    "code": "2026-IT-B08",
+    "title": "SCPOLYMEDIC: IMPLEMENTATION OF AN HR WEB PORTAL WITH SMART DOCUMENT PROCESSING AND BIOMETRIC ATTENDANCE INTEGRATION FOR STA. CRUZ LAGUNA POLYMEDIC, INC.",
+    "abstract": "Technology has transformed how organizations operate, and human resource management is no less affected. Sta. Cruz Laguna Polymedic, Inc. (SCLPI), a local healthcare provider, still relies on outdated manual HR processes where attendance data is retrieved from biometric devices via flash drives and encoded into spreadsheets, and payroll is computed by hand, making everything time-consuming and prone to errors. To solve this, a dual-platform system was developed consisting of an HR Web Portal with real-time biometric attendance integration, automated payroll computation, smart document processing, and employee record management, along with a public-facing website with job postings, service information, and patient inquiries. The system was built using Python/Flask and PostgreSQL following the Agile Software Development Methodology, and was evaluated through Black Box Testing and the Technology Acceptance Model (TAM) with ten functional testers and 60 survey respondents. Results showed a 100% passing rate and high system acceptability, confirming that the system works as intended and was well-received by its users.",
+    "program": "BSIT",
+    "year": 2026,
+    "similarityPercent": 22
+   },
+   {
+    "code": "2026-CW05",
+    "title": "CENTRALIZED COMPUTER LABORATORY NETWORK MANAGEMENT SYSTEM FOR COLLEGE OF COMPUTER STUDIES.",
+    "abstract": "Managing multiple computer labs at LSPU’s College of Computer Studies has always been a challenge—teachers couldn’t easily see what students were doing, students sometimes installed games during class, and inventory checks took forever. To solve this, we developed a Centralized Computer Laboratory Network Management System. This desktop-based system allows one administrator or instructor to monitor all lab PCs in real time, remotely shut down or lock computers, block unauthorized apps, and track who logged in and when. We built it using Python for the interface and MySQL for the database, following the Rapid Application Development (RAD) approach. We tested the system with ten IT experts using black box testing, and it passed every function with a 100% success rate. We then surveyed 96 actual users—80 students, 15 instructors, and 1 lab custodian—using the Technology Acceptance Model (TAM). Across all six categories we measured (Quality, Ease of Use, Usefulness, User Experience, Attitude, and Behavioral Intention), users strongly agreed that the system works well and is easy to use. In short, the system makes lab management easier, keeps students more accountable, and offers a practical solution that other schools could also use. Future improvements could include adding inventory tracking, automatic violation alerts, and more remote-control options.",
+    "program": "BSIT",
+    "year": 2026,
+    "similarityPercent": 20
+   }
+  ],
+  "warnings": [
+   {
+    "kind": "similar-title",
+    "code": "2026-EW07",
+    "title": "TRASH TO TREASURE: A SMART BOTTLE RECYCLING AND REWARD SYSTEM FOR LSPU-SCC USING A FLUTTER-BASED MOBILE APP",
+    "program": "BSIT",
+    "year": 2026,
+    "similarityPercent": 100
+   },
+   {
+    "kind": "research-overlap",
+    "code": "2026-EW07",
+    "title": "TRASH TO TREASURE: A SMART BOTTLE RECYCLING AND REWARD SYSTEM FOR LSPU-SCC USING A FLUTTER-BASED MOBILE APP",
+    "year": 2026,
+    "severity": "high",
+    "reason": "Identical title and abstract content indicate this is the exact same project (likely a duplicate entry or plagiarism), solving the precise same problem with the identical approach."
+   }
+  ],
+  "seconds": 4
+ },
+ "exact|2026-IT-CW04": {
+  "similarTitles": [
+   {
+    "code": "2026-IT-CW04",
+    "title": "LEARN2EARN: A CROSS-PLATFORM INCENTIVE SYSTEM TO ENHANCE STUDENT MOTIVATION AND CLASSROOM ENGAGEMENT AT MASICO NATIONAL HIGH SCHOOL",
+    "program": "BSIT",
+    "year": 2026,
+    "similarityPercent": 100
+   }
+  ],
+  "shortlist": [
+   {
+    "code": "2026-IT-CW04",
+    "title": "LEARN2EARN: A CROSS-PLATFORM INCENTIVE SYSTEM TO ENHANCE STUDENT MOTIVATION AND CLASSROOM ENGAGEMENT AT MASICO NATIONAL HIGH SCHOOL",
+    "abstract": "Student motivation and engagement is still an area of concern with traditional learning environments, especially in public schools that may find it challenging to keep students actively engaged or consistently competent academically. The study develops and evaluates Learn2Earn, the incentive based cross-platform system designed to stimulate student motivation in the classroom at Masico National High School. The system incorporates gamification elements like point collection, reward redemption, leaderboards, smart notifications and activity tracking to boost the students` engagement. The study utilized descriptive and developmental research methodologies guided by the Agile software development model. The system was developed using Flutter, Python, Supabase, HTML, CSS, and JavaScript to ensure accessibility across web and mobile platforms. Functionality and reliability were validated through blackbox testing, while user acceptance was evaluated using the Technology Acceptance Model (TAM), focusing on perceived usefulness, perceived ease of use, behavioral intention to use, and user experience. Findings revealed that the Learn2Earn system was highly accepted by students, teachers, and administrators. The implementation of gamified incentives and real-time progress monitoring significantly improved classroom participation, student engagement, and learning motivation. The study concludes that integrating gamification and incentive-based digital platforms can effectively support educational engagement and provide an innovative approach to improving learning experiences in public secondary schools.",
+    "program": "BSIT",
+    "year": 2026,
+    "similarityPercent": 100
+   },
+   {
+    "code": "2026-IT3A-05",
+    "title": "DEVELOPMENT OF A REAL TIME WEB AND MOBILE TRACKING SYSTEM FOR SANTA CRUZ TRAFFIC MANAGEMENT OFFICE (SCTMO) TRAFFIC ENFORCERS IN STA. CRUZ, LAGUNA",
+    "abstract": "Effective urban traffic management is critical for public safety and economic vitality, yet the Santa Cruz Traffic Management Office (SCTMO) in Sta. Cruz, Laguna, faces challenges from reliance on manual processes, which compromise real-time visibility, deployment verification, and personnel accountability. This study aimed to design, develop, and evaluate a Real-Time Web and Mobile Tracking System for SCTMO traffic enforcers to transition operations to a transparent, data-driven solution. A descriptive-developmental research design was utilized, following the Rapid Application Development (RAD) Model for iterative development. The system's core features include real-time GPS location tracking, geofencing for checkpoint validation, a centralized supervisor web dashboard, and a mobile application supporting digital ticket capture and communication. System functionality was validated through blackbox testing by IT experts. User acceptance and effectiveness were rigorously evaluated using the Technology Acceptance Model (TAM) and guided by ISO/IEC 25010 software quality standards, administered to 35 SCTMO personnel. Results indicated strong user acceptance, with weighted mean scores for all TAM constructs (Quality Factors, Perceived Ease of Use, Perceived Usefulness, and Behavioral Intention to Use) consistently interpreted as Strongly Agree (ranging from 4.65 to 4.73). The findings confirm that the developed system is functional, reliable, and highly acceptable, demonstrating its potential to significantly enhance SCTMO operational efficiency, transparency, and overall accountability in traffic management.",
+    "program": "BSIT",
+    "year": 2026,
+    "similarityPercent": 28
+   },
+   {
+    "code": "2026-IT-B09",
+    "title": "RELIEPH: SOCIAL MEDIA-DRIVEN WEB SYSTEM FOR MANAGING DISASTER DONATIONS IN PILA, LAGUNA",
+    "abstract": "Disaster donation management in Pila, Laguna is typically manual and on social media communications, causing delays, lack of coordination and transparency. This study aims to create a web-based application that may assist in enhancing disaster's donation management by providing a centralized donation platform, secure online transactions, and integrating social media, in addition to a clear tracking system for donors' donations, which is named ReliePH: Social Media-Driven Web System for Managing Disasters' Donation in Pila, Laguna. The system is designed in an agile way to allow flexibility and user-centred design. ReliePH allows donors, fundraiser developers, administrators and treasurers to easily manage fundraisers, monitor giving and generate reports. The black box testing method was used to test the functionality of the system while the technology acceptance model (TAM) was used to test the user acceptance in terms of ease of use, usefulness, attitude, use and intentions to use. The results revealed that it was highly accepted and effective in enhancing transparency, accountability, and efficiency in the management of disaster-relief donations. The results show that ReliePH can be a trusted digital tool to enhance local disaster response and trust of donors in Pila, Laguna.",
+    "program": "BSIT",
+    "year": 2026,
+    "similarityPercent": 22
+   }
+  ],
+  "warnings": [
+   {
+    "kind": "similar-title",
+    "code": "2026-IT-CW04",
+    "title": "LEARN2EARN: A CROSS-PLATFORM INCENTIVE SYSTEM TO ENHANCE STUDENT MOTIVATION AND CLASSROOM ENGAGEMENT AT MASICO NATIONAL HIGH SCHOOL",
+    "program": "BSIT",
+    "year": 2026,
+    "similarityPercent": 100
+   },
+   {
+    "kind": "research-overlap",
+    "code": "2026-IT-CW04",
+    "title": "LEARN2EARN: A CROSS-PLATFORM INCENTIVE SYSTEM TO ENHANCE STUDENT MOTIVATION AND CLASSROOM ENGAGEMENT AT MASICO NATIONAL HIGH SCHOOL",
+    "year": 2026,
+    "severity": "high",
+    "reason": "Identical title, abstract, and problem statement regarding the 'Learn2Earn' system at Masico National High School; essentially the same project."
+   }
+  ],
+  "seconds": 4
+ },
+ "exact|2026-BSIT-CW09": {
+  "similarTitles": [
+   {
+    "code": "2026-BSIT-CW09",
+    "title": "SK CONNECT: A DIGITAL MANAGEMENT PLATFORM FOR YOUTH GOVERNANCE OF THE SK FEDERATION OF LOS BAÑOS, LAGUNA",
+    "program": "BSIT",
+    "year": 2026,
+    "similarityPercent": 100
+   }
+  ],
+  "shortlist": [
+   {
+    "code": "2026-BSIT-CW09",
+    "title": "SK CONNECT: A DIGITAL MANAGEMENT PLATFORM FOR YOUTH GOVERNANCE OF THE SK FEDERATION OF LOS BAÑOS, LAGUNA",
+    "abstract": "Manual record keeping and fragmented communication is one of the common problems why youth governance sometimes becomes difficult and not that organized because of this transparency simplified administration and even active civic engagement are affected This study presents the design development and evaluation of SK Connect a centralized digital management platform for the Sangguniang Kabataan (SK) Federation of Los Baños Laguna. The platform serves as a one stop shop for SK officials where they can access modules for announcement project and event tracking, financial reports and participatory features such as polls volunteer management and direct concern reporting. The researchers used descriptive developmental research design together with the user centered design (UCD) methodology so the system will match the actual workflow and needs of local youth governance. Black box testing was conducted by IT professionals to determine if the system is functioning properly which also helped establish the technical validation of the platform. After that user acceptance testing (UAT) was also conducted quantitative and qualitative data was gathered from 531 respondents The results showed weighted mean scores ranging from 4.41 to 4.56 and all of it falls under the “highly acceptable” interpretation this means most of the users found the system easy to use efficient and user friendly. Overall, the study concluded that SK Connect is effective in solving common administrative problems experience in youth governance.",
+    "program": "BSIT",
+    "year": 2026,
+    "similarityPercent": 100
+   },
+   {
+    "code": "2026-EW02",
+    "title": "EDUTRACK: A SCHOOL MANAGEMENT AND REPORT MONITORING SYSTEM FOR UNSON ELEMENTARY SCHOOL WITH SUGGESTED REPORT TEMPLATES",
+    "abstract": "Unson Elementary School experienced challenges in organizing, accessing, monitoring, and communicating school reports and records because files were stored across fragmented digital storage systems. The researchers created EduTrack: A School Management and Report Monitoring System which solved these problems by providing a centralized system for report storage and retrieval and monitoring while enhancing communication between all parties involved. The system was developed using Python Flask, Flutter, and MySQL following the Agile Software Development methodology. The system underwent Black Box Testing for functional evaluation and User Acceptance Testing using a questionnaire based on the Technology Acceptance Model (TAM) to evaluate user acceptability. The system demonstrated effective report management and monitoring operations and communication processes, which resulted in an overall weighted mean of 4.67 that users interpreted as Strongly Agree, which showed high user acceptance and educational institution suitability.",
+    "program": "BSIT",
+    "year": 2026,
+    "similarityPercent": 24
+   },
+   {
+    "code": "2026-DW04",
+    "title": "SKENTRAL: A CROWDSOURCING PLATFORM WITH NATURAL LANGUAGE PROCESSING (NLP) FOR SANGGUNIANG KABATAAN FEDERATION IN LILIW, LAGUNA",
+    "abstract": "Youth councils in the Philippines, particularly the Sangguniang Kabataan (SK), had long faced doubts about their effectiveness, with reports of limited participation, weak project planning, and even questionable legitimacy making it difficult for these councils to fulfill their intended role. In response, this study presents the development of SKENTRAL, a crowdsourcing platform integrated with Natural Language Processing (NLP) for the SK Federation in Liliw, Laguna, designed to strengthen youth involvement and streamline governance processes by enabling project suggestion analysis, youth profiling, and budget planning. The system addresses recurring issues such as low engagement and reliance on manual procedures that demand significant effort and often lead to inefficiencies. Developmental and descriptive methods of research were employed to design and evaluate the system’s features and user requirements, ensuring that the platform is practical and aligned with the needs of SK officials and youth members. A central element of the system is the integration of NLP to process and categorize unstructured text from youth suggestions, complemented by modules for social media scraping, map tagging, and project cost visualization to support decisionmaking. The evaluation involved functionality testing and validation by IT experts, alongside user acceptance surveys among SK officials and youth respondents, with results showing favorable ratings from IT specialists and a “Very Satisfied” response from intended users, affirming that SKENTRAL’s usability, features, and overall performance are consistent with the objectives of the SK Federation in Liliw, Laguna.",
+    "program": "BSIT",
+    "year": 2026,
+    "similarityPercent": 23
+   }
+  ],
+  "warnings": [
+   {
+    "kind": "similar-title",
+    "code": "2026-BSIT-CW09",
+    "title": "SK CONNECT: A DIGITAL MANAGEMENT PLATFORM FOR YOUTH GOVERNANCE OF THE SK FEDERATION OF LOS BAÑOS, LAGUNA",
+    "program": "BSIT",
+    "year": 2026,
+    "similarityPercent": 100
+   },
+   {
+    "kind": "research-overlap",
+    "code": "2026-BSIT-CW09",
+    "title": "SK CONNECT: A DIGITAL MANAGEMENT PLATFORM FOR YOUTH GOVERNANCE OF THE SK FEDERATION OF LOS BAÑOS, LAGUNA",
+    "year": 2026,
+    "severity": "high",
+    "reason": "Identical title, abstract, and problem statement regarding manual record keeping and fragmented communication in the SK Federation of Los Baños Laguna; identical methodology (descriptive developmental, UCD, black box testing, UAT with 531 respondents) and identical results."
+   }
+  ],
+  "seconds": 5
+ },
+ "exact|2026-CS4A-06": {
+  "similarTitles": [
+   {
+    "code": "2026-CS4A-06",
+    "title": "TOMVTO: A WEB-BASED APPLICATION UTILIZING AN IMAGE-BASED DEEP LEARNING APPROACH IN CLASSIFYING AND PREDICTING TOMATO SEEDS VIABILITY",
+    "program": "BSCS",
+    "year": 2026,
+    "similarityPercent": 100
+   }
+  ],
+  "shortlist": [
+   {
+    "code": "2026-CS4A-06",
+    "title": "TOMVTO: A WEB-BASED APPLICATION UTILIZING AN IMAGE-BASED DEEP LEARNING APPROACH IN CLASSIFYING AND PREDICTING TOMATO SEEDS VIABILITY",
+    "abstract": "Tomato is a staple ingredient that made it a high demand crop in the Philippines. Many farmers plant tomato seeds manually which results in a problem of some seeds not being successfully germinated, this results in waste of resources and time. This study aims to develop a web-based application that uses image-based deep learning models in classifying and predicting tomato seed’s viability. To implement the study, the researchers experimented with ResNet50, MobileNetV2, EfficientNetB0, Custom Convolutional Neural Networks (CNN), and YOLOv11s using the online Cherry Tomato dataset from Kaggle and curated Roma and Rio Grande dataset resulting to 5,354 images per single seed. After different testing, the Custom CNN shows an effective prediction and classification in single seed with balanced 98% performance metrics. On the multiple seed detection and prediction, YOLOv11s was the model used with 99% mAP50. In the system, Custom CNN was implemented in single seed prediction and YOLOv11s + Custom CNN was implemented in the multi-seed prediction, both showing their effective prediction and classification in tomato seed's viability.",
+    "program": "BSCS",
+    "year": 2026,
+    "similarityPercent": 100
+   },
+   {
+    "code": "2026-CS4A-01",
+    "title": "IMAGE-BASED ANALYSIS FOR EARLY DETECTION AND CLASSIFICATION OF FELINE DERMATOLOGICAL DISORDERS USING CONVOLUTIONAL NEURAL NETWORKS",
+    "abstract": "In the welfare of animals, feline dermatological problems remain to be considered a common but sometimes disregarded issue, especially in household cats where early symptoms may be challenging to detect without professional assessment. Cats with ringworm, feline acne, general dermatitis, and mange may have severe skin diseases and pain if these conditions are not identified promptly. Despite its effectiveness, manual diagnosis by visual inspection by veterinarians may not always be readily available, particularly in distant places or limited resources. This study offers a deep learning and computer vision-based artificial intelligence method for the early identification and categorization of feline skin conditions. The system was created using a PyTorch-implemented Convolutional Neural Network (CNN) framework that made use of the ResNet, EfficientNet, and MobileNet transfer learning models. Annotated photos of feline skin problems collected from verified databases and internet sources like Kaggle, Roboflow, Github Repositories and other social media platforms that are later validated by veterinary professionals, constitute the dataset. In order to identify the best architecture for classification performance across four disease categories: ringworm, feline acne, general dermatitis, and mange, the models were trained and assessed. The models that were put into practice showed similar performance across architectures, with EfficientNetV2s achieving the best accuracy at 85%, followed by ResNet50 at 84% and MobileNetV2 at 84%. In order to enable real-time derivation and accessibility, the trained model was deployed by integrating it into a mobile application using Flutter Software, utilizing a Flask API and hosting it on Hugging Face's free hosting services. By offering a technological tool that improves veterinary assessment rather than replacing the place of expert diagnosis, the system intends to promote early detection and awareness of feline skin conditions. Overall, the study shows how artificial intelligence may be used to improve animal welfare by providing easily accessible and effective disease detection methods.",
+    "program": "BSCS",
+    "year": 2026,
+    "similarityPercent": 21
+   },
+   {
+    "code": "2026-CS4A-02",
+    "title": "AUTOMATED MULTI-MODAL MONITORING SYSTEM FOR BEHAVIOR AND STRESS DETECTION IN FREE-RANGE TETRA SL LAYING HENS IN VICTORIA LAGUNA",
+    "abstract": "Sustainable livestock management serves as a cornerstone for promoting ethical and environmentally responsible food production within the Philippine agricultural sector. However, organic free-range poultry systems face significant monitoring challenges due to environmental complexity, where subtle signs of behavioral distress often go unnoticed during traditional manual observations. This study aims to develop a cost-effective, AIpowered multi-modal monitoring system for real-time behavior and stress detection in freerange Tetra SL laying hens in Victoria, Laguna. The researchers applied and evaluated the performance of specialized deep learning architectures, including YOLOv8 combined with Long Short-Term Memory (LSTM) for spatiotemporal behavior recognition, Convolutional Recurrent Neural Networks (CRNN) for vocal stress classification, and 1D Convolutional Neural Networks (1D-CNN) for environmental parameter analysis. The dataset used consists of 30 days of synchronized multimodal data captured from a 110 m² enclosure housing 300 hens, incorporating high-definition video frames, raw audio recordings, and environmental sensor readings for temperature, humidity, and ammonia. A Multilayer Perceptron (MLP) was utilized for late fusion to integrate modality-specific predictions into a unified stress classification. After rigorous field testing and evaluation, the integrated fusion system demonstrated a robust overall accuracy of 96.00%, with the Normal class achieving a recall of 0.99 and the High Stress class showing a precision of 0.98. Thus, this intelligent monitoring framework shows promising potential for enhancing animal welfare and supporting sustainable egg production through data-driven farming practices.",
+    "program": "BSCS",
+    "year": 2026,
+    "similarityPercent": 19
+   }
+  ],
+  "warnings": [
+   {
+    "kind": "similar-title",
+    "code": "2026-CS4A-06",
+    "title": "TOMVTO: A WEB-BASED APPLICATION UTILIZING AN IMAGE-BASED DEEP LEARNING APPROACH IN CLASSIFYING AND PREDICTING TOMATO SEEDS VIABILITY",
+    "program": "BSCS",
+    "year": 2026,
+    "similarityPercent": 100
+   },
+   {
+    "kind": "research-overlap",
+    "code": "2026-CS4A-06",
+    "title": "TOMVTO: A WEB-BASED APPLICATION UTILIZING AN IMAGE-BASED DEEP LEARNING APPROACH IN CLASSIFYING AND PREDICTING TOMATO SEEDS VIABILITY",
+    "year": 2026,
+    "severity": "high",
+    "reason": "The title and abstract are identical to the new proposal, indicating it is essentially the same project."
+   }
+  ],
+  "seconds": 4
+ },
+ "own_thesis|2025-CS-01": {
+  "similarTitles": [
+   {
+    "code": "2026-CS4B-05",
+    "title": "PROBABILISTIC DETECTION OF SYSTEMIC DISEASES USING DEEP LEARNING ON FINGERNAIL BIOMARKERS",
+    "program": "BSCS",
+    "year": 2026,
+    "similarityPercent": 80
+   }
+  ],
+  "shortlist": [
+   {
+    "code": "2026-CS4B-05",
+    "title": "PROBABILISTIC DETECTION OF SYSTEMIC DISEASES USING DEEP LEARNING ON FINGERNAIL BIOMARKERS",
+    "abstract": "Fingernails act as accessible biomarkers for systemic health, often revealing early signs of conditions such as cardiovascular disease and diabetes through subtle architectural changes. However, these indicators are frequently overlooked in standard diagnoses, and existing AI solutions often stop at classification without inferring underlying risks. This study aimed to develop a deep learning-based system that classifies nail features and utilizes Bayesian inference to calculate the probabilistic likelihood of systemic diseases. The researchers utilized a labeled dataset of 7,258 fingernail images across 10 distinct classes (e.g., Clubbing, Koilonychia, Terry’s Nails), verified by a dermatologist. To bridge visual recognition with clinical diagnosis, a statistical dataset was curated from peer-reviewed literature to map nail features to systemic diseases using conditional probabilities. Five deep learning architectures—VGG-16, ResNet-50, EfficientNetV2-S, SwinV2-T, and ConvNeXt-Tiny—were trained using various transfer learning strategies, including full fine-tuning and gradual unfreezing. Performance evaluation demonstrated that modern architectures utilizing a Gradual Unfreezing strategy yielded the best results. ConvNeXt-Tiny achieved the highest accuracy at 88.93%, followed closely by the vision transformer SwinV2-T at 88.27%, significantly outperforming the VGG-16 baseline of 74.92%. The study successfully deployed these models into a web-based prototype that integrates user demographics (age and sex) with Bayesian inference to output ranked probabilities of systemic conditions, providing an interpretable and non-invasive health screening tool. The findings conclude that combining deep learning with probabilistic modeling enhances diagnostic utility by filtering implausible conditions and providing scientifically grounded risk assessments.",
+    "program": "BSCS",
+    "year": 2026,
+    "similarityPercent": 25
+   },
+   {
+    "code": "2026-CS4A-01",
+    "title": "IMAGE-BASED ANALYSIS FOR EARLY DETECTION AND CLASSIFICATION OF FELINE DERMATOLOGICAL DISORDERS USING CONVOLUTIONAL NEURAL NETWORKS",
+    "abstract": "In the welfare of animals, feline dermatological problems remain to be considered a common but sometimes disregarded issue, especially in household cats where early symptoms may be challenging to detect without professional assessment. Cats with ringworm, feline acne, general dermatitis, and mange may have severe skin diseases and pain if these conditions are not identified promptly. Despite its effectiveness, manual diagnosis by visual inspection by veterinarians may not always be readily available, particularly in distant places or limited resources. This study offers a deep learning and computer vision-based artificial intelligence method for the early identification and categorization of feline skin conditions. The system was created using a PyTorch-implemented Convolutional Neural Network (CNN) framework that made use of the ResNet, EfficientNet, and MobileNet transfer learning models. Annotated photos of feline skin problems collected from verified databases and internet sources like Kaggle, Roboflow, Github Repositories and other social media platforms that are later validated by veterinary professionals, constitute the dataset. In order to identify the best architecture for classification performance across four disease categories: ringworm, feline acne, general dermatitis, and mange, the models were trained and assessed. The models that were put into practice showed similar performance across architectures, with EfficientNetV2s achieving the best accuracy at 85%, followed by ResNet50 at 84% and MobileNetV2 at 84%. In order to enable real-time derivation and accessibility, the trained model was deployed by integrating it into a mobile application using Flutter Software, utilizing a Flask API and hosting it on Hugging Face's free hosting services. By offering a technological tool that improves veterinary assessment rather than replacing the place of expert diagnosis, the system intends to promote early detection and awareness of feline skin conditions. Overall, the study shows how artificial intelligence may be used to improve animal welfare by providing easily accessible and effective disease detection methods.",
+    "program": "BSCS",
+    "year": 2026,
+    "similarityPercent": 23
+   },
+   {
+    "code": "2026-CS4B-13",
+    "title": "AI-ASSISTED EARLY SCREENING AND MATERNAL RISK STRATIFICATION USING MATERNAL BIOMETRICS AND HEALTH RECORDS IN MUNICIPAL HEALTH OFFICE BAY, LAGUNA",
+    "abstract": "Maternal mortality remains a critical public health challenge in rural Philippine communities, where limited access to obstetric specialists and diagnostic resources prevents timely identification of high-risk pregnancies. Barangay health workers in municipalities like Bay, Laguna lack clinical decision support tools for preliminary risk assessment, often resulting in delayed referrals and preventable complications. This study developed an AI-assisted maternal risk screening system to address this gap, enabling early detection and stratification of pregnancy risks using routinely collected biometric and health record data. The system implements a dual-model machine learning architecture designed to accommodate varying resource availability across rural health facilities. A comprehensive dataset of 986 maternal health records from the Municipal Health Office of Bay, Laguna was collected, preprocessed, and enhanced with controlled statistical noise to simulate real-world measurement variability. Five clinical features (BMI, systolic blood pressure, diastolic blood pressure, blood glucose level, and hemoglobin level) were selected through multi-method feature analysis incorporating correlation analysis, ANOVA F-scores, mutual information, and Random Forest feature importance rankings. Three supervised learning algorithms (Logistic Regression, Decision Tree, and Random Forest) were comparatively evaluated using stratified train-test splitting. The optimal Model A (Full Model) utilizing all five features achieved 90.58% balanced accuracy with Logistic Regression. To ensure functionality in resource-constrained settings without laboratory capabilities, Model B (Basic Model) was developed using only three readily-measurable features (BMI and blood pressure), achieving 89.90% balanced accuracy, demonstrating that preliminary risk assessment remains highly accurate demonstrating that preliminary risk assessment remains highly accurate even without blood test results. The system was implemented as a hybrid desktop application combining PyQt5 native functionality with HTML/CSS/JavaScript frontend, connected through QWebChannel for bidirectional communication. This architecture provides offline operation, modern responsive interface design, and straightforward deployment as a standalone executable requiring no Python installation. The application features four functional modules (New Assessment, Dashboard, History, and About), with colorcoded risk visualization, population-level analytics, and clinical recommendation generation. Results demonstrate that machine learning-based maternal risk screening is feasible and effective for deployment in rural Philippine healthcare settings. Both models significantly exceed the 85% clinical utility threshold, providing reliable preliminary assessments that can guide referral decisions by frontline health workers. The dualmodel approach ensures system usability across the full spectrum of barangay health infrastructure, from well-equipped municipal health offices to remote rural health stations with minimal diagnostic equipment. This work contributes a practical, deployment-ready solution for reducing maternal mortality through early risk detection and improved clinical decision support in underserved communities.",
+    "program": "BSCS",
+    "year": 2026,
+    "similarityPercent": 17
+   }
+  ],
+  "warnings": [
+   {
+    "kind": "similar-title",
+    "code": "2026-CS4B-05",
+    "title": "PROBABILISTIC DETECTION OF SYSTEMIC DISEASES USING DEEP LEARNING ON FINGERNAIL BIOMARKERS",
+    "program": "BSCS",
+    "year": 2026,
+    "similarityPercent": 80
+   },
+   {
+    "kind": "research-overlap",
+    "code": "2026-CS4B-05",
+    "title": "PROBABILISTIC DETECTION OF SYSTEMIC DISEASES USING DEEP LEARNING ON FINGERNAIL BIOMARKERS",
+    "year": 2026,
+    "severity": "high",
+    "reason": "Identical title and core objective: both aim to develop a probabilistic deep learning system that classifies fingernail biomarkers to infer systemic diseases (diabetes, cardiovascular, etc.) using Bayesian inference. The new proposal mirrors the past study's methodology (deep learning classification + probabilistic risk estimation) and target application (preventive healthcare in Sta. Cruz, Laguna)."
+   }
+  ],
+  "seconds": 6
+ },
+ "own_thesis|2025-CS-03": {
+  "similarTitles": [
+   {
+    "code": "2026-CS4B-07",
+    "title": "A WEB-BASED INTELLIGENT SYSTEM FOR AUTOMATED FACULTY DOCUMENT EVALUATION",
+    "program": "BSCS",
+    "year": 2026,
+    "similarityPercent": 83
+   }
+  ],
+  "shortlist": [
+   {
+    "code": "2026-CS4B-07",
+    "title": "A WEB-BASED INTELLIGENT SYSTEM FOR AUTOMATED FACULTY DOCUMENT EVALUATION",
+    "abstract": "The promotion of faculty in Philippine State Universities and Colleges is guided by National Budget Circular 461 which requires a lot of documentation within certain Key Result Areas. The process of evaluating these documents manually is tedious and error-prone, leading to long administrative delays. To automate this process, this study developed “A Web-Based Intelligent System for Automated Faculty Document Evaluation.” Employing a developmental and experimental design, the researchers trained models on datasets gathered from twenty faculty members. The system employs PyMuPDF and DocTR OCR for text extraction and a hierarchical BERT-based transformer for classification. A hybrid approach is employed for data parsing i.e. Regular Expressions for structured documents and Large Language Models for complex narratives. The results demonstrate BERT as the most suitable model with an accuracy of 98.90% for the Key Result Area and 98.69% for Criterion classification. Granular Sub-Criterion accuracy was achieved at 92% with data augmentation and oversampling. The system is integrated with an interactive dashboard that provides realtime gap analysis and actionable recommendations. This system finally automates the assessment of academic performance while guaranteeing compliance with the institutional guidelines.",
+    "program": "BSCS",
+    "year": 2026,
+    "similarityPercent": 25
+   },
+   {
+    "code": "2026-CS4B-08",
+    "title": "HYBRID OCR ENABLED & TEXT-BASED AI SYSTEM FOR INTELLIGENT CLASSIFICATION OF IPCR & FACULTY ACCOMPLISHMENTS LSPU DOCUMENTS",
+    "abstract": "Manual document preparation is a core but time-consuming administrative procedure. However, conventional digital transformation practices are unable to develop a computation system capable of converting unstructured scans into data, since typical OCR systems extract raw text but not necessarily the structural and semantic analysis needed for routing the document. The objective of the present research was the development of an innovative, AI-driven web application, which would implement a multimodal deep learning architecture, including ResNet for the layout structure recognition and DistilBERT for semantic text analysis, in order to accurately detect and classify IPCR supporting documents. Tested with meticulous comparison analysis, the multimodal fusion architecture showed a validation accuracy of 91.89% and managed to mitigate OCR degradation by balancing visual and textual analysis. Finally, the proposed solution proved to be implemented as a React prototype, which is capable of filling out official institutional forms with autopopulation technology and even exporting an Excel spreadsheet for administrative purposes. Thus, the obtained results indicate that the combination of spatial layout recognition and contextual natural language processing can greatly increase the efficiency of AI-based documents.",
+    "program": "BSCS",
+    "year": 2026,
+    "similarityPercent": 20
+   },
+   {
+    "code": "2026-CS4C",
+    "title": "AUTOMATED ESSAY GRADING SYSTEM BY UTILIZING NATURAL LANGUAGE PROCESSING AND MACHINE LEARNING",
+    "abstract": "Automated essay grading systems are becoming helpful in schools because teachers need faster ways to check essays. This study developed a system that automatically checks and grades essays using Natural Language Processing (NLP) and Machine Learning (ML) techniques. The system aims to provide a more consistent way of checking essays. This system uses NLP to analyze and score essays based on content quality, coherence, grammar, style, and creativity. The grading model utilizes Machine Learning algorithms, including LSTM, Support Vector Regression (SVR), Random Forest Regressor (RFR) and Linear Regression (LR) trained on a large dataset of essays. Additionally, the system uses OCR to read handwritten essays and incorporates rubric-based evaluation. The system demonstrated based on student writing for scoring essays and provided effective feedback to users on areas of improvement. The developed system helps teachers check essays faster while still giving consistent results. It’s The feedback can also help users improve their writing skills, making it useful for educational settings.",
+    "program": "BSCS",
+    "year": 2026,
+    "similarityPercent": 19
+   }
+  ],
+  "warnings": [
+   {
+    "kind": "similar-title",
+    "code": "2026-CS4B-07",
+    "title": "A WEB-BASED INTELLIGENT SYSTEM FOR AUTOMATED FACULTY DOCUMENT EVALUATION",
+    "program": "BSCS",
+    "year": 2026,
+    "similarityPercent": 83
+   },
+   {
+    "kind": "research-overlap",
+    "code": "2026-CS4B-07",
+    "title": "A WEB-BASED INTELLIGENT SYSTEM FOR AUTOMATED FACULTY DOCUMENT EVALUATION",
+    "year": 2026,
+    "severity": "high",
+    "reason": "This study addresses the exact same problem (automating faculty document evaluation under NBC 461 guidelines) using a nearly identical approach (web-based system with BERT for classification and rule-based logic). It also includes features like gap analysis and recommendations, which align directly with the new proposal's objectives."
+   },
+   {
+    "kind": "research-overlap",
+    "code": "2026-CS4B-08",
+    "title": "HYBRID OCR ENABLED & TEXT-BASED AI SYSTEM FOR INTELLIGENT CLASSIFICATION OF IPCR & FACULTY ACCOMPLISHMENTS LSPU DOCUMENTS",
+    "year": 2026,
+    "severity": "high",
+    "reason": "This study tackles the same core problem (automating evaluation of faculty/IPCR documents) using a very similar approach (AI-driven web application with BERT for semantic analysis and rule-based or hybrid logic for scoring/classification). While it emphasizes OCR and layout recognition, the fundamental goal and methodology overlap significantly with the new proposal."
+   }
+  ],
+  "seconds": 8
+ },
+ "own_thesis|2025-49": {
+  "similarTitles": [
+   {
+    "code": "2026-IT4E-EW05",
+    "title": "MEDICAST: BJMP WEB-BASED HEALTH PROFILING AND FORECAST RISK MONITORING FOR PERSON DEPRIVED OF LIBERTY",
+    "program": "BSIT",
+    "year": 2026,
+    "similarityPercent": 100
+   }
+  ],
+  "shortlist": [
+   {
+    "code": "2026-IT4E-EW05",
+    "title": "MEDICAST: BJMP WEB-BASED HEALTH PROFILING AND FORECAST RISK MONITORING FOR PERSON DEPRIVED OF LIBERTY",
+    "abstract": "This study details the design and development of Medicast: BJMP Web-Based Health Profiling and Forecast Risk Monitoring for PDLs, a system aimed at improving healthcare management at BJMP Santa Cruz, Laguna. The system replaces the manual, paper-based process, addressing inefficiencies like data delays, loss, and monitoring challenges. It integrates electronic medical records, health profiling, consultation tracking, and scheduling into a centralized web platform. Predictive risk monitoring using logistic regression enables proactive medical interventions, while security features like RBAC and OTP safeguard sensitive data. Developed using the Agile methodology, the system was evaluated through testing and the Technology Acceptance Model with IT experts and BJMP personnel, demonstrating that it is functional, efficient, user-friendly, and highly acceptable. Overall, Medicast enhances health record management, improves access to medical information, and supports better healthcare delivery in correctional facilities.",
+    "program": "BSIT",
+    "year": 2026,
+    "similarityPercent": 26
+   },
+   {
+    "code": "2026-CSAXXXX",
+    "title": "MACHINE LEARNING-BASED PREDICTIVE MODELING FOR RECIDIVISM RISK ASSESSMENT OF PERSON DEPRIVED OF LIBERTY AT BJMP STA CRUZ, LAGUNA",
+    "abstract": "In the Philippine prison system, recidivism is a persistent problem. The Bureau of Jail Management and Penology (BJMP) in Sta. Cruz, Laguna, is extremely crowded and still determines an inmate's likelihood of reoffending by manual, subjective judgment. This project sought to develop and implement a machine learning-driven predictive model specifically for evaluating Persons Deprived of Liberty (PDLs) in order to close this significant technology gap. Based on the established Risk-NeedResponsivity (RNR) framework, the system classifies people into low, medium, or high-risk tiers by analyzing a combination of historical, demographic, socioeconomic, and behavioral data. Three different machine learning methods were examined by the researcher: Random Forest, Support Vector Machine (SVM), and Logistic Regression. Random Forest was the obvious winner following thorough cross-validation and hyperparameter adjustment. It obtained an AUC-ROC score of 0.9465 and an astounding 84% accuracy. The Random Forest model was successfully included into an interactive, web-based dashboard created with Flask due to its exceptional performance. The profiling procedure is free of human prejudice because of this automated decision-support technology. It gives BJMP employees the ability to quickly make data-driven decisions, make efficient use of their limited resources, and create individualized rehabilitation programs that really aid PDLs in successfully reintegrating into society.",
+    "program": "BSCS",
+    "year": 2026,
+    "similarityPercent": 20
+   },
+   {
+    "code": "2026-CS4B-13",
+    "title": "AI-ASSISTED EARLY SCREENING AND MATERNAL RISK STRATIFICATION USING MATERNAL BIOMETRICS AND HEALTH RECORDS IN MUNICIPAL HEALTH OFFICE BAY, LAGUNA",
+    "abstract": "Maternal mortality remains a critical public health challenge in rural Philippine communities, where limited access to obstetric specialists and diagnostic resources prevents timely identification of high-risk pregnancies. Barangay health workers in municipalities like Bay, Laguna lack clinical decision support tools for preliminary risk assessment, often resulting in delayed referrals and preventable complications. This study developed an AI-assisted maternal risk screening system to address this gap, enabling early detection and stratification of pregnancy risks using routinely collected biometric and health record data. The system implements a dual-model machine learning architecture designed to accommodate varying resource availability across rural health facilities. A comprehensive dataset of 986 maternal health records from the Municipal Health Office of Bay, Laguna was collected, preprocessed, and enhanced with controlled statistical noise to simulate real-world measurement variability. Five clinical features (BMI, systolic blood pressure, diastolic blood pressure, blood glucose level, and hemoglobin level) were selected through multi-method feature analysis incorporating correlation analysis, ANOVA F-scores, mutual information, and Random Forest feature importance rankings. Three supervised learning algorithms (Logistic Regression, Decision Tree, and Random Forest) were comparatively evaluated using stratified train-test splitting. The optimal Model A (Full Model) utilizing all five features achieved 90.58% balanced accuracy with Logistic Regression. To ensure functionality in resource-constrained settings without laboratory capabilities, Model B (Basic Model) was developed using only three readily-measurable features (BMI and blood pressure), achieving 89.90% balanced accuracy, demonstrating that preliminary risk assessment remains highly accurate demonstrating that preliminary risk assessment remains highly accurate even without blood test results. The system was implemented as a hybrid desktop application combining PyQt5 native functionality with HTML/CSS/JavaScript frontend, connected through QWebChannel for bidirectional communication. This architecture provides offline operation, modern responsive interface design, and straightforward deployment as a standalone executable requiring no Python installation. The application features four functional modules (New Assessment, Dashboard, History, and About), with colorcoded risk visualization, population-level analytics, and clinical recommendation generation. Results demonstrate that machine learning-based maternal risk screening is feasible and effective for deployment in rural Philippine healthcare settings. Both models significantly exceed the 85% clinical utility threshold, providing reliable preliminary assessments that can guide referral decisions by frontline health workers. The dualmodel approach ensures system usability across the full spectrum of barangay health infrastructure, from well-equipped municipal health offices to remote rural health stations with minimal diagnostic equipment. This work contributes a practical, deployment-ready solution for reducing maternal mortality through early risk detection and improved clinical decision support in underserved communities.",
+    "program": "BSCS",
+    "year": 2026,
+    "similarityPercent": 20
+   }
+  ],
+  "warnings": [
+   {
+    "kind": "similar-title",
+    "code": "2026-IT4E-EW05",
+    "title": "MEDICAST: BJMP WEB-BASED HEALTH PROFILING AND FORECAST RISK MONITORING FOR PERSON DEPRIVED OF LIBERTY",
+    "program": "BSIT",
+    "year": 2026,
+    "similarityPercent": 100
+   },
+   {
+    "kind": "research-overlap",
+    "code": "2026-IT4E-EW05",
+    "title": "MEDICAST: BJMP WEB-BASED HEALTH PROFILING AND FORECAST RISK MONITORING FOR PERSON DEPRIVED OF LIBERTY",
+    "year": 2026,
+    "severity": "high",
+    "reason": "Identical title and abstract indicating this is the exact same project proposal."
+   }
+  ],
+  "seconds": 6
+ }
+}

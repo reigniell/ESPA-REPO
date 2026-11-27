@@ -1,0 +1,9 @@
+Fri Oct 30 06:56:51 AM UTC 2026
+Tesla T4
+ollama version is 0.40.13
+v22.23.4
+8f31cb9 feat(evaluation): pre-register and build the fine-tuned Qwen comparison (#6)
+Name: unsloth
+Version: 2026.10.10
+Name: transformers
+Version: 5.2.0

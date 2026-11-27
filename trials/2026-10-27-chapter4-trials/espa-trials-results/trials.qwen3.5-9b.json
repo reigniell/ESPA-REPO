@@ -1,0 +1,2233 @@
+{
+ "2026-IT-02|BSIT|1": {
+  "paper": "2026-IT-02",
+  "program": "BSIT",
+  "repeat": 1,
+  "seconds": 149,
+  "result": {
+   "finalScore": 68,
+   "verdict": "Disapproved",
+   "strengths": [
+    {
+     "point": "The problem statement clearly identifies specific pain points in the current manual workflow, such as reliance on Excel spreadsheets and the need for synchronized records among specific roles (secretary, clerk, bookkeeper, treasurer).",
+     "evidence": "Rinalisa Transport Service and Multi-Purpose Cooperative currently handles financial processes involving patronage refunds, diesel and gasoline rebates, membership fees, and driver-related records through spreadsheet-based computations and manually coordinated workflows.",
+     "evidenceFound": true
+    },
+    {
+     "point": "The system objectives are well-aligned with the identified problems, specifically targeting automated financial computation, centralized records management, and role-based workflow synchronization.",
+     "evidence": "To design and develop a centralized management information system with automated financial computation for operational efficiency and centralized records management.",
+     "evidenceFound": true
+    },
+    {
+     "point": "The inclusion of a SWOT analysis demonstrates an attempt to consider non-technical factors like employee resistance and internet connectivity, which adds depth to the feasibility assessment.",
+     "evidence": "Resistance from employees who are more comfortable using traditional Excel-based processes may affect system adoption.",
+     "evidenceFound": false
+    }
+   ],
+   "weaknesses": [
+    {
+     "point": "The proposal lacks a defined research topic, target users, and significance of the study, which are mandatory sections for a BSIT capstone proposal. Without these, the scope is undefined and the academic contribution cannot be established.",
+     "evidence": "",
+     "evidenceFound": false,
+     "severity": "critical"
+    },
+    {
+     "point": "The Review of Related Literature (RRL) contains fabricated or future-dated citations (e.g., Kishor et al. 2025, John et al. 2026), which violates scholarly integrity and makes the research foundation invalid.",
+     "evidence": "According to Kishor et al. (2025), advancements in automation technologies have significantly transformed accounting and auditing...",
+     "evidenceFound": false,
+     "severity": "major"
+    },
+    {
+     "point": "The conceptual framework is merely a text description of inputs, processes, and outputs without an actual diagram or visual representation, failing to meet the technical documentation standards for system development proposals.",
+     "evidence": "Figure 3. Conceptual Framework of CoopLink: Centralized Management Information System with Automated Financial Computation for Rinalisa Transport Service and Multi-Purpose Cooperative",
+     "evidenceFound": true,
+     "severity": "major"
+    },
+    {
+     "point": "The proposal fails to address practical infrastructure requirements, specifically ignoring the 'not written' sections for Target Users and Significance of Study, which are crucial for assessing feasibility and impact.",
+     "evidence": "",
+     "evidenceFound": false,
+     "severity": "major"
+    }
+   ],
+   "improvementPlan": [
+    "Immediately rewrite the proposal to include the missing 'Topic', 'Target Users/Beneficiaries', and 'Significance of Study' sections, ensuring they directly address the specific needs of Rinalisa Transport Service.",
+    "Remove all fabricated citations (e.g., Kishor 2025, John 2026) and replace them with real, peer-reviewed literature relevant to cooperative management systems and financial automation available up to the current date.",
+    "Create a proper visual diagram for the Conceptual Framework showing the flow from inputs (manual processes) to the system prototype and finally to outputs (automated reports), replacing the text-only description.",
+    "Expand the Technical Description to include specific infrastructure requirements, such as proposed server hosting solutions, database architecture (e.g., SQL vs. NoSQL), and security protocols for financial data."
+   ],
+   "warnings": [],
+   "model": "qwen3.5:9b"
+  }
+ },
+ "2026-IT-02|BSIT|2": {
+  "paper": "2026-IT-02",
+  "program": "BSIT",
+  "repeat": 2,
+  "seconds": 26,
+  "result": {
+   "finalScore": 68,
+   "verdict": "Disapproved",
+   "strengths": [
+    {
+     "point": "The problem statement clearly identifies specific pain points in the current manual workflow, such as reliance on Excel spreadsheets and the need for synchronized records among specific roles (secretary, clerk, bookkeeper, treasurer).",
+     "evidence": "Rinalisa Transport Service and Multi-Purpose Cooperative currently handles financial processes involving patronage refunds, diesel and gasoline rebates, membership fees, and driver-related records through spreadsheet-based computations and manually coordinated workflows.",
+     "evidenceFound": true
+    },
+    {
+     "point": "The system objectives are well-aligned with the identified problems, specifically targeting automated financial computation, centralized records management, and role-based workflow synchronization.",
+     "evidence": "To design and develop a centralized management information system with automated financial computation for operational efficiency and centralized records management.",
+     "evidenceFound": true
+    },
+    {
+     "point": "The inclusion of a SWOT analysis demonstrates an attempt to consider non-technical factors like employee resistance and internet connectivity, which adds depth to the feasibility assessment.",
+     "evidence": "Resistance from employees who are more comfortable using traditional Excel-based processes may affect system adoption.",
+     "evidenceFound": false
+    }
+   ],
+   "weaknesses": [
+    {
+     "point": "The proposal lacks a defined research topic, target users, and significance of the study, which are mandatory sections for a BSIT capstone proposal. Without these, the scope is undefined and the academic contribution cannot be established.",
+     "evidence": "",
+     "evidenceFound": false,
+     "severity": "critical"
+    },
+    {
+     "point": "The Review of Related Literature (RRL) contains fabricated or future-dated citations (e.g., Kishor et al. 2025, John et al. 2026), which violates scholarly integrity and makes the research foundation invalid.",
+     "evidence": "According to Kishor et al. (2025), advancements in automation technologies have significantly transformed accounting and auditing...",
+     "evidenceFound": false,
+     "severity": "major"
+    },
+    {
+     "point": "The conceptual framework is merely a text description of inputs, processes, and outputs without an actual diagram or visual representation, failing to meet the technical documentation standards for system development proposals.",
+     "evidence": "Figure 3. Conceptual Framework of CoopLink: Centralized Management Information System with Automated Financial Computation for Rinalisa Transport Service and Multi-Purpose Cooperative",
+     "evidenceFound": true,
+     "severity": "major"
+    },
+    {
+     "point": "The proposal fails to address practical infrastructure requirements, specifically ignoring the 'not written' sections for Target Users and Significance of Study, which are crucial for assessing feasibility and impact.",
+     "evidence": "",
+     "evidenceFound": false,
+     "severity": "major"
+    }
+   ],
+   "improvementPlan": [
+    "Immediately rewrite the proposal to include the missing 'Topic', 'Target Users/Beneficiaries', and 'Significance of Study' sections, ensuring they directly address the specific needs of Rinalisa Transport Service.",
+    "Remove all fabricated citations (e.g., Kishor 2025, John 2026) and replace them with real, peer-reviewed literature relevant to cooperative management systems and financial automation available up to the current date.",
+    "Create a proper visual diagram for the Conceptual Framework showing the flow from inputs (manual processes) to the system prototype and finally to outputs (automated reports), replacing the text-only description.",
+    "Expand the Technical Description to include specific infrastructure requirements, such as proposed server hosting solutions, database architecture (e.g., SQL vs. NoSQL), and security protocols for financial data."
+   ],
+   "warnings": [],
+   "model": "qwen3.5:9b"
+  }
+ },
+ "2026-IT-02|BSIT|3": {
+  "paper": "2026-IT-02",
+  "program": "BSIT",
+  "repeat": 3,
+  "seconds": 27,
+  "result": {
+   "finalScore": 68,
+   "verdict": "Disapproved",
+   "strengths": [
+    {
+     "point": "The problem statement clearly identifies specific pain points in the current manual workflow, such as reliance on Excel spreadsheets and the need for synchronized records among specific roles (secretary, clerk, bookkeeper, treasurer).",
+     "evidence": "Rinalisa Transport Service and Multi-Purpose Cooperative currently handles financial processes involving patronage refunds, diesel and gasoline rebates, membership fees, and driver-related records through spreadsheet-based computations and manually coordinated workflows.",
+     "evidenceFound": true
+    },
+    {
+     "point": "The system objectives are well-aligned with the identified problems, specifically targeting automated financial computation, centralized records management, and role-based workflow synchronization.",
+     "evidence": "To design and develop a centralized management information system with automated financial computation for operational efficiency and centralized records management.",
+     "evidenceFound": true
+    },
+    {
+     "point": "The inclusion of a SWOT analysis demonstrates an attempt to consider non-technical factors like employee resistance and internet connectivity, which adds depth to the feasibility assessment.",
+     "evidence": "Resistance from employees who are more comfortable using traditional Excel-based processes may affect system adoption.",
+     "evidenceFound": false
+    }
+   ],
+   "weaknesses": [
+    {
+     "point": "The proposal lacks a defined research topic, target users, and significance of the study, which are mandatory sections for a BSIT capstone proposal. Without these, the scope is undefined and the academic contribution cannot be established.",
+     "evidence": "",
+     "evidenceFound": false,
+     "severity": "critical"
+    },
+    {
+     "point": "The Review of Related Literature (RRL) contains fabricated or future-dated citations (e.g., Kishor et al. 2025, John et al. 2026), which violates scholarly integrity and makes the research foundation invalid.",
+     "evidence": "According to Kishor et al. (2025), advancements in automation technologies have significantly transformed accounting and auditing...",
+     "evidenceFound": false,
+     "severity": "major"
+    },
+    {
+     "point": "The conceptual framework is merely a text description of inputs, processes, and outputs without an actual diagram or visual representation, failing to meet the technical documentation standards for system development proposals.",
+     "evidence": "Figure 3. Conceptual Framework of CoopLink: Centralized Management Information System with Automated Financial Computation for Rinalisa Transport Service and Multi-Purpose Cooperative",
+     "evidenceFound": true,
+     "severity": "major"
+    },
+    {
+     "point": "The proposal fails to address practical infrastructure requirements, specifically ignoring the 'not written' sections for Target Users and Significance of Study, which are crucial for assessing feasibility and impact.",
+     "evidence": "",
+     "evidenceFound": false,
+     "severity": "major"
+    }
+   ],
+   "improvementPlan": [
+    "Immediately rewrite the proposal to include the missing 'Topic', 'Target Users/Beneficiaries', and 'Significance of Study' sections, ensuring they directly address the specific needs of Rinalisa Transport Service.",
+    "Remove all fabricated citations (e.g., Kishor 2025, John 2026) and replace them with real, peer-reviewed literature relevant to cooperative management systems and financial automation available up to the current date.",
+    "Create a proper visual diagram for the Conceptual Framework showing the flow from inputs (manual processes) to the system prototype and finally to outputs (automated reports), replacing the text-only description.",
+    "Expand the Technical Description to include specific infrastructure requirements, such as proposed server hosting solutions, database architecture (e.g., SQL vs. NoSQL), and security protocols for financial data."
+   ],
+   "warnings": [],
+   "model": "qwen3.5:9b"
+  }
+ },
+ "2026-IT-02|BSCS|1": {
+  "paper": "2026-IT-02",
+  "program": "BSCS",
+  "repeat": 1,
+  "seconds": 36,
+  "result": {
+   "finalScore": 62,
+   "verdict": "Disapproved",
+   "strengths": [
+    {
+     "point": "The problem statement clearly identifies the pain points of the current manual process, specifically the reliance on fragmented Excel sheets and the resulting workflow inefficiencies among specific roles.",
+     "evidence": "Rinalisa Transport Service and Multi-Purpose Cooperative currently handles financial processes involving patronage refunds, diesel and gasoline rebates, membership fees, and driver-related records through spreadsheet-based computations and manually coordinated workflows.",
+     "evidenceFound": true
+    },
+    {
+     "point": "The scope is well-defined regarding the specific modules (financial computation, records management, role-based workflow) and the specific client organization, which aids in feasibility assessment.",
+     "evidence": "The system will cover the centralized management of cooperative financial records, member information, and transaction monitoring.",
+     "evidenceFound": true
+    },
+    {
+     "point": "The proposal includes a clear distinction between development, testing, and evaluation phases, providing a basic structure for the project timeline.",
+     "evidence": "In this proposal, there were three main points focused on namely: 1.) development of the system 2.) system testing and 3.) user acceptance testing.",
+     "evidenceFound": true
+    }
+   ],
+   "weaknesses": [
+    {
+     "point": "The proposal lacks any algorithmic, computational, or mathematical foundation. It describes a standard CRUD (Create, Read, Update, Delete) web application with database storage but fails to propose novel algorithms, data structures, or computational models required for a BSCS thesis.",
+     "evidence": "The proposed system introduces a centralized management information system that automates financial computations and synchronizes operational workflows within the cooperative.",
+     "evidenceFound": true,
+     "severity": "critical"
+    },
+    {
+     "point": "The 'Automated Financial Computation' objective is vague and relies on generic terms like 'intelligent financial monitoring' without defining the underlying logic, formulas, or algorithms that will perform these computations. This makes the study theoretically empty.",
+     "evidence": "The system will automate financial computations involving patronage refunds, diesel and gasoline rebates, and membership fees.",
+     "evidenceFound": true,
+     "severity": "critical"
+    },
+    {
+     "point": "The Review of Related Literature (RRL) consists entirely of generic statements about the benefits of automation and records management. It fails to cite specific algorithms, computational complexity analyses, or theoretical frameworks that justify the system's design.",
+     "evidence": "According to Kishor et al. (2025), advancements in automation technologies have significantly transformed accounting and auditing by improving the efficiency of bookkeeping and financial management processes.",
+     "evidenceFound": true,
+     "severity": "major"
+    },
+    {
+     "point": "The evaluation plan focuses solely on user acceptance testing (TAM model) rather than evaluating the system's computational performance, algorithmic accuracy, or data integrity. This ignores the core requirement for a Computer Science thesis.",
+     "evidence": "2. To evaluate user acceptance and behavioral intention to use of the developed system",
+     "evidenceFound": false,
+     "severity": "major"
+    },
+    {
+     "point": "The proposal contains several formatting inconsistencies, such as missing sections (Topic, Target Users), incomplete references (missing full titles for some DOIs), and a SWOT analysis that is visually represented but textually disjointed.",
+     "evidence": "Target users / Beneficiaries (not written)",
+     "evidenceFound": false,
+     "severity": "minor"
+    }
+   ],
+   "improvementPlan": [
+    "Define the core computational logic: Replace generic terms like 'automated financial computation' with specific algorithmic descriptions (e.g., 'We will implement a weighted average algorithm for rebate calculation based on fuel consumption logs and transaction timestamps').",
+    "Integrate theoretical foundations: Add a section on Data Structures and Algorithms, discussing how data will be indexed, queried, and secured (e.g., using B-Trees for fast retrieval or specific encryption standards for financial data).",
+    "Revise the RRL to focus on CS concepts: Replace generic management literature with studies on database normalization, concurrency control mechanisms, or specific algorithms used in financial auditing systems.",
+    "Expand evaluation metrics: Add quantitative performance metrics (e.g., query response time, transaction throughput, memory usage) alongside the qualitative user acceptance testing.",
+    "Formalize the methodology: Explicitly state the software development lifecycle model (e.g., Agile, Waterfall) and justify the choice of technology stack based on computational requirements."
+   ],
+   "warnings": [],
+   "model": "qwen3.5:9b"
+  }
+ },
+ "2026-IT-02|MIT|1": {
+  "paper": "2026-IT-02",
+  "program": "MIT",
+  "repeat": 1,
+  "seconds": 36,
+  "result": {
+   "finalScore": 62,
+   "verdict": "Disapproved",
+   "strengths": [
+    {
+     "point": "The problem statement clearly identifies specific pain points in the current manual workflow, such as reliance on Excel, human error in financial computations, and lack of synchronization between departments.",
+     "evidence": "Financial computations such as patronage refunds, rebates, and membership fees are manually computed using formulas, increasing the possibility of human error and inconsistent outputs.",
+     "evidenceFound": true
+    },
+    {
+     "point": "The proposal outlines a clear scope for automation covering specific financial areas like patronage refunds, diesel rebates, and membership fees, providing a concrete basis for system development.",
+     "evidence": "The system will automate financial computations involving patronage refunds, diesel and gasoline rebates, and membership fees.",
+     "evidenceFound": true
+    },
+    {
+     "point": "A SWOT analysis is included to provide a preliminary strategic view of the project's internal strengths/weaknesses and external opportunities/threats.",
+     "evidence": "Strengths ● The system centralizes financial records and operational workflows into a single synchronized platform.",
+     "evidenceFound": false
+    }
+   ],
+   "weaknesses": [
+    {
+     "point": "The proposal lacks a defined Topic, Target Users, and Significance of Study sections, which are mandatory components for an MIT Title Proposal. Without these, the scope is ambiguous and the research question is not clearly articulated.",
+     "evidence": "",
+     "evidenceFound": false,
+     "severity": "critical"
+    },
+    {
+     "point": "The Review of Related Literature (RRL) contains fabricated or future-dated citations (e.g., Kishor et al. 2025, John et al. 2026), which violates scholarly integrity and makes the study non-researchable as written.",
+     "evidence": "According to Kishor et al. (2025), advancements in automation technologies have significantly transformed accounting and auditing...",
+     "evidenceFound": false,
+     "severity": "critical"
+    },
+    {
+     "point": "The proposal fails to address core MIT criteria: there is no discussion of IT Governance frameworks, Enterprise Architecture standards, or a Digital Transformation strategy beyond simple digitization.",
+     "evidence": "The proposed system introduces a centralized management information system that automates financial computations and synchronizes operational workflows within the cooperative.",
+     "evidenceFound": true,
+     "severity": "major"
+    },
+    {
+     "point": "The conceptual framework is merely a linear development process (planning to evaluation) without detailing the technical architecture, data governance policies, or security protocols required for an enterprise-level system.",
+     "evidence": "The input of the study includes the existing manual and Excel-based processes... The output of the study is a centralized management information system...",
+     "evidenceFound": false,
+     "severity": "major"
+    },
+    {
+     "point": "The evaluation metrics focus solely on user acceptance (TAM model) rather than technical performance, system reliability, or architectural robustness, which are essential for an MIT project.",
+     "evidence": "2. To evaluate user acceptance and behavioral intention to use of the developed system a. Quality Factors b. Perceive Ease of Use...",
+     "evidenceFound": false,
+     "severity": "major"
+    }
+   ],
+   "improvementPlan": [
+    "Immediately rewrite the proposal to include the missing 'Topic', 'Target Users/Beneficiaries', and 'Significance of Study' sections, ensuring they align with the specific goals of an MIT (Information Technology) degree.",
+    "Remove all fabricated citations (e.g., 2025/2026 dates) and replace them with real, peer-reviewed literature that specifically discusses IT Governance, Enterprise Architecture patterns, and Digital Transformation strategies in cooperatives or SMEs.",
+    "Expand the Technical Description to explicitly detail the proposed Enterprise Architecture (e.g., layered architecture, data models), IT Governance policies (security, access control), and a Digital Transformation roadmap, moving beyond simple 'automation' to strategic change.",
+    "Revise the evaluation metrics to include technical indicators such as system response time, data integrity rates, security audit results, and architectural scalability, in addition to user acceptance testing.",
+    "Develop a detailed Conceptual Framework that illustrates not just the development lifecycle, but the interaction between business processes, information systems, and governance structures."
+   ],
+   "warnings": [],
+   "model": "qwen3.5:9b"
+  }
+ },
+ "2026-IT-01|BSIT|1": {
+  "paper": "2026-IT-01",
+  "program": "BSIT",
+  "repeat": 1,
+  "seconds": 49,
+  "result": {
+   "finalScore": 78,
+   "verdict": "Approved with Revisions",
+   "strengths": [
+    {
+     "point": "The proposal clearly identifies a specific local context (Magdalena, Laguna) and addresses a tangible problem: the inefficiency of manual livestock monitoring and disease surveillance in rural areas with poor connectivity.",
+     "evidence": "Currently, the Municipal Agriculture Office of Magdalena lacks a centralized digital platform that can efficiently integrate livestock records, disease monitoring, geographic visualization, and supply management into a single system.",
+     "evidenceFound": true
+    },
+    {
+     "point": "The technical description effectively highlights the need for offline-capable mobile data collection and synchronization, which is a critical practical infrastructure requirement for field operations in areas with unstable internet.",
+     "evidence": "Offline-capable mobile data collection allowing field personnel to record and store data in areas with limited internet connectivity and synchronize records once connectivity becomes available.",
+     "evidenceFound": true
+    },
+    {
+     "point": "The inclusion of GIS features like heatmap visualization and geotagging demonstrates a clear intent to provide spatial analysis capabilities, which adds significant value to traditional livestock management systems.",
+     "evidence": "The integration of Geographic Information System (GIS) features such as interactive mapping, geotagging, and heatmap visualization for identifying livestock disease hotspots and monitoring affected areas.",
+     "evidenceFound": true
+    },
+    {
+     "point": "The SWOT analysis provides a structured overview of the project's potential risks and opportunities, showing awareness of implementation challenges like cybersecurity and user resistance.",
+     "evidence": "Cybersecurity risks and unauthorized access may threaten sensitive livestock and administrative records.",
+     "evidenceFound": true
+    }
+   ],
+   "weaknesses": [
+    {
+     "point": "The proposal lacks a defined research topic or problem statement, which is fundamental for any academic thesis. Without a specific title or 'Statement of the Problem' section filled in, the study cannot be evaluated for scholarly contribution or alignment with BSIT requirements.",
+     "evidence": "",
+     "evidenceFound": false,
+     "severity": "critical"
+    },
+    {
+     "point": "The proposal fails to identify target users and beneficiaries, making it impossible to assess user experience (UX) design, accessibility needs, or the practical impact of the system on the intended stakeholders.",
+     "evidence": "",
+     "evidenceFound": false,
+     "severity": "critical"
+    },
+    {
+     "point": "The Review of Related Literature (RRL) is excessively verbose and repetitive, often restating the same point about 'localized gaps' in every paragraph without synthesizing new insights or critically analyzing specific technical architectures used in similar systems.",
+     "evidence": "However, most existing studies focus on large-scale agricultural implementations and lack localized systems specifically designed for municipal-level livestock surveillance in rural areas.",
+     "evidenceFound": true,
+     "severity": "major"
+    },
+    {
+     "point": "The proposal lists numerous advanced features (AI forecasting, PCIC claims processing, digital signing) in the scope but explicitly excludes them in limitations without explaining how the core system will handle the complexity of integrating these modules or if they are truly out of scope for a BSIT capstone.",
+     "evidence": "Advanced predictive analytics, artificial intelligence, and machine learning-based forecasting are not included in the current version of the system and may be considered for future enhancement.",
+     "evidenceFound": true,
+     "severity": "major"
+    },
+    {
+     "point": "The References section contains citations with future dates (e.g., 2025), which indicates either a placeholder error or a misunderstanding of academic citation standards, requiring immediate correction.",
+     "evidence": "Adeyeye, A. O., ... (2025). Revolutionizing Livestock Management...",
+     "evidenceFound": false,
+     "severity": "minor"
+    }
+   ],
+   "improvementPlan": [
+    "Immediately fill in the missing 'Topic' and 'Statement of the Problem' sections. The problem must be specific, measurable, and directly linked to the objectives (e.g., 'To develop a system that reduces reporting time by X% while ensuring data integrity in low-connectivity areas').",
+    "Define and list the specific Target Users and Beneficiaries. Describe their roles, technical literacy levels, and specific pain points to justify the UI/UX design decisions.",
+    "Condense the Review of Related Literature (RRL). Remove repetitive paragraphs and focus on synthesizing findings into a coherent narrative that justifies why this specific combination of Web + Mobile + GIS is novel for this municipality.",
+    "Refine the Scope and Limitations. Clearly define the boundaries of the system architecture. If AI or PCIC modules are excluded, explain how the current database schema will handle data related to those future features without creating ambiguity.",
+    "Correct all citation errors in the References section, specifically removing any entries with future publication dates (2025) and ensuring all DOIs or page numbers are accurate."
+   ],
+   "warnings": [],
+   "model": "qwen3.5:9b"
+  }
+ },
+ "2026-IT-01|BSIT|2": {
+  "paper": "2026-IT-01",
+  "program": "BSIT",
+  "repeat": 2,
+  "seconds": 43,
+  "result": {
+   "finalScore": 78,
+   "verdict": "Approved with Revisions",
+   "strengths": [
+    {
+     "point": "The proposal clearly identifies a specific local context (Magdalena, Laguna) and addresses a tangible problem: the inefficiency of manual livestock monitoring and disease surveillance in rural areas with poor connectivity.",
+     "evidence": "Currently, the Municipal Agriculture Office of Magdalena lacks a centralized digital platform that can efficiently integrate livestock records, disease monitoring, geographic visualization, and supply management into a single system.",
+     "evidenceFound": true
+    },
+    {
+     "point": "The technical description effectively highlights the need for offline-capable mobile data collection and synchronization, which is a critical practical infrastructure requirement for field operations in areas with unstable internet.",
+     "evidence": "Offline-capable mobile data collection allowing field personnel to record and store data in areas with limited internet connectivity and synchronize records once connectivity becomes available.",
+     "evidenceFound": true
+    },
+    {
+     "point": "The inclusion of GIS features like heatmap visualization and geotagging demonstrates a clear intent to provide spatial analysis capabilities, which adds significant value to traditional livestock management systems.",
+     "evidence": "The integration of Geographic Information System (GIS) features such as interactive mapping, geotagging, and heatmap visualization for identifying livestock disease hotspots and monitoring affected areas.",
+     "evidenceFound": true
+    },
+    {
+     "point": "The SWOT analysis provides a structured overview of the project's potential risks and opportunities, showing awareness of implementation challenges like cybersecurity and user resistance.",
+     "evidence": "Cybersecurity risks and unauthorized access may threaten sensitive livestock and administrative records.",
+     "evidenceFound": true
+    }
+   ],
+   "weaknesses": [
+    {
+     "point": "The proposal lacks a defined research topic or problem statement, which is fundamental for any academic thesis. Without a specific title or 'Statement of the Problem' section filled in, the study cannot be evaluated for scholarly contribution or alignment with BSIT requirements.",
+     "evidence": "",
+     "evidenceFound": false,
+     "severity": "critical"
+    },
+    {
+     "point": "The proposal fails to identify target users and beneficiaries, making it impossible to assess user experience (UX) design, accessibility needs, or the practical impact of the system on the intended stakeholders.",
+     "evidence": "",
+     "evidenceFound": false,
+     "severity": "critical"
+    },
+    {
+     "point": "The Review of Related Literature (RRL) is excessively verbose and repetitive, often restating the same point about 'localized gaps' in every paragraph without synthesizing new insights or critically analyzing specific technical architectures used in similar systems.",
+     "evidence": "However, most existing studies focus on large-scale agricultural implementations and lack localized systems specifically designed for municipal-level livestock surveillance in rural areas.",
+     "evidenceFound": true,
+     "severity": "major"
+    },
+    {
+     "point": "The proposal lists numerous advanced features (AI forecasting, PCIC claims processing, digital signing) in the scope but explicitly excludes them in limitations without explaining how the core system will handle the complexity of integrating these modules or if they are truly out of scope for a BSIT capstone.",
+     "evidence": "Advanced predictive analytics, artificial intelligence, and machine learning-based forecasting are not included in the current version of the system and may be considered for future enhancement.",
+     "evidenceFound": true,
+     "severity": "major"
+    },
+    {
+     "point": "The References section contains citations with future dates (e.g., 2025), which indicates either a placeholder error or a misunderstanding of academic citation standards, requiring immediate correction.",
+     "evidence": "Adeyeye, A. O., ... (2025). Revolutionizing Livestock Management...",
+     "evidenceFound": false,
+     "severity": "minor"
+    }
+   ],
+   "improvementPlan": [
+    "Immediately fill in the missing 'Topic' and 'Statement of the Problem' sections. The problem must be specific, measurable, and directly linked to the objectives (e.g., 'To develop a system that reduces reporting time by X% while ensuring data integrity in low-connectivity areas').",
+    "Define and list the specific Target Users and Beneficiaries. Describe their roles, technical literacy levels, and specific pain points to justify the UI/UX design decisions.",
+    "Condense the Review of Related Literature (RRL). Remove repetitive paragraphs and focus on synthesizing findings into a coherent narrative that justifies why this specific combination of Web + Mobile + GIS is novel for this municipality.",
+    "Refine the Scope and Limitations. Clearly define the boundaries of the system architecture. If AI or PCIC modules are excluded, explain how the current database schema will handle data related to those future features without creating ambiguity.",
+    "Correct all citation errors in the References section, specifically removing any entries with future publication dates (2025) and ensuring all DOIs or page numbers are accurate."
+   ],
+   "warnings": [],
+   "model": "qwen3.5:9b"
+  }
+ },
+ "2026-IT-01|BSIT|3": {
+  "paper": "2026-IT-01",
+  "program": "BSIT",
+  "repeat": 3,
+  "seconds": 42,
+  "result": {
+   "finalScore": 78,
+   "verdict": "Approved with Revisions",
+   "strengths": [
+    {
+     "point": "The proposal clearly identifies a specific local context (Magdalena, Laguna) and addresses a tangible problem: the inefficiency of manual livestock monitoring and disease surveillance in rural areas with poor connectivity.",
+     "evidence": "Currently, the Municipal Agriculture Office of Magdalena lacks a centralized digital platform that can efficiently integrate livestock records, disease monitoring, geographic visualization, and supply management into a single system.",
+     "evidenceFound": true
+    },
+    {
+     "point": "The technical description effectively highlights the need for offline-capable mobile data collection and synchronization, which is a critical practical infrastructure requirement for field operations in areas with unstable internet.",
+     "evidence": "Offline-capable mobile data collection allowing field personnel to record and store data in areas with limited internet connectivity and synchronize records once connectivity becomes available.",
+     "evidenceFound": true
+    },
+    {
+     "point": "The inclusion of GIS features like heatmap visualization and geotagging demonstrates a clear intent to provide spatial analysis capabilities, which adds significant value to traditional livestock management systems.",
+     "evidence": "The integration of Geographic Information System (GIS) features such as interactive mapping, geotagging, and heatmap visualization for identifying livestock disease hotspots and monitoring affected areas.",
+     "evidenceFound": true
+    },
+    {
+     "point": "The SWOT analysis provides a structured overview of the project's potential risks and opportunities, showing awareness of implementation challenges like cybersecurity and user resistance.",
+     "evidence": "Cybersecurity risks and unauthorized access may threaten sensitive livestock and administrative records.",
+     "evidenceFound": true
+    }
+   ],
+   "weaknesses": [
+    {
+     "point": "The proposal lacks a defined research topic or problem statement, which is fundamental for any academic thesis. Without a specific title or 'Statement of the Problem' section filled in, the study cannot be evaluated for scholarly contribution or alignment with BSIT requirements.",
+     "evidence": "",
+     "evidenceFound": false,
+     "severity": "critical"
+    },
+    {
+     "point": "The proposal fails to identify target users and beneficiaries, making it impossible to assess user experience (UX) design, accessibility needs, or the practical impact of the system on the intended stakeholders.",
+     "evidence": "",
+     "evidenceFound": false,
+     "severity": "critical"
+    },
+    {
+     "point": "The Review of Related Literature (RRL) is excessively verbose and repetitive, often restating the same point about 'localized gaps' in every paragraph without synthesizing new insights or critically analyzing specific technical architectures used in similar systems.",
+     "evidence": "However, most existing studies focus on large-scale agricultural implementations and lack localized systems specifically designed for municipal-level livestock surveillance in rural areas.",
+     "evidenceFound": true,
+     "severity": "major"
+    },
+    {
+     "point": "The proposal lists numerous advanced features (AI forecasting, PCIC claims processing, digital signing) in the scope but explicitly excludes them in limitations without explaining how the core system will handle the complexity of integrating these modules or if they are truly out of scope for a BSIT capstone.",
+     "evidence": "Advanced predictive analytics, artificial intelligence, and machine learning-based forecasting are not included in the current version of the system and may be considered for future enhancement.",
+     "evidenceFound": true,
+     "severity": "major"
+    },
+    {
+     "point": "The References section contains citations with future dates (e.g., 2025), which indicates either a placeholder error or a misunderstanding of academic citation standards, requiring immediate correction.",
+     "evidence": "Adeyeye, A. O., ... (2025). Revolutionizing Livestock Management...",
+     "evidenceFound": false,
+     "severity": "minor"
+    }
+   ],
+   "improvementPlan": [
+    "Immediately fill in the missing 'Topic' and 'Statement of the Problem' sections. The problem must be specific, measurable, and directly linked to the objectives (e.g., 'To develop a system that reduces reporting time by X% while ensuring data integrity in low-connectivity areas').",
+    "Define and list the specific Target Users and Beneficiaries. Describe their roles, technical literacy levels, and specific pain points to justify the UI/UX design decisions.",
+    "Condense the Review of Related Literature (RRL). Remove repetitive paragraphs and focus on synthesizing findings into a coherent narrative that justifies why this specific combination of Web + Mobile + GIS is novel for this municipality.",
+    "Refine the Scope and Limitations. Clearly define the boundaries of the system architecture. If AI or PCIC modules are excluded, explain how the current database schema will handle data related to those future features without creating ambiguity.",
+    "Correct all citation errors in the References section, specifically removing any entries with future publication dates (2025) and ensuring all DOIs or page numbers are accurate."
+   ],
+   "warnings": [],
+   "model": "qwen3.5:9b"
+  }
+ },
+ "2026-IT-01|BSCS|1": {
+  "paper": "2026-IT-01",
+  "program": "BSCS",
+  "repeat": 1,
+  "seconds": 43,
+  "result": {
+   "finalScore": 62,
+   "verdict": "Disapproved",
+   "strengths": [
+    {
+     "point": "The problem context is well-defined with a clear real-world application scenario involving livestock health surveillance in a specific municipality.",
+     "evidence": "Magdalena, Laguna is a fourth-class municipality composed of twenty-four barangays",
+     "evidenceFound": true
+    },
+    {
+     "point": "The proposal identifies specific functional requirements such as offline data collection and role-based access control, showing awareness of practical system constraints.",
+     "evidence": "The implementation of offline-capable mobile data collection allowing field personnel to record and store data in areas with limited internet connectivity",
+     "evidenceFound": true
+    },
+    {
+     "point": "The scope limitations are clearly articulated, preventing the project from becoming unmanageably broad by excluding e-commerce and automated diagnosis.",
+     "evidence": "The system will not provide automated veterinary diagnosis, medical treatment recommendations, or prescription services",
+     "evidenceFound": true
+    }
+   ],
+   "weaknesses": [
+    {
+     "point": "The proposal lacks any mathematical foundation or algorithmic rigor required for a BSCS thesis. It describes a software development project (building a CRUD app with GIS features) rather than a computational study involving algorithms, data structures, complexity analysis, or novel theoretical contributions.",
+     "evidence": "design and develop a Web and Mobile GIS-based system",
+     "evidenceFound": true,
+     "severity": "critical"
+    },
+    {
+     "point": "The Review of Related Literature (RRL) consists entirely of generic descriptions of existing technologies without critical synthesis, gap analysis based on computational theory, or citation of foundational algorithms. It reads like a marketing brochure rather than academic research.",
+     "evidence": "GIS technologies allow agricultural agencies and local government units to monitor livestock populations",
+     "evidenceFound": true,
+     "severity": "critical"
+    },
+    {
+     "point": "The conceptual framework is non-existent in terms of computational logic. Instead of an Input-Process-Output model based on algorithms or a theoretical diagram, it presents a SWOT analysis, which is a business tool, not a research methodology for computer science.",
+     "evidence": "SWOT ANALYSIS Strengths Weaknesses Opportunities Threats",
+     "evidenceFound": true,
+     "severity": "major"
+    },
+    {
+     "point": "The scope explicitly excludes advanced computational techniques like AI or Machine Learning, and the objectives focus solely on 'usability' and 'functionality testing' (TAM), which are fields of Human-Computer Interaction (HCI) or Information Systems, not Computer Science core research.",
+     "evidence": "Advanced predictive analytics, artificial intelligence, and machine learning-based forecasting are not included in the current version of the system",
+     "evidenceFound": true,
+     "severity": "major"
+    },
+    {
+     "point": "The proposal lacks a defined methodology section detailing how the system will be tested beyond standard usability metrics (TAM), missing specific computational validation tests like performance benchmarking or algorithmic efficiency checks.",
+     "evidence": "to evaluate the acceptability and usability of the developed system among intended users",
+     "evidenceFound": true,
+     "severity": "minor"
+    }
+   ],
+   "improvementPlan": [
+    "Shift the research focus from 'System Development' to 'Algorithmic Design and Evaluation'. Instead of just building a web app, propose a novel algorithm for disease hotspot detection (e.g., using spatial clustering like DBSCAN or K-Means) and analyze its computational complexity.",
+    "Replace the SWOT analysis with a rigorous Conceptual Framework that illustrates the data flow, input/output relationships, and the specific algorithms used to process livestock health data.",
+    "Integrate a mathematical model into the study. For instance, formulate an optimization problem for supply chain management or disease spread modeling (SIR model adaptation) and solve it computationally within the system.",
+    "Expand the RRL to include foundational computer science literature on spatial databases, graph theory for network analysis of livestock movements, and specific algorithms used in GIS processing, rather than just general technology descriptions."
+   ],
+   "warnings": [],
+   "model": "qwen3.5:9b"
+  }
+ },
+ "2026-IT-01|MIT|1": {
+  "paper": "2026-IT-01",
+  "program": "MIT",
+  "repeat": 1,
+  "seconds": 43,
+  "result": {
+   "finalScore": 72,
+   "verdict": "Disapproved",
+   "strengths": [
+    {
+     "point": "The problem context is well-grounded in local reality, specifically addressing the challenges of African Swine Fever (ASF) and manual record-keeping in Magdalena, Laguna.",
+     "evidence": "Livestock raising, particularly swine and poultry production, plays an important role in supporting local food supply and sustaining the economic activities of many households within the municipality.",
+     "evidenceFound": true
+    },
+    {
+     "point": "The technical scope is comprehensive, covering offline capabilities, GIS visualization, and RBAC, which shows a solid understanding of modern mobile application requirements.",
+     "evidence": "The implementation of offline-capable mobile data collection allowing field personnel to record and store data in areas with limited internet connectivity and synchronize records once connectivity becomes available.",
+     "evidenceFound": true
+    },
+    {
+     "point": "The inclusion of specific evaluation metrics (System Quality, Perceived Ease of Use, etc.) indicates an intention to measure success using established models like TAM.",
+     "evidence": "to evaluate the acceptability and usability of the developed system among intended users in terms of: a. System Quality b. Perceived Ease of Use",
+     "evidenceFound": true
+    }
+   ],
+   "weaknesses": [
+    {
+     "point": "The proposal lacks a defined research topic or problem statement, which is fundamental for any scholarly thesis or capstone project. Without a specific 'Topic' field filled in, the study has no clear identity or scope definition required by academic standards.",
+     "evidence": "",
+     "evidenceFound": false,
+     "severity": "critical"
+    },
+    {
+     "point": "The proposal fails to address IT Governance and Enterprise Architecture, which are mandatory criteria for an MIT (Master of Information Technology) title. The document describes system features but does not discuss security policies, data governance frameworks, or architectural standards necessary for enterprise-level systems.",
+     "evidence": "",
+     "evidenceFound": false,
+     "severity": "critical"
+    },
+    {
+     "point": "The Review of Related Literature (RRL) is descriptive and thematic rather than analytical. It lists themes but fails to critically synthesize existing gaps in a way that justifies the specific novelty of this project within the broader context of digital transformation literature.",
+     "evidence": "Theme 1: Geographic Information Systems (GIS) in Agricultural and Livestock Monitoring",
+     "evidenceFound": true,
+     "severity": "major"
+    },
+    {
+     "point": "The proposal mentions 'Digital Transformation' only as a buzzword in the SWOT analysis without detailing the strategic roadmap, change management plan, or specific digital transformation methodologies (e.g., TOGAF, ITIL) required for an MIT-level project.",
+     "evidence": "Supports the digital transformation initiatives of local government units and agricultural offices.",
+     "evidenceFound": true,
+     "severity": "major"
+    },
+    {
+     "point": "The 'Target users / Beneficiaries' section is explicitly marked as '(not written)', which prevents the panel from assessing who specifically benefits from the system beyond generic mentions.",
+     "evidence": "(not written)",
+     "evidenceFound": false,
+     "severity": "minor"
+    }
+   ],
+   "improvementPlan": [
+    "Immediately define and write a specific 'Topic' that clearly states the research problem, aligning it with IT Governance or Enterprise Architecture principles.",
+    "Rewrite the RRL section to critically analyze existing systems and explicitly identify the 'Digital Transformation Gap' that this project fills, rather than just listing themes.",
+    "Add a dedicated section on 'IT Governance and Enterprise Architecture' detailing security protocols, data privacy compliance (e.g., Data Privacy Act), and architectural standards for the proposed system.",
+    "Expand the 'Target Users' and 'Significance of Study' sections to provide concrete details about beneficiaries and the strategic value of the project to the municipality.",
+    "Integrate a brief discussion on Digital Transformation strategies, explaining how this system moves the MAO from legacy processes to a modern digital ecosystem."
+   ],
+   "warnings": [],
+   "model": "qwen3.5:9b"
+  }
+ },
+ "2026-CS-01|BSCS|1": {
+  "paper": "2026-CS-01",
+  "program": "BSCS",
+  "repeat": 1,
+  "seconds": 50,
+  "result": {
+   "finalScore": 72,
+   "verdict": "Disapproved",
+   "strengths": [
+    {
+     "point": "The problem context is well-articulated, clearly identifying the operational bottlenecks of manual transcription and low response rates in traditional exit interviews.",
+     "evidence": "Manual transcription, qualitative coding, and thematic analysis of hundreds of graduating students generate an operational bottleneck",
+     "evidenceFound": true
+    },
+    {
+     "point": "The proposal correctly identifies 'Taglish' code-switching as a critical challenge and proposes a solution that accommodates informal, localized speech patterns rather than forcing formal English.",
+     "evidence": "Crucially, the conversational AI will be designed to process and comprehend casual, code-switched spoken dialogue (e.g., Taglish)",
+     "evidenceFound": true
+    },
+    {
+     "point": "The integration of Named Entity Recognition (NER) for extracting specific institutional entities (departments, programs) demonstrates a clear understanding of how unstructured data can be converted into structured insights.",
+     "evidence": "To extract specific, actionable institutional insights from casual code-switched spoken dialogue, a Named Entity Recognition (NER) token-classification layer will be developed",
+     "evidenceFound": true
+    },
+    {
+     "point": "The proposal outlines a clear evaluation plan using standard metrics like precision, recall, and F1-score to assess the performance of the classification system.",
+     "evidence": "The predictive accuracy of the feedback classification system will be evaluated using formal data performance metrics including precision, recall, and F1-score.",
+     "evidenceFound": true
+    }
+   ],
+   "weaknesses": [
+    {
+     "point": "The proposal lacks a defined research topic and contains no references section, rendering it incomplete as a formal academic document. Furthermore, the theoretical framework presents mathematical formulas without defining variables or providing citations for the underlying algorithms, which violates the requirement for mathematical rigor.",
+     "evidence": "",
+     "evidenceFound": false,
+     "severity": "critical"
+    },
+    {
+     "point": "The proposal fails to define the specific research topic and does not cite any existing literature in the References section, making it impossible to assess novelty or alignment with current state-of-the-art solutions.",
+     "evidence": "(not written)",
+     "evidenceFound": false,
+     "severity": "critical"
+    },
+    {
+     "point": "The mathematical foundations are superficial; the text displays generic LaTeX formulas for Softmax and Sequence Labeling without defining variables (e.g., $X$, $W$, $b$) or explaining the specific model architecture (e.g., BERT, BiLSTM-CRF) being used.",
+     "evidence": "Where $W \\in \\mathbb{R}^{M \\times d}$ represents the weight matrix of the classification layer",
+     "evidenceFound": true,
+     "severity": "major"
+    },
+    {
+     "point": "The system description relies on vague terms like 'centralized text analytics engine' and 'middleware modules' without specifying the actual algorithms, libraries (e.g., spaCy, HuggingFace), or data preprocessing steps required to handle Taglish code-switching.",
+     "evidence": "Once the voice data is transcribed and localized entities are extracted, the system will route the data through a centralized text analytics engine.",
+     "evidenceFound": true,
+     "severity": "major"
+    },
+    {
+     "point": "The proposal claims to develop a 'specialized NER token-classification layer' but offers no details on how this model will be trained, validated, or fine-tuned for the specific domain of Laguna State Polytechnic University.",
+     "evidence": "This component will be trained to identify and isolate highly localized institutional entities from the conversation",
+     "evidenceFound": true,
+     "severity": "major"
+    },
+    {
+     "point": "The title contains a typo ('VAlumni' instead of 'VAliumni') and lacks a formal research topic statement, which is standard for thesis proposals.",
+     "evidence": "VAlumni: Alumni Office System Integrated AI Voice Assistant for Exit Interviews",
+     "evidenceFound": true,
+     "severity": "minor"
+    }
+   ],
+   "improvementPlan": [
+    "Define a specific, concise research topic (e.g., 'Development of a Taglish-Adaptive NER System for Alumni Exit Interviews') and populate the References section with at least 10-15 relevant citations covering NLP, sentiment analysis, and educational technology.",
+    "Replace generic mathematical descriptions with a detailed technical architecture section. Specify the exact model (e.g., Fine-tuned BERT or RoBERTa), define all variables in the equations, and explain the training dataset composition (including how Taglish data will be sourced or synthesized).",
+    "Elaborate on the 'centralized text analytics engine' by listing specific libraries (e.g., spaCy, Transformers) and detailing the preprocessing pipeline for handling code-switched text, including any custom tokenization rules.",
+    "Clarify the integration strategy with the existing Alumni Management System. Provide a high-level system architecture diagram or description showing how the AI module communicates with the legacy database and frontend.",
+    "Refine the title to correct the typo ('VAlumni' -> 'VAliumni') and ensure the Statement of the Problem explicitly lists the research topic."
+   ],
+   "warnings": [],
+   "model": "qwen3.5:9b"
+  }
+ },
+ "2026-CS-01|BSCS|2": {
+  "paper": "2026-CS-01",
+  "program": "BSCS",
+  "repeat": 2,
+  "seconds": 46,
+  "result": {
+   "finalScore": 72,
+   "verdict": "Disapproved",
+   "strengths": [
+    {
+     "point": "The problem context is well-articulated, clearly identifying the operational bottlenecks of manual transcription and low response rates in traditional exit interviews.",
+     "evidence": "Manual transcription, qualitative coding, and thematic analysis of hundreds of graduating students generate an operational bottleneck",
+     "evidenceFound": true
+    },
+    {
+     "point": "The proposal correctly identifies 'Taglish' code-switching as a critical challenge and proposes a solution that accommodates informal, localized speech patterns rather than forcing formal English.",
+     "evidence": "Crucially, the conversational AI will be designed to process and comprehend casual, code-switched spoken dialogue (e.g., Taglish)",
+     "evidenceFound": true
+    },
+    {
+     "point": "The integration of Named Entity Recognition (NER) for extracting specific institutional entities (departments, programs) demonstrates a clear understanding of how unstructured data can be converted into structured insights.",
+     "evidence": "To extract specific, actionable institutional insights from casual code-switched spoken dialogue, a Named Entity Recognition (NER) token-classification layer will be developed",
+     "evidenceFound": true
+    },
+    {
+     "point": "The proposal outlines a clear evaluation plan using standard metrics like precision, recall, and F1-score to assess the performance of the classification system.",
+     "evidence": "The predictive accuracy of the feedback classification system will be evaluated using formal data performance metrics including precision, recall, and F1-score.",
+     "evidenceFound": true
+    }
+   ],
+   "weaknesses": [
+    {
+     "point": "The proposal lacks a defined research topic and contains no references section, rendering it incomplete as a formal academic document. Furthermore, the theoretical framework presents mathematical formulas without defining variables or providing citations for the underlying algorithms, which violates the requirement for mathematical rigor.",
+     "evidence": "",
+     "evidenceFound": false,
+     "severity": "critical"
+    },
+    {
+     "point": "The proposal fails to define the specific research topic and does not cite any existing literature in the References section, making it impossible to assess novelty or alignment with current state-of-the-art solutions.",
+     "evidence": "(not written)",
+     "evidenceFound": false,
+     "severity": "critical"
+    },
+    {
+     "point": "The mathematical foundations are superficial; the text displays generic LaTeX formulas for Softmax and Sequence Labeling without defining variables (e.g., $X$, $W$, $b$) or explaining the specific model architecture (e.g., BERT, BiLSTM-CRF) being used.",
+     "evidence": "Where $W \\in \\mathbb{R}^{M \\times d}$ represents the weight matrix of the classification layer",
+     "evidenceFound": true,
+     "severity": "major"
+    },
+    {
+     "point": "The system description relies on vague terms like 'centralized text analytics engine' and 'middleware modules' without specifying the actual algorithms, libraries (e.g., spaCy, HuggingFace), or data preprocessing steps required to handle Taglish code-switching.",
+     "evidence": "Once the voice data is transcribed and localized entities are extracted, the system will route the data through a centralized text analytics engine.",
+     "evidenceFound": true,
+     "severity": "major"
+    },
+    {
+     "point": "The proposal claims to develop a 'specialized NER token-classification layer' but offers no details on how this model will be trained, validated, or fine-tuned for the specific domain of Laguna State Polytechnic University.",
+     "evidence": "This component will be trained to identify and isolate highly localized institutional entities from the conversation",
+     "evidenceFound": true,
+     "severity": "major"
+    },
+    {
+     "point": "The title contains a typo ('VAlumni' instead of 'VAliumni') and lacks a formal research topic statement, which is standard for thesis proposals.",
+     "evidence": "VAlumni: Alumni Office System Integrated AI Voice Assistant for Exit Interviews",
+     "evidenceFound": true,
+     "severity": "minor"
+    }
+   ],
+   "improvementPlan": [
+    "Define a specific, concise research topic (e.g., 'Development of a Taglish-Adaptive NER System for Alumni Exit Interviews') and populate the References section with at least 10-15 relevant citations covering NLP, sentiment analysis, and educational technology.",
+    "Replace generic mathematical descriptions with a detailed technical architecture section. Specify the exact model (e.g., Fine-tuned BERT or RoBERTa), define all variables in the equations, and explain the training dataset composition (including how Taglish data will be sourced or synthesized).",
+    "Elaborate on the 'centralized text analytics engine' by listing specific libraries (e.g., spaCy, Transformers) and detailing the preprocessing pipeline for handling code-switched text, including any custom tokenization rules.",
+    "Clarify the integration strategy with the existing Alumni Management System. Provide a high-level system architecture diagram or description showing how the AI module communicates with the legacy database and frontend.",
+    "Refine the title to correct the typo ('VAlumni' -> 'VAliumni') and ensure the Statement of the Problem explicitly lists the research topic."
+   ],
+   "warnings": [],
+   "model": "qwen3.5:9b"
+  }
+ },
+ "2026-CS-01|BSCS|3": {
+  "paper": "2026-CS-01",
+  "program": "BSCS",
+  "repeat": 3,
+  "seconds": 46,
+  "result": {
+   "finalScore": 72,
+   "verdict": "Disapproved",
+   "strengths": [
+    {
+     "point": "The problem context is well-articulated, clearly identifying the operational bottlenecks of manual transcription and low response rates in traditional exit interviews.",
+     "evidence": "Manual transcription, qualitative coding, and thematic analysis of hundreds of graduating students generate an operational bottleneck",
+     "evidenceFound": true
+    },
+    {
+     "point": "The proposal correctly identifies 'Taglish' code-switching as a critical challenge and proposes a solution that accommodates informal, localized speech patterns rather than forcing formal English.",
+     "evidence": "Crucially, the conversational AI will be designed to process and comprehend casual, code-switched spoken dialogue (e.g., Taglish)",
+     "evidenceFound": true
+    },
+    {
+     "point": "The integration of Named Entity Recognition (NER) for extracting specific institutional entities (departments, programs) demonstrates a clear understanding of how unstructured data can be converted into structured insights.",
+     "evidence": "To extract specific, actionable institutional insights from casual code-switched spoken dialogue, a Named Entity Recognition (NER) token-classification layer will be developed",
+     "evidenceFound": true
+    },
+    {
+     "point": "The proposal outlines a clear evaluation plan using standard metrics like precision, recall, and F1-score to assess the performance of the classification system.",
+     "evidence": "The predictive accuracy of the feedback classification system will be evaluated using formal data performance metrics including precision, recall, and F1-score.",
+     "evidenceFound": true
+    }
+   ],
+   "weaknesses": [
+    {
+     "point": "The proposal lacks a defined research topic and contains no references section, rendering it incomplete as a formal academic document. Furthermore, the theoretical framework presents mathematical formulas without defining variables or providing citations for the underlying algorithms, which violates the requirement for mathematical rigor.",
+     "evidence": "",
+     "evidenceFound": false,
+     "severity": "critical"
+    },
+    {
+     "point": "The proposal fails to define the specific research topic and does not cite any existing literature in the References section, making it impossible to assess novelty or alignment with current state-of-the-art solutions.",
+     "evidence": "(not written)",
+     "evidenceFound": false,
+     "severity": "critical"
+    },
+    {
+     "point": "The mathematical foundations are superficial; the text displays generic LaTeX formulas for Softmax and Sequence Labeling without defining variables (e.g., $X$, $W$, $b$) or explaining the specific model architecture (e.g., BERT, BiLSTM-CRF) being used.",
+     "evidence": "Where $W \\in \\mathbb{R}^{M \\times d}$ represents the weight matrix of the classification layer",
+     "evidenceFound": true,
+     "severity": "major"
+    },
+    {
+     "point": "The system description relies on vague terms like 'centralized text analytics engine' and 'middleware modules' without specifying the actual algorithms, libraries (e.g., spaCy, HuggingFace), or data preprocessing steps required to handle Taglish code-switching.",
+     "evidence": "Once the voice data is transcribed and localized entities are extracted, the system will route the data through a centralized text analytics engine.",
+     "evidenceFound": true,
+     "severity": "major"
+    },
+    {
+     "point": "The proposal claims to develop a 'specialized NER token-classification layer' but offers no details on how this model will be trained, validated, or fine-tuned for the specific domain of Laguna State Polytechnic University.",
+     "evidence": "This component will be trained to identify and isolate highly localized institutional entities from the conversation",
+     "evidenceFound": true,
+     "severity": "major"
+    },
+    {
+     "point": "The title contains a typo ('VAlumni' instead of 'VAliumni') and lacks a formal research topic statement, which is standard for thesis proposals.",
+     "evidence": "VAlumni: Alumni Office System Integrated AI Voice Assistant for Exit Interviews",
+     "evidenceFound": true,
+     "severity": "minor"
+    }
+   ],
+   "improvementPlan": [
+    "Define a specific, concise research topic (e.g., 'Development of a Taglish-Adaptive NER System for Alumni Exit Interviews') and populate the References section with at least 10-15 relevant citations covering NLP, sentiment analysis, and educational technology.",
+    "Replace generic mathematical descriptions with a detailed technical architecture section. Specify the exact model (e.g., Fine-tuned BERT or RoBERTa), define all variables in the equations, and explain the training dataset composition (including how Taglish data will be sourced or synthesized).",
+    "Elaborate on the 'centralized text analytics engine' by listing specific libraries (e.g., spaCy, Transformers) and detailing the preprocessing pipeline for handling code-switched text, including any custom tokenization rules.",
+    "Clarify the integration strategy with the existing Alumni Management System. Provide a high-level system architecture diagram or description showing how the AI module communicates with the legacy database and frontend.",
+    "Refine the title to correct the typo ('VAlumni' -> 'VAliumni') and ensure the Statement of the Problem explicitly lists the research topic."
+   ],
+   "warnings": [],
+   "model": "qwen3.5:9b"
+  }
+ },
+ "2026-CS-01|BSIT|1": {
+  "paper": "2026-CS-01",
+  "program": "BSIT",
+  "repeat": 1,
+  "seconds": 31,
+  "result": {
+   "finalScore": 78,
+   "verdict": "Approved with Revisions",
+   "strengths": [
+    {
+     "point": "The problem clearly identifies the operational bottleneck of manual transcription and low response rates in traditional exit interviews.",
+     "evidence": "Manual transcription, qualitative coding, and thematic analysis of hundreds of graduating students generate an operational bottleneck",
+     "evidenceFound": true
+    },
+    {
+     "point": "The proposal demonstrates strong user experience awareness by focusing on 'survey fatigue' and supporting local code-switched dialogue (Taglish).",
+     "evidence": "VAlumni rescue them from the compounding effects of survey fatigue caused by traditional, dry Google Forms.",
+     "evidenceFound": true
+    },
+    {
+     "point": "The significance section effectively articulates the benefits for both administrative personnel and students, aligning with practical infrastructure goals.",
+     "evidence": "This allows them to pivot from clerical data processors to strategic coordinators.",
+     "evidenceFound": true
+    }
+   ],
+   "weaknesses": [
+    {
+     "point": "The proposal lacks a defined research topic and contains no reference list, making it impossible to verify scholarly grounding or specific scope alignment.",
+     "evidence": "",
+     "evidenceFound": false,
+     "severity": "critical"
+    },
+    {
+     "point": "The technical description relies on generic mathematical formulas without specifying the actual software stack (e.g., Python libraries, cloud providers), violating the practical infrastructure requirement for BSIT.",
+     "evidence": "Where $W \\in \\mathbb{R}^{M \\times d}$ represents the weight matrix of the classification layer",
+     "evidenceFound": true,
+     "severity": "major"
+    },
+    {
+     "point": "The proposal fails to address system integration details, specifically how the AI assistant will technically connect to the existing Alumni Management System.",
+     "evidence": "seamlessly integrated into the centralized Alumni Office Management System",
+     "evidenceFound": false,
+     "severity": "major"
+    },
+    {
+     "point": "The title contains a typo ('VAlumni') and lacks a clear, concise topic statement which is standard for formal proposals.",
+     "evidence": "Project Title VAlumni: Alumni Office System Integrated AI Voice Assistant for Exit Interviews",
+     "evidenceFound": false,
+     "severity": "minor"
+    }
+   ],
+   "improvementPlan": [
+    "Define a specific research topic title that clearly states the scope (e.g., 'Development of VAlumni: A Taglish-Enabled Voice Assistant...') and immediately replace the empty 'Topic' section.",
+    "Replace generic mathematical descriptions with concrete technical specifications, including the programming language (e.g., Python), NLP libraries (e.g., spaCy, Hugging Face), and cloud infrastructure (e.g., AWS/Azure) to be used.",
+    "Detail the system integration architecture by specifying the API endpoints or database connectors that will link the new AI module to the existing Alumni Office Management System.",
+    "Compile a complete list of references formatted according to APA style, ensuring all cited works (like Mongkoljaturong et al.) are properly listed in the bibliography section."
+   ],
+   "warnings": [],
+   "model": "qwen3.5:9b"
+  }
+ },
+ "2026-CS-01|MIT|1": {
+  "paper": "2026-CS-01",
+  "program": "MIT",
+  "repeat": 1,
+  "seconds": 44,
+  "result": {
+   "finalScore": 72,
+   "verdict": "Disapproved",
+   "strengths": [
+    {
+     "point": "The problem statement clearly identifies a genuine pain point: the inefficiency of manual exit interviews and static forms in large institutions, proposing a scalable conversational AI solution.",
+     "evidence": "Manual transcription, qualitative coding, and thematic analysis of hundreds of graduating students generate an operational bottleneck...",
+     "evidenceFound": false
+    },
+    {
+     "point": "The proposal demonstrates awareness of local context by emphasizing the need to process 'code-switched' (Taglish) dialogue, which is a critical requirement for relevance in Philippine higher education.",
+     "evidence": "Crucially, the conversational AI will be designed to process and comprehend casual, code-switched spoken dialogue (e.g., Taglish)...",
+     "evidenceFound": false
+    },
+    {
+     "point": "The objectives are well-structured and measurable, specifically targeting technical metrics like F1-score, precision, and recall for system evaluation.",
+     "evidence": "To evaluate the predictive accuracy and technical viability of the feedback classification framework using formal data performance metrics, specifically precision, recall, and F1-score.",
+     "evidenceFound": true
+    },
+    {
+     "point": "The beneficiaries are clearly defined with specific benefits related to reducing administrative burden ('transcription jail') and improving student engagement.",
+     "evidence": "VAlumni completely eliminates the tedious, manual 'transcription jail' they currently face.",
+     "evidenceFound": true
+    }
+   ],
+   "weaknesses": [
+    {
+     "point": "The proposal lacks a defined Topic and contains no References section, rendering the document incomplete and non-scholarly as it stands. Furthermore, the 'How did others solve the problem?' section lists three papers from 2025 that are likely hallucinated or future-dated relative to current knowledge, indicating a failure in proper literature research.",
+     "evidence": "## Topic (not written)",
+     "evidenceFound": false,
+     "severity": "critical"
+    },
+    {
+     "point": "The References section is explicitly marked as empty, which violates the fundamental requirement for an MIT proposal to demonstrate scholarly grounding and avoid plagiarism or unsupported claims.",
+     "evidence": "## References (not written)",
+     "evidenceFound": false,
+     "severity": "critical"
+    },
+    {
+     "point": "The RRL/System review cites sources with future publication dates (2025) which suggests the proponents have not conducted actual literature searches, making the technical foundation unreliable.",
+     "evidence": "Mongkoljaturong, Mesa, Moodleah(2025) AI-Powered MetaHuman Interviewer...",
+     "evidenceFound": false,
+     "severity": "major"
+    },
+    {
+     "point": "The proposal lacks a clear IT Governance and Enterprise Architecture strategy. It mentions integrating into an 'Alumni Office Management System' but fails to detail the security protocols, data privacy compliance (e.g., Data Privacy Act), or specific integration points required for enterprise-level deployment.",
+     "evidence": "seamlessly integrated into the Alumni Office Management System",
+     "evidenceFound": false,
+     "severity": "major"
+    },
+    {
+     "point": "The technical description relies heavily on theoretical mathematical formulas without explaining the practical implementation details, such as the specific hardware requirements, cloud infrastructure, or API endpoints needed for a real-world digital transformation project.",
+     "evidence": "Where $W \\in \\mathbb{R}^{M \\times d}$ represents the weight matrix of the classification layer...",
+     "evidenceFound": false,
+     "severity": "major"
+    },
+    {
+     "point": "The title contains a typo ('VAlumni' with a capital 'A') and inconsistent formatting in section headers that needs polishing for professional presentation.",
+     "evidence": "Project Title VAlumni: Alumni Office System Integrated AI Voice Assistant for Exit Interviews",
+     "evidenceFound": false,
+     "severity": "minor"
+    }
+   ],
+   "improvementPlan": [
+    "Immediately rewrite the proposal to include a proper Topic statement and populate the References section with real, existing academic papers (prior to 2025) that discuss AI in education or NLP for low-resource languages.",
+    "Develop a detailed Enterprise Architecture diagram and an IT Governance plan that addresses data privacy compliance, security standards, and specific integration protocols with the existing Alumni Management System.",
+    "Replace theoretical mathematical equations with concrete technical specifications, including proposed hardware/cloud infrastructure, API choices, and a preliminary system design document.",
+    "Refine the title to correct the typo ('VAlumni' -> 'VAliumni') and ensure consistent formatting throughout the document to meet professional standards."
+   ],
+   "warnings": [],
+   "model": "qwen3.5:9b"
+  }
+ },
+ "2026-IT-03|BSIT|1": {
+  "paper": "2026-IT-03",
+  "program": "BSIT",
+  "repeat": 1,
+  "seconds": 54,
+  "result": {
+   "finalScore": 72,
+   "verdict": "Disapproved",
+   "strengths": [
+    {
+     "point": "The proposal clearly identifies a specific real-world problem: the reliance on manual, paper-based record-keeping at APA Wildlife Rescue and Conservation Park which leads to human error and data fragmentation.",
+     "evidence": "Currently, the park's animal inventory and monitoring process is conducted manually. Animal keepers first record their daily observations, feeding logs, and health updates by hand on paper checklists.",
+     "evidenceFound": true
+    },
+    {
+     "point": "The technical solution integrates multiple relevant technologies including Machine Learning (Isolation Forest), Cloud Storage, Role-Based Access Control (RBAC), and Automated Reminders, addressing the panel's interest in system integration.",
+     "evidence": "This study proposes the development of an Animal Inventory and Health Monitoring System with Machine Learning-Based Anomaly Detection... which aims to address the problems of manual recording that lead to human error and inaccurate records.",
+     "evidenceFound": false
+    },
+    {
+     "point": "The proposal outlines a clear methodology using Agile development and plans for user acceptance testing based on the Technology Acceptance Model (TAM), demonstrating an understanding of practical software development cycles.",
+     "evidence": "The proponent will use Agile Methodology for iterative, rapid, and feedback-driven system development. Testing and user evaluation will be conducted after the development of the system to ensure the viability and usability for the possible implementation.",
+     "evidenceFound": true
+    },
+    {
+     "point": "The Review of Related Literature is structured thematically (Data Management, Manual vs Digital, ML Anomaly Detection, etc.), showing an attempt to categorize existing knowledge relevant to the proposed system.",
+     "evidence": "Related studies and projects are listed below in thematic order: Theme 1: Data Management in Wildlife/Ecological Monitoring... Theme 6: Cloud-Based Data Storage.",
+     "evidenceFound": false
+    },
+    {
+     "point": "The proposal includes a SWOT analysis that honestly addresses potential threats like rural internet connectivity issues and user resistance to digital adoption, showing foresight into practical infrastructure challenges.",
+     "evidence": "A potential threat to the system is the unreliable internet connectivity typical of rural park locations, which could prevent keepers from accessing the cloud-based system in real-time.",
+     "evidenceFound": false
+    }
+   ],
+   "weaknesses": [
+    {
+     "point": "The proposal lacks a defined research topic and fails to specify the target users or beneficiaries, which are fundamental requirements for a BSIT capstone proposal. Without these, the scope is ambiguous and the study cannot be properly contextualized.",
+     "evidence": "",
+     "evidenceFound": false,
+     "severity": "critical"
+    },
+    {
+     "point": "The 'Significance of Study' section is completely empty. A research proposal must articulate why this specific system matters to the field, the institution, or society; its absence makes the paper incomplete and academically unsound.",
+     "evidence": "",
+     "evidenceFound": false,
+     "severity": "critical"
+    },
+    {
+     "point": "The 'Topic' section is explicitly marked as '(not written)'. In a formal proposal, the specific research topic must be clearly stated to align with the title and guide the entire study. Its absence suggests a lack of focus or preparation.",
+     "evidence": "",
+     "evidenceFound": false,
+     "severity": "major"
+    },
+    {
+     "point": "The 'Target users / Beneficiaries' section is marked as '(not written)'. Identifying who will use the system and who benefits from it is crucial for defining the problem's relevance and ensuring the solution addresses real needs.",
+     "evidence": "",
+     "evidenceFound": false,
+     "severity": "major"
+    },
+    {
+     "point": "The 'References' section contains only 6 citations. For a BSIT proposal involving machine learning, cloud infrastructure, and wildlife management, this is insufficient to support the technical claims and demonstrate a comprehensive review of related work.",
+     "evidence": "",
+     "evidenceFound": false,
+     "severity": "major"
+    },
+    {
+     "point": "The conceptual framework description mentions 'Figure 1' but does not actually display or describe the visual diagram itself, leaving the reader to imagine the flow without concrete evidence of the proposed architecture.",
+     "evidence": "Figure 1. Conceptual Framework of Animal Inventory and Health Monitoring System with Machine LearningBased Anomaly Detection for APA Wildlife Rescue and Conservation Park",
+     "evidenceFound": true,
+     "severity": "minor"
+    }
+   ],
+   "improvementPlan": [
+    "Immediately define and write a specific 'Topic' statement that clearly articulates the research focus, replacing the '(not written)' placeholder.",
+    "Draft a comprehensive 'Significance of the Study' section detailing how this system benefits APA Wildlife Rescue, veterinary staff, conservationists, and potentially other wildlife facilities.",
+    "Identify and list the specific 'Target Users / Beneficiaries', specifying their roles (e.g., Keepers, Curators, Vets) and how they will interact with the system.",
+    "Expand the References section significantly. Add at least 15-20 citations covering recent works on Isolation Forest in healthcare/wildlife, cloud security for NGOs, RBAC implementations, and TAM studies in non-clinical settings.",
+    "Create or insert the actual 'Figure 1' diagram into the document to visually represent the flow from data collection (manual input) to processing (ML/Cloud) to output (alerts/reports)."
+   ],
+   "warnings": [],
+   "model": "qwen3.5:9b"
+  }
+ },
+ "2026-IT-03|BSIT|2": {
+  "paper": "2026-IT-03",
+  "program": "BSIT",
+  "repeat": 2,
+  "seconds": 48,
+  "result": {
+   "finalScore": 72,
+   "verdict": "Disapproved",
+   "strengths": [
+    {
+     "point": "The proposal clearly identifies a specific real-world problem: the reliance on manual, paper-based record-keeping at APA Wildlife Rescue and Conservation Park which leads to human error and data fragmentation.",
+     "evidence": "Currently, the park's animal inventory and monitoring process is conducted manually. Animal keepers first record their daily observations, feeding logs, and health updates by hand on paper checklists.",
+     "evidenceFound": true
+    },
+    {
+     "point": "The technical solution integrates multiple relevant technologies including Machine Learning (Isolation Forest), Cloud Storage, Role-Based Access Control (RBAC), and Automated Reminders, addressing the panel's interest in system integration.",
+     "evidence": "This study proposes the development of an Animal Inventory and Health Monitoring System with Machine Learning-Based Anomaly Detection... which aims to address the problems of manual recording that lead to human error and inaccurate records.",
+     "evidenceFound": false
+    },
+    {
+     "point": "The proposal outlines a clear methodology using Agile development and plans for user acceptance testing based on the Technology Acceptance Model (TAM), demonstrating an understanding of practical software development cycles.",
+     "evidence": "The proponent will use Agile Methodology for iterative, rapid, and feedback-driven system development. Testing and user evaluation will be conducted after the development of the system to ensure the viability and usability for the possible implementation.",
+     "evidenceFound": true
+    },
+    {
+     "point": "The Review of Related Literature is structured thematically (Data Management, Manual vs Digital, ML Anomaly Detection, etc.), showing an attempt to categorize existing knowledge relevant to the proposed system.",
+     "evidence": "Related studies and projects are listed below in thematic order: Theme 1: Data Management in Wildlife/Ecological Monitoring... Theme 6: Cloud-Based Data Storage.",
+     "evidenceFound": false
+    },
+    {
+     "point": "The proposal includes a SWOT analysis that honestly addresses potential threats like rural internet connectivity issues and user resistance to digital adoption, showing foresight into practical infrastructure challenges.",
+     "evidence": "A potential threat to the system is the unreliable internet connectivity typical of rural park locations, which could prevent keepers from accessing the cloud-based system in real-time.",
+     "evidenceFound": false
+    }
+   ],
+   "weaknesses": [
+    {
+     "point": "The proposal lacks a defined research topic and fails to specify the target users or beneficiaries, which are fundamental requirements for a BSIT capstone proposal. Without these, the scope is ambiguous and the study cannot be properly contextualized.",
+     "evidence": "",
+     "evidenceFound": false,
+     "severity": "critical"
+    },
+    {
+     "point": "The 'Significance of Study' section is completely empty. A research proposal must articulate why this specific system matters to the field, the institution, or society; its absence makes the paper incomplete and academically unsound.",
+     "evidence": "",
+     "evidenceFound": false,
+     "severity": "critical"
+    },
+    {
+     "point": "The 'Topic' section is explicitly marked as '(not written)'. In a formal proposal, the specific research topic must be clearly stated to align with the title and guide the entire study. Its absence suggests a lack of focus or preparation.",
+     "evidence": "",
+     "evidenceFound": false,
+     "severity": "major"
+    },
+    {
+     "point": "The 'Target users / Beneficiaries' section is marked as '(not written)'. Identifying who will use the system and who benefits from it is crucial for defining the problem's relevance and ensuring the solution addresses real needs.",
+     "evidence": "",
+     "evidenceFound": false,
+     "severity": "major"
+    },
+    {
+     "point": "The 'References' section contains only 6 citations. For a BSIT proposal involving machine learning, cloud infrastructure, and wildlife management, this is insufficient to support the technical claims and demonstrate a comprehensive review of related work.",
+     "evidence": "",
+     "evidenceFound": false,
+     "severity": "major"
+    },
+    {
+     "point": "The conceptual framework description mentions 'Figure 1' but does not actually display or describe the visual diagram itself, leaving the reader to imagine the flow without concrete evidence of the proposed architecture.",
+     "evidence": "Figure 1. Conceptual Framework of Animal Inventory and Health Monitoring System with Machine LearningBased Anomaly Detection for APA Wildlife Rescue and Conservation Park",
+     "evidenceFound": true,
+     "severity": "minor"
+    }
+   ],
+   "improvementPlan": [
+    "Immediately define and write a specific 'Topic' statement that clearly articulates the research focus, replacing the '(not written)' placeholder.",
+    "Draft a comprehensive 'Significance of the Study' section detailing how this system benefits APA Wildlife Rescue, veterinary staff, conservationists, and potentially other wildlife facilities.",
+    "Identify and list the specific 'Target Users / Beneficiaries', specifying their roles (e.g., Keepers, Curators, Vets) and how they will interact with the system.",
+    "Expand the References section significantly. Add at least 15-20 citations covering recent works on Isolation Forest in healthcare/wildlife, cloud security for NGOs, RBAC implementations, and TAM studies in non-clinical settings.",
+    "Create or insert the actual 'Figure 1' diagram into the document to visually represent the flow from data collection (manual input) to processing (ML/Cloud) to output (alerts/reports)."
+   ],
+   "warnings": [],
+   "model": "qwen3.5:9b"
+  }
+ },
+ "2026-IT-03|BSIT|3": {
+  "paper": "2026-IT-03",
+  "program": "BSIT",
+  "repeat": 3,
+  "seconds": 48,
+  "result": {
+   "finalScore": 72,
+   "verdict": "Disapproved",
+   "strengths": [
+    {
+     "point": "The proposal clearly identifies a specific real-world problem: the reliance on manual, paper-based record-keeping at APA Wildlife Rescue and Conservation Park which leads to human error and data fragmentation.",
+     "evidence": "Currently, the park's animal inventory and monitoring process is conducted manually. Animal keepers first record their daily observations, feeding logs, and health updates by hand on paper checklists.",
+     "evidenceFound": true
+    },
+    {
+     "point": "The technical solution integrates multiple relevant technologies including Machine Learning (Isolation Forest), Cloud Storage, Role-Based Access Control (RBAC), and Automated Reminders, addressing the panel's interest in system integration.",
+     "evidence": "This study proposes the development of an Animal Inventory and Health Monitoring System with Machine Learning-Based Anomaly Detection... which aims to address the problems of manual recording that lead to human error and inaccurate records.",
+     "evidenceFound": false
+    },
+    {
+     "point": "The proposal outlines a clear methodology using Agile development and plans for user acceptance testing based on the Technology Acceptance Model (TAM), demonstrating an understanding of practical software development cycles.",
+     "evidence": "The proponent will use Agile Methodology for iterative, rapid, and feedback-driven system development. Testing and user evaluation will be conducted after the development of the system to ensure the viability and usability for the possible implementation.",
+     "evidenceFound": true
+    },
+    {
+     "point": "The Review of Related Literature is structured thematically (Data Management, Manual vs Digital, ML Anomaly Detection, etc.), showing an attempt to categorize existing knowledge relevant to the proposed system.",
+     "evidence": "Related studies and projects are listed below in thematic order: Theme 1: Data Management in Wildlife/Ecological Monitoring... Theme 6: Cloud-Based Data Storage.",
+     "evidenceFound": false
+    },
+    {
+     "point": "The proposal includes a SWOT analysis that honestly addresses potential threats like rural internet connectivity issues and user resistance to digital adoption, showing foresight into practical infrastructure challenges.",
+     "evidence": "A potential threat to the system is the unreliable internet connectivity typical of rural park locations, which could prevent keepers from accessing the cloud-based system in real-time.",
+     "evidenceFound": false
+    }
+   ],
+   "weaknesses": [
+    {
+     "point": "The proposal lacks a defined research topic and fails to specify the target users or beneficiaries, which are fundamental requirements for a BSIT capstone proposal. Without these, the scope is ambiguous and the study cannot be properly contextualized.",
+     "evidence": "",
+     "evidenceFound": false,
+     "severity": "critical"
+    },
+    {
+     "point": "The 'Significance of Study' section is completely empty. A research proposal must articulate why this specific system matters to the field, the institution, or society; its absence makes the paper incomplete and academically unsound.",
+     "evidence": "",
+     "evidenceFound": false,
+     "severity": "critical"
+    },
+    {
+     "point": "The 'Topic' section is explicitly marked as '(not written)'. In a formal proposal, the specific research topic must be clearly stated to align with the title and guide the entire study. Its absence suggests a lack of focus or preparation.",
+     "evidence": "",
+     "evidenceFound": false,
+     "severity": "major"
+    },
+    {
+     "point": "The 'Target users / Beneficiaries' section is marked as '(not written)'. Identifying who will use the system and who benefits from it is crucial for defining the problem's relevance and ensuring the solution addresses real needs.",
+     "evidence": "",
+     "evidenceFound": false,
+     "severity": "major"
+    },
+    {
+     "point": "The 'References' section contains only 6 citations. For a BSIT proposal involving machine learning, cloud infrastructure, and wildlife management, this is insufficient to support the technical claims and demonstrate a comprehensive review of related work.",
+     "evidence": "",
+     "evidenceFound": false,
+     "severity": "major"
+    },
+    {
+     "point": "The conceptual framework description mentions 'Figure 1' but does not actually display or describe the visual diagram itself, leaving the reader to imagine the flow without concrete evidence of the proposed architecture.",
+     "evidence": "Figure 1. Conceptual Framework of Animal Inventory and Health Monitoring System with Machine LearningBased Anomaly Detection for APA Wildlife Rescue and Conservation Park",
+     "evidenceFound": true,
+     "severity": "minor"
+    }
+   ],
+   "improvementPlan": [
+    "Immediately define and write a specific 'Topic' statement that clearly articulates the research focus, replacing the '(not written)' placeholder.",
+    "Draft a comprehensive 'Significance of the Study' section detailing how this system benefits APA Wildlife Rescue, veterinary staff, conservationists, and potentially other wildlife facilities.",
+    "Identify and list the specific 'Target Users / Beneficiaries', specifying their roles (e.g., Keepers, Curators, Vets) and how they will interact with the system.",
+    "Expand the References section significantly. Add at least 15-20 citations covering recent works on Isolation Forest in healthcare/wildlife, cloud security for NGOs, RBAC implementations, and TAM studies in non-clinical settings.",
+    "Create or insert the actual 'Figure 1' diagram into the document to visually represent the flow from data collection (manual input) to processing (ML/Cloud) to output (alerts/reports)."
+   ],
+   "warnings": [],
+   "model": "qwen3.5:9b"
+  }
+ },
+ "2026-IT-03|BSCS|1": {
+  "paper": "2026-IT-03",
+  "program": "BSCS",
+  "repeat": 1,
+  "seconds": 54,
+  "result": {
+   "finalScore": 68,
+   "verdict": "Disapproved",
+   "strengths": [
+    {
+     "point": "The problem context is well-defined and socially relevant. The proposal clearly identifies specific pain points in the target domain (manual errors in sex ratio recording, lack of automated reminders for breeding/medication, data fragmentation across paper and chat groups).",
+     "evidence": "APA Wildlife Rescue and Conservation Park encounters several problems when it comes to its current manual method of recording and managing animal data; keepers sometimes make errors in recording an animal's sex...",
+     "evidenceFound": false
+    },
+    {
+     "point": "The proposal demonstrates a solid understanding of standard software engineering concepts. It correctly identifies the need for Role-Based Access Control (RBAC) and Cloud Backup, citing relevant literature to justify these architectural decisions.",
+     "evidence": "According to Ferraiolo, Sandhu, Gavrila, and Kuhn (2001), role-based access control (RBAC) is a method of restricting system access to authorized users based on their specific job roles within an organization...",
+     "evidenceFound": false
+    },
+    {
+     "point": "The literature review covers the necessary thematic areas effectively. It successfully connects existing research on data management, manual vs. digital records, and anomaly detection to the specific needs of the wildlife park.",
+     "evidence": "Theme 3: Machine Learning-Based Anomaly Detection According to Liu, Ting, and Zhou (2008), Isolation Forest is a machine learning algorithm that isolates anomalies instead of profiling normal data points...",
+     "evidenceFound": false
+    }
+   ],
+   "weaknesses": [
+    {
+     "point": "The proposal lacks the fundamental algorithmic and computational rigor required for a BSCS thesis. It describes using 'Isolation Forest' as a black box without defining the feature engineering strategy, data preprocessing steps, or mathematical formulation of the anomaly score. For a Computer Science degree, simply stating 'we will use Isolation Forest' is insufficient; the proposal must detail how features (e.g., feeding amount, activity level) are normalized, scaled, and selected to feed into the model.",
+     "evidence": "The system will apply machine learning-based anomaly detection to analyze daily feeding and behavioral logs, alerting curators and veterinary staff when an abnormal pattern is detected that could indicate early signs of illness.",
+     "evidenceFound": true,
+     "severity": "critical"
+    },
+    {
+     "point": "There is no computational novelty or theoretical contribution. The system combines standard CRUD operations (inventory management), generic RBAC, and off-the-shelf ML algorithms. A BSCS thesis requires a specific algorithmic improvement, a novel architecture, or a rigorous mathematical evaluation of the proposed model's performance against baselines, none of which are present.",
+     "evidence": "The study aimed to develop, test, and evaluate the Animal Inventory and Health Monitoring System with Machine Learning-Based Anomaly Detection for APA Wildlife Rescue and Conservation Park.",
+     "evidenceFound": true,
+     "severity": "critical"
+    },
+    {
+     "point": "The 'Machine Learning' component is severely under-specified regarding feasibility. The proposal admits the model needs historical data ('cold-start problem') but fails to propose a concrete strategy for how the system will handle the initial deployment phase or how it will train the model given the likely scarcity of labeled health anomaly data in a wildlife sanctuary setting.",
+     "evidence": "The system will not provide accurate health anomaly detection immediately, as sufficient historical feeding and behavioral data must first be collected for a newly registered animal.",
+     "evidenceFound": true,
+     "severity": "major"
+    },
+    {
+     "point": "The evaluation methodology is weak. The proposal plans to use the Technology Acceptance Model (TAM) for user acceptance but completely omits any plan for quantitative algorithmic evaluation (e.g., Precision, Recall, F1-Score, ROC-AUC). A CS thesis must prove the ML model works mathematically, not just that users like the interface.",
+     "evidence": "3. To evaluate the developed system's level of user acceptance based on the Technology Acceptance Model (TAM) using the following criteria:",
+     "evidenceFound": true,
+     "severity": "major"
+    },
+    {
+     "point": "The conceptual framework description is vague and lacks technical depth. It describes a generic Agile loop without specifying the computational artifacts, data flow diagrams, or specific modules that constitute the 'system development' phase.",
+     "evidence": "This diagram illustrates the iterative methodological approach of the study, beginning with initialization for gathering client requirements, followed by system development using Agile methodology...",
+     "evidenceFound": false,
+     "severity": "minor"
+    }
+   ],
+   "improvementPlan": [
+    "Define the specific feature set for the Isolation Forest model: Explicitly list which numerical features will be extracted from logs (e.g., food intake grams, temperature, activity count) and describe the normalization/scaling technique (e.g., Min-Max or Standardization) to be applied before training.",
+    "Formulate a rigorous algorithmic evaluation plan: Replace or supplement the TAM survey with quantitative metrics. Specify how you will calculate Precision, Recall, and F1-Score for the anomaly detector, and propose a baseline comparison (e.g., comparing Isolation Forest against a simple threshold-based rule) to demonstrate theoretical novelty.",
+    "Address the 'Cold Start' problem computationally: Propose a hybrid approach where the system uses a pre-trained global model or a statistical outlier detection method (like Z-score) for new animals until enough local data is collected to retrain the Isolation Forest model.",
+    "Expand the Scope of Evaluation: Include a plan for testing the system's performance under varying data conditions (e.g., missing values in logs, sensor noise) to demonstrate robustness, which is a key aspect of computational rigor."
+   ],
+   "warnings": [],
+   "model": "qwen3.5:9b"
+  }
+ },
+ "2026-IT-03|MIT|1": {
+  "paper": "2026-IT-03",
+  "program": "MIT",
+  "repeat": 1,
+  "seconds": 43,
+  "result": {
+   "finalScore": 68,
+   "verdict": "Disapproved",
+   "strengths": [
+    {
+     "point": "The proposal identifies a clear, real-world problem: the reliance on manual, paper-based record-keeping leading to human error in animal health monitoring.",
+     "evidence": "Currently, the park's animal inventory and monitoring process is conducted manually.",
+     "evidenceFound": true
+    },
+    {
+     "point": "It proposes a relevant technical solution by integrating Machine Learning (Isolation Forest) for anomaly detection, which aligns with modern digital transformation trends in predictive maintenance and health monitoring.",
+     "evidence": "Specifically, Isolation Forest works by recursively partitioning the dataset using randomly selected features...",
+     "evidenceFound": false
+    },
+    {
+     "point": "The inclusion of Role-Based Access Control (RBAC) and Cloud Backup demonstrates an awareness of basic security and data governance principles essential for enterprise systems.",
+     "evidence": "The system will also have rolebased access control, meaning all animal data and sensitive logs are shared openly among everyone instead of restricting keepers...",
+     "evidenceFound": false
+    },
+    {
+     "point": "The proposal outlines a clear development methodology using Agile and plans for user acceptance testing based on the Technology Acceptance Model (TAM).",
+     "evidence": "The proponent will use Agile Methodology for iterative, rapid, and feedback-driven system development.",
+     "evidenceFound": true
+    }
+   ],
+   "weaknesses": [
+    {
+     "point": "The proposal lacks a defined Topic for the MIT (Information Technology) title, which is a fundamental requirement for an IT governance and digital transformation study. Without a specific topic, the alignment with IT governance criteria cannot be established.",
+     "evidence": "",
+     "evidenceFound": false,
+     "severity": "critical"
+    },
+    {
+     "point": "The proposal fails to address Enterprise Architecture (EA) or Digital Transformation strategies. It focuses solely on building a standalone application without discussing how this system integrates into the broader organizational architecture, data standards, or long-term digital maturity of the park.",
+     "evidence": "",
+     "evidenceFound": false,
+     "severity": "critical"
+    },
+    {
+     "point": "The Review of Related Literature (RRL) is generic and lacks specific citations related to wildlife conservation systems or anomaly detection in ecological monitoring. The references are mostly about general EMRs or cloud storage, failing to demonstrate scholarly depth in the specific domain.",
+     "evidence": "According to Preethi and Bhoomadevi (2021), manual record-keeping is highly prone to physical damage...",
+     "evidenceFound": false,
+     "severity": "major"
+    },
+    {
+     "point": "The Technical Description section contains significant grammatical errors, informal phrasing, and lacks the formal academic tone required for a scholarly proposal. It reads more like a draft than a final concept paper.",
+     "evidence": "So the proposed system will consist of a centralized, web-based database that replaces the fragmented paper...",
+     "evidenceFound": false,
+     "severity": "major"
+    },
+    {
+     "point": "The 'Target users / Beneficiaries' and 'Significance of study' sections are explicitly marked as '(not written)', leaving critical components of the proposal incomplete and unassessable.",
+     "evidence": "(not written)",
+     "evidenceFound": false,
+     "severity": "major"
+    },
+    {
+     "point": "The SWOT analysis is presented in a fragmented format with bullet points that do not clearly link back to the specific IT governance risks or opportunities discussed in the main text.",
+     "evidence": "● An opportunity for the system is to expand its reporting module",
+     "evidenceFound": false,
+     "severity": "minor"
+    }
+   ],
+   "improvementPlan": [
+    "Define a specific, descriptive Topic for the MIT title that explicitly mentions 'IT Governance' or 'Digital Transformation' to satisfy the panel's core requirements.",
+    "Expand the Technical Description to include an Enterprise Architecture overview, explaining how this system fits into the park's broader IT infrastructure and data standards.",
+    "Rewrite the entire document to remove informal language (e.g., 'So the proposed system...') and correct grammatical errors to meet scholarly standards.",
+    "Complete the missing sections: write a detailed 'Target Users/Beneficiaries' section and a comprehensive 'Significance of the Study' that highlights the impact on digital maturity.",
+    "Replace generic RRL citations with specific studies on wildlife management systems, IoT in conservation, or anomaly detection in ecological data to strengthen the literature review."
+   ],
+   "warnings": [],
+   "model": "qwen3.5:9b"
+  }
+ },
+ "2026-IT-04|BSIT|1": {
+  "paper": "2026-IT-04",
+  "program": "BSIT",
+  "repeat": 1,
+  "seconds": 53,
+  "result": {
+   "finalScore": 78,
+   "verdict": "Approved with Revisions",
+   "strengths": [
+    {
+     "point": "The proposal clearly identifies a specific operational pain point: the inefficiency and error-proneness of using Microsoft Excel for managing beneficiary records and generating reports for an NGO.",
+     "evidence": "The Autism Society Philippines- Laguna Chapter currently manages the information of beneficiaries using the Microsoft Excel file which contains basic information of individuals with ASD...",
+     "evidenceFound": false
+    },
+    {
+     "point": "The system scope is well-defined, covering profile management, referral tracking, automated reporting, dashboards, and security features like RBAC and audit logs.",
+     "evidence": "Specifically, this study aimed to generate conclusions for the following objectives: 1. To design and develop a Beneficiary Records and Referral Reporting System...",
+     "evidenceFound": false
+    },
+    {
+     "point": "The Review of Related Literature is extensive and thematically organized, drawing parallels between commercial systems (Salesforce, Apricot) and open-source solutions (DHIS2, OpenEMR) to justify the proposed lightweight system.",
+     "evidence": "Theme 1: Beneficiary Profile Management... Theme 2: Referral Recording per Session...",
+     "evidenceFound": false
+    },
+    {
+     "point": "The inclusion of a SWOT analysis demonstrates an awareness of potential threats (staff resistance, low technical literacy) and opportunities for future expansion.",
+     "evidence": "SWOT ANALYSIS ● Directly addresses a documented operational need of ASP–Laguna",
+     "evidenceFound": false
+    }
+   ],
+   "weaknesses": [
+    {
+     "point": "The paper fails to define the core research topic, leaving the panel unable to assess alignment or novelty. Additionally, several citations use future dates (2025, 2026) and generic placeholders like 'Fernandez, n.d.' without valid URLs or DOIs, indicating fabricated or hallucinated references that invalidate the scholarly basis of the study.",
+     "evidence": "Topic (not written)",
+     "evidenceFound": false,
+     "severity": "critical"
+    },
+    {
+     "point": "The References section contains multiple entries with future publication dates (e.g., 2025, 2026) and non-existent or placeholder URLs. This indicates academic dishonesty or severe negligence in source verification, making the literature review unreliable.",
+     "evidence": "Fernandez, J. J. (2025). Implementation of manual records management system... https://www.ijams-bbp.net/wp-content/uploads/2026/01/...",
+     "evidenceFound": false,
+     "severity": "critical"
+    },
+    {
+     "point": "The 'Target users / Beneficiaries' and 'Significance of study' sections are explicitly marked as '(not written)'. These are mandatory components for a BSIT proposal to demonstrate user-centric design and societal impact.",
+     "evidence": "Target users / Beneficiaries (not written)",
+     "evidenceFound": false,
+     "severity": "major"
+    },
+    {
+     "point": "The system is restricted to a LAN-only deployment with no internet or cloud access, which severely limits practical infrastructure utility in modern organizational settings where staff may need remote access or backup connectivity.",
+     "evidence": "LAN-based deployment accessible from multiple computers on the same network at the ASP–Laguna Chapter office",
+     "evidenceFound": true,
+     "severity": "major"
+    },
+    {
+     "point": "The 'Topic' field is left blank in the header, requiring immediate correction to ensure formal documentation standards are met.",
+     "evidence": "Topic (not written)",
+     "evidenceFound": false,
+     "severity": "minor"
+    }
+   ],
+   "improvementPlan": [
+    "Immediately fill in the 'Topic' field with a concise, descriptive title that aligns with the project name and objectives.",
+    "Rewrite the References section to remove all future-dated citations (2025, 2026) and replace them with valid, existing sources. Verify every DOI and URL before submission.",
+    "Complete the 'Target users / Beneficiaries' and 'Significance of study' sections by detailing specific user personas (e.g., Care Coordinators, Admin Staff) and articulating the social impact on the Laguna chapter's service delivery.",
+    "Re-evaluate the infrastructure constraints: either propose a hybrid architecture that allows limited internet access for backups or explicitly justify why a LAN-only system is the only viable option given the organization's specific security policies.",
+    "Expand the 'Significance of the Study' to include quantitative projections (e.g., estimated hours saved per month) and qualitative benefits (e.g., improved data privacy compliance with Philippine Data Privacy Act)."
+   ],
+   "warnings": [],
+   "model": "qwen3.5:9b"
+  }
+ },
+ "2026-IT-04|BSIT|2": {
+  "paper": "2026-IT-04",
+  "program": "BSIT",
+  "repeat": 2,
+  "seconds": 42,
+  "result": {
+   "finalScore": 78,
+   "verdict": "Approved with Revisions",
+   "strengths": [
+    {
+     "point": "The proposal clearly identifies a specific operational pain point: the inefficiency and error-proneness of using Microsoft Excel for managing beneficiary records and generating reports for an NGO.",
+     "evidence": "The Autism Society Philippines- Laguna Chapter currently manages the information of beneficiaries using the Microsoft Excel file which contains basic information of individuals with ASD...",
+     "evidenceFound": false
+    },
+    {
+     "point": "The system scope is well-defined, covering profile management, referral tracking, automated reporting, dashboards, and security features like RBAC and audit logs.",
+     "evidence": "Specifically, this study aimed to generate conclusions for the following objectives: 1. To design and develop a Beneficiary Records and Referral Reporting System...",
+     "evidenceFound": false
+    },
+    {
+     "point": "The Review of Related Literature is extensive and thematically organized, drawing parallels between commercial systems (Salesforce, Apricot) and open-source solutions (DHIS2, OpenEMR) to justify the proposed lightweight system.",
+     "evidence": "Theme 1: Beneficiary Profile Management... Theme 2: Referral Recording per Session...",
+     "evidenceFound": false
+    },
+    {
+     "point": "The inclusion of a SWOT analysis demonstrates an awareness of potential threats (staff resistance, low technical literacy) and opportunities for future expansion.",
+     "evidence": "SWOT ANALYSIS ● Directly addresses a documented operational need of ASP–Laguna",
+     "evidenceFound": false
+    }
+   ],
+   "weaknesses": [
+    {
+     "point": "The paper fails to define the core research topic, leaving the panel unable to assess alignment or novelty. Additionally, several citations use future dates (2025, 2026) and generic placeholders like 'Fernandez, n.d.' without valid URLs or DOIs, indicating fabricated or hallucinated references that invalidate the scholarly basis of the study.",
+     "evidence": "Topic (not written)",
+     "evidenceFound": false,
+     "severity": "critical"
+    },
+    {
+     "point": "The References section contains multiple entries with future publication dates (e.g., 2025, 2026) and non-existent or placeholder URLs. This indicates academic dishonesty or severe negligence in source verification, making the literature review unreliable.",
+     "evidence": "Fernandez, J. J. (2025). Implementation of manual records management system... https://www.ijams-bbp.net/wp-content/uploads/2026/01/...",
+     "evidenceFound": false,
+     "severity": "critical"
+    },
+    {
+     "point": "The 'Target users / Beneficiaries' and 'Significance of study' sections are explicitly marked as '(not written)'. These are mandatory components for a BSIT proposal to demonstrate user-centric design and societal impact.",
+     "evidence": "Target users / Beneficiaries (not written)",
+     "evidenceFound": false,
+     "severity": "major"
+    },
+    {
+     "point": "The system is restricted to a LAN-only deployment with no internet or cloud access, which severely limits practical infrastructure utility in modern organizational settings where staff may need remote access or backup connectivity.",
+     "evidence": "LAN-based deployment accessible from multiple computers on the same network at the ASP–Laguna Chapter office",
+     "evidenceFound": true,
+     "severity": "major"
+    },
+    {
+     "point": "The 'Topic' field is left blank in the header, requiring immediate correction to ensure formal documentation standards are met.",
+     "evidence": "Topic (not written)",
+     "evidenceFound": false,
+     "severity": "minor"
+    }
+   ],
+   "improvementPlan": [
+    "Immediately fill in the 'Topic' field with a concise, descriptive title that aligns with the project name and objectives.",
+    "Rewrite the References section to remove all future-dated citations (2025, 2026) and replace them with valid, existing sources. Verify every DOI and URL before submission.",
+    "Complete the 'Target users / Beneficiaries' and 'Significance of study' sections by detailing specific user personas (e.g., Care Coordinators, Admin Staff) and articulating the social impact on the Laguna chapter's service delivery.",
+    "Re-evaluate the infrastructure constraints: either propose a hybrid architecture that allows limited internet access for backups or explicitly justify why a LAN-only system is the only viable option given the organization's specific security policies.",
+    "Expand the 'Significance of the Study' to include quantitative projections (e.g., estimated hours saved per month) and qualitative benefits (e.g., improved data privacy compliance with Philippine Data Privacy Act)."
+   ],
+   "warnings": [],
+   "model": "qwen3.5:9b"
+  }
+ },
+ "2026-IT-04|BSIT|3": {
+  "paper": "2026-IT-04",
+  "program": "BSIT",
+  "repeat": 3,
+  "seconds": 42,
+  "result": {
+   "finalScore": 78,
+   "verdict": "Approved with Revisions",
+   "strengths": [
+    {
+     "point": "The proposal clearly identifies a specific operational pain point: the inefficiency and error-proneness of using Microsoft Excel for managing beneficiary records and generating reports for an NGO.",
+     "evidence": "The Autism Society Philippines- Laguna Chapter currently manages the information of beneficiaries using the Microsoft Excel file which contains basic information of individuals with ASD...",
+     "evidenceFound": false
+    },
+    {
+     "point": "The system scope is well-defined, covering profile management, referral tracking, automated reporting, dashboards, and security features like RBAC and audit logs.",
+     "evidence": "Specifically, this study aimed to generate conclusions for the following objectives: 1. To design and develop a Beneficiary Records and Referral Reporting System...",
+     "evidenceFound": false
+    },
+    {
+     "point": "The Review of Related Literature is extensive and thematically organized, drawing parallels between commercial systems (Salesforce, Apricot) and open-source solutions (DHIS2, OpenEMR) to justify the proposed lightweight system.",
+     "evidence": "Theme 1: Beneficiary Profile Management... Theme 2: Referral Recording per Session...",
+     "evidenceFound": false
+    },
+    {
+     "point": "The inclusion of a SWOT analysis demonstrates an awareness of potential threats (staff resistance, low technical literacy) and opportunities for future expansion.",
+     "evidence": "SWOT ANALYSIS ● Directly addresses a documented operational need of ASP–Laguna",
+     "evidenceFound": false
+    }
+   ],
+   "weaknesses": [
+    {
+     "point": "The paper fails to define the core research topic, leaving the panel unable to assess alignment or novelty. Additionally, several citations use future dates (2025, 2026) and generic placeholders like 'Fernandez, n.d.' without valid URLs or DOIs, indicating fabricated or hallucinated references that invalidate the scholarly basis of the study.",
+     "evidence": "Topic (not written)",
+     "evidenceFound": false,
+     "severity": "critical"
+    },
+    {
+     "point": "The References section contains multiple entries with future publication dates (e.g., 2025, 2026) and non-existent or placeholder URLs. This indicates academic dishonesty or severe negligence in source verification, making the literature review unreliable.",
+     "evidence": "Fernandez, J. J. (2025). Implementation of manual records management system... https://www.ijams-bbp.net/wp-content/uploads/2026/01/...",
+     "evidenceFound": false,
+     "severity": "critical"
+    },
+    {
+     "point": "The 'Target users / Beneficiaries' and 'Significance of study' sections are explicitly marked as '(not written)'. These are mandatory components for a BSIT proposal to demonstrate user-centric design and societal impact.",
+     "evidence": "Target users / Beneficiaries (not written)",
+     "evidenceFound": false,
+     "severity": "major"
+    },
+    {
+     "point": "The system is restricted to a LAN-only deployment with no internet or cloud access, which severely limits practical infrastructure utility in modern organizational settings where staff may need remote access or backup connectivity.",
+     "evidence": "LAN-based deployment accessible from multiple computers on the same network at the ASP–Laguna Chapter office",
+     "evidenceFound": true,
+     "severity": "major"
+    },
+    {
+     "point": "The 'Topic' field is left blank in the header, requiring immediate correction to ensure formal documentation standards are met.",
+     "evidence": "Topic (not written)",
+     "evidenceFound": false,
+     "severity": "minor"
+    }
+   ],
+   "improvementPlan": [
+    "Immediately fill in the 'Topic' field with a concise, descriptive title that aligns with the project name and objectives.",
+    "Rewrite the References section to remove all future-dated citations (2025, 2026) and replace them with valid, existing sources. Verify every DOI and URL before submission.",
+    "Complete the 'Target users / Beneficiaries' and 'Significance of study' sections by detailing specific user personas (e.g., Care Coordinators, Admin Staff) and articulating the social impact on the Laguna chapter's service delivery.",
+    "Re-evaluate the infrastructure constraints: either propose a hybrid architecture that allows limited internet access for backups or explicitly justify why a LAN-only system is the only viable option given the organization's specific security policies.",
+    "Expand the 'Significance of the Study' to include quantitative projections (e.g., estimated hours saved per month) and qualitative benefits (e.g., improved data privacy compliance with Philippine Data Privacy Act)."
+   ],
+   "warnings": [],
+   "model": "qwen3.5:9b"
+  }
+ },
+ "2026-IT-04|BSCS|1": {
+  "paper": "2026-IT-04",
+  "program": "BSCS",
+  "repeat": 1,
+  "seconds": 50,
+  "result": {
+   "finalScore": 68,
+   "verdict": "Disapproved",
+   "strengths": [
+    {
+     "point": "The problem statement clearly identifies a real-world operational inefficiency (manual Excel processing) and defines specific functional requirements for the proposed system.",
+     "evidence": "The administrative personnel spend a lot of time creating weekly and monthly reports due to the need to consolidate data from various files in a tedious and manually driven process.",
+     "evidenceFound": true
+    },
+    {
+     "point": "The scope is well-defined with clear limitations regarding LAN deployment, lack of mobile access, and specific beneficiary count, which makes the project feasible within an academic timeframe.",
+     "evidence": "The system covers the full administrative workflow of the ASP–Laguna Chapter as it relates to beneficiary record management and referral reporting.",
+     "evidenceFound": true
+    },
+    {
+     "point": "The inclusion of Role-Based Access Control (RBAC) and Audit Logs demonstrates an awareness of basic security principles, even if the implementation depth is not yet specified.",
+     "evidence": "User authentication with role-based access control distinguishing between admin and encoder roles",
+     "evidenceFound": true
+    }
+   ],
+   "weaknesses": [
+    {
+     "point": "The proposal lacks any algorithmic or computational rigor, mathematical foundations, or theoretical novelty required for a BSCS degree. It describes a standard CRUD (Create, Read, Update, Delete) application with basic reporting features, which is considered software engineering practice rather than computer science research.",
+     "evidence": "Thus, the research intends to develop a Beneficiary Records and Referral Reporting System...",
+     "evidenceFound": false,
+     "severity": "critical"
+    },
+    {
+     "point": "The 'Research' methodology relies entirely on User Acceptance Testing (UAT) using Technology Acceptance Model (TAM) constructs without proposing any algorithmic improvement, complexity analysis, or novel computational model. The study is essentially a software development project disguised as research.",
+     "evidence": "3. To evaluate user acceptance and behavioral intention to use of the developed system",
+     "evidenceFound": true,
+     "severity": "critical"
+    },
+    {
+     "point": "The Review of Related Literature (RRL) consists almost entirely of marketing descriptions of commercial software (Salesforce, Apricot, Bonterra) rather than academic papers discussing algorithms, data structures, or computational theories. There is no citation of foundational computer science literature.",
+     "evidence": "Apricot functions as an all-inclusive case management platform... Salesforce Nonprofit Cloud offers a highly scalable stakeholder management system...",
+     "evidenceFound": false,
+     "severity": "major"
+    },
+    {
+     "point": "The conceptual framework and methodology sections are generic templates found in undergraduate capstone guides, lacking specific computational approaches (e.g., database normalization strategies, algorithm selection rationale, or security protocol implementation details).",
+     "evidence": "Figure 1 presents the conceptual framework of the proposed Beneficiary Records and Referral Reporting System... which is based on the Agile development methodology.",
+     "evidenceFound": false,
+     "severity": "major"
+    },
+    {
+     "point": "The references section contains future-dated citations (e.g., 'Fernandez, 2025', 'Vornhagen, 2026') and some sources appear to be predatory journals or non-academic blogs, which undermines the scholarly integrity of the document.",
+     "evidence": "Fernandez, J. J. (2025). Implementation of manual records management system... Fernandez, J. J. (n.d.)",
+     "evidenceFound": false,
+     "severity": "minor"
+    }
+   ],
+   "improvementPlan": [
+    "Shift the research focus from 'building a system' to 'evaluating an algorithmic approach'. Instead of just building a CRUD app, propose a specific data structure or indexing strategy optimized for the referral tracking workflow, or compare different database query optimization techniques.",
+    "Replace the commercial software RRL with academic literature on Case Management Information Systems (CMIS), Data Visualization algorithms, and User Acceptance Testing methodologies. Cite papers that discuss the *theory* behind these features, not just their existence in products like Salesforce.",
+    "Formalize the 'User Acceptance' section into a rigorous experimental design. Define hypotheses based on TAM constructs, specify statistical tests (e.g., t-test or ANOVA) to be used for data analysis, and outline how quantitative metrics will be derived from user interactions.",
+    "Revise the title and abstract to reflect a computational study (e.g., 'An Algorithmic Approach to...') rather than a system development project. Explicitly state the theoretical contribution or the specific problem in computer science being addressed."
+   ],
+   "warnings": [],
+   "model": "qwen3.5:9b"
+  }
+ },
+ "2026-IT-04|MIT|1": {
+  "paper": "2026-IT-04",
+  "program": "MIT",
+  "repeat": 1,
+  "seconds": 54,
+  "result": {
+   "finalScore": 68,
+   "verdict": "Disapproved",
+   "strengths": [
+    {
+     "point": "The problem statement clearly identifies the inefficiency of using Microsoft Excel for beneficiary records, specifically highlighting issues with manual processing, data errors, and lack of audit trails.",
+     "evidence": "However, in the process of using the MS excel file, much manual processing is still needed especially during preparation of weekly and monthly reports, requiring additional hours of work and has higher chances of incurring errors",
+     "evidenceFound": true
+    },
+    {
+     "point": "The proposal includes specific functional requirements for security, such as Role-Based Access Control (RBAC) and audit logs, which aligns with basic IT governance needs.",
+     "evidence": "User authentication with role-based access control distinguishing between admin and encoder roles",
+     "evidenceFound": true
+    },
+    {
+     "point": "The Review of Related Literature effectively compares the proposed system against existing commercial solutions like Apricot and Salesforce, justifying the need for a localized, lightweight alternative.",
+     "evidence": "Nevertheless, while commercial systems like Apricot and Salesforce Nonprofit Cloud are constructed as general-purpose, extremely customizable platforms... they tend to involve significant learning curves, prohibitive costs",
+     "evidenceFound": false
+    },
+    {
+     "point": "The inclusion of an interactive dashboard with filters addresses the need for data-driven decision-making, a key component of digital transformation.",
+     "evidence": "Moreover, the present system lacks any dashboards or visual reports that help in monitoring referral patterns, analyzing needs of beneficiaries which is significant in fostering improved communications operations and strategic decision making",
+     "evidenceFound": true
+    }
+   ],
+   "weaknesses": [
+    {
+     "point": "The paper fails to define the core research topic, leaving the panel unable to assess alignment with IT governance or digital transformation standards. The absence of a defined 'Topic' field renders the proposal incomplete and unreviewable against standard academic criteria.",
+     "evidence": "",
+     "evidenceFound": false,
+     "severity": "critical"
+    },
+    {
+     "point": "The References section contains multiple citations with future dates (e.g., 2025, 2026) and non-existent URLs, indicating fabricated sources. This violates fundamental scholarly integrity and makes the Review of Related Literature invalid.",
+     "evidence": "Fernandez, J. J. (2025). Implementation of manual records management system. International Journal of Advanced Multidisciplinary Studies, 5(6), 930–938.",
+     "evidenceFound": true,
+     "severity": "critical"
+    },
+    {
+     "point": "The proposal lacks a defined 'Topic' field and does not explicitly frame the project within the required MIT pillars of IT Governance or Enterprise Architecture. It focuses solely on application development without discussing how the system fits into broader organizational governance structures.",
+     "evidence": "",
+     "evidenceFound": false,
+     "severity": "major"
+    },
+    {
+     "point": "The 'Target users / Beneficiaries' and 'Significance of study' sections are explicitly marked as '(not written)', meaning critical components required for a complete proposal are missing entirely.",
+     "evidence": "(not written)",
+     "evidenceFound": false,
+     "severity": "major"
+    },
+    {
+     "point": "The conceptual framework describes an Agile methodology but fails to mention any Enterprise Architecture (EA) principles, such as TOGAF or Zachman, which are mandatory for MIT proposals. The architecture is described only by its features, not its structural governance.",
+     "evidence": "Figure 1 presents the conceptual framework of the proposed Beneficiary Records and Referral Reporting System... which is based on the Agile development methodology.",
+     "evidenceFound": false,
+     "severity": "major"
+    },
+    {
+     "point": "The SWOT analysis lists 'LAN-only deployment' as a weakness but fails to propose a mitigation strategy or discuss hybrid architecture options, limiting the digital transformation aspect of the proposal.",
+     "evidence": "LAN-only deployment prevents remote access for staff working off-site",
+     "evidenceFound": true,
+     "severity": "minor"
+    }
+   ],
+   "improvementPlan": [
+    "Immediately define and write a clear 'Topic' statement that explicitly links the project to IT Governance, Enterprise Architecture, or Digital Transformation concepts.",
+    "Remove all references with future dates (2025, 2026) and replace them with valid, existing academic sources. Reconstruct the References section to ensure all citations are real and accessible.",
+    "Complete the missing 'Target users / Beneficiaries' and 'Significance of study' sections with detailed content that explains who will use the system and why it matters to the organization's mission.",
+    "Integrate Enterprise Architecture (EA) terminology into the Conceptual Framework. Discuss how the proposed system aligns with organizational standards, data models, or a specific EA framework (e.g., TOGAF), rather than just listing features.",
+    "Expand the 'Significance of study' to include not just operational benefits but also strategic implications for IT governance, such as compliance with the Philippine Data Privacy Act and long-term scalability."
+   ],
+   "warnings": [],
+   "model": "qwen3.5:9b"
+  }
+ },
+ "2026-CS-03|BSCS|1": {
+  "paper": "2026-CS-03",
+  "program": "BSCS",
+  "repeat": 1,
+  "seconds": 62,
+  "result": {
+   "finalScore": 62,
+   "verdict": "Disapproved",
+   "strengths": [
+    {
+     "point": "The problem context is well-defined and socially relevant, focusing on a critical public health issue (childhood immunization gaps) in a specific municipality (Pila, Laguna).",
+     "evidence": "Forecasting High-Risk Childhood Immunization Areas in Pila, Laguna",
+     "evidenceFound": true
+    },
+    {
+     "point": "The proposal clearly identifies the target users and beneficiaries, including Rural Health Unit personnel, Barangay Health Workers, and local policymakers.",
+     "evidence": "The proposed REP Framework is designed to bridge the gap between advanced spatial-temporal machine learning and grassroots public health operations.",
+     "evidenceFound": true
+    },
+    {
+     "point": "The inclusion of Explainable AI (XAI) using SHAP and GIS visualization demonstrates an awareness of modern requirements for transparent and actionable decision support systems.",
+     "evidence": "Explainable Artificial Intelligence (XAI) techniques will be integrated into the selected predictive model. Methods such as SHAP (SHapley Additive Explanations) or feature importance analysis will be utilized",
+     "evidenceFound": true
+    },
+    {
+     "point": "The proposal outlines a comprehensive data preprocessing pipeline, including handling missing values, normalization, and feature engineering.",
+     "evidence": "This process will include data cleaning, handling of missing values, removal of duplicate records, data integration, normalization, spatial encoding, temporal encoding, and feature engineering.",
+     "evidenceFound": true
+    }
+   ],
+   "weaknesses": [
+    {
+     "point": "The proposal lacks the fundamental mathematical and algorithmic rigor required for a BSCS thesis. It describes using standard ML models (Random Forest, XGBoost) without proposing any novel computational approach, theoretical framework, or specific spatio-temporal modeling techniques (e.g., Graph Neural Networks, Spatio-Temporal Convolutional Networks). The 'novelty' is merely the application of existing tools to a new dataset, which fails the requirement for theoretical contribution in Computer Science.",
+     "evidence": "Candidate algorithms such as Decision Tree, Random Forest, Extreme Gradient Boosting (XGBoost) will be trained using the same dataset under identical experimental conditions.",
+     "evidenceFound": true,
+     "severity": "critical"
+    },
+    {
+     "point": "The proposal fails to define the specific 'Spatio-Temporal' computational methodology. It mentions integrating spatial and temporal information but does not specify how these dimensions are mathematically encoded (e.g., using adjacency matrices, time-series embeddings, or tensor decomposition) nor how the model architecture handles the spatio-temporal dependencies. This makes the 'computational' aspect of the title unsupported by the proposed method.",
+     "evidence": "Geographical information and temporal variables will also be incorporated to enable spatial and temporal analysis of immunization trends across different puroks within the municipality.",
+     "evidenceFound": true,
+     "severity": "critical"
+    },
+    {
+     "point": "The Research Gap (RRL) is superficial. It lists general studies on ML in health and GIS but fails to identify a specific computational gap that this study fills. The literature review does not justify why standard models are insufficient for *this specific* spatio-temporal problem, nor does it cite recent works on spatio-temporal deep learning or graph-based epidemiological modeling.",
+     "evidence": "The WHO introduced the Immunization Agenda 2030 framework... but does not prescribe specific machine learning models for local immunization forecasting.",
+     "evidenceFound": false,
+     "severity": "major"
+    },
+    {
+     "point": "The evaluation metrics are purely predictive (Accuracy, F1-Score) and ignore the critical 'Explainability' and 'Spatial Accuracy' aspects promised in the title. There is no mention of quantitative metrics for XAI (e.g., faithfulness scores, permutation importance validation) or spatial accuracy (e.g., Kappa statistic, IoU), making the evaluation incomplete for a system claiming to be an Explainable Spatio-Temporal framework.",
+     "evidence": "The predictive performance of each experimental model will be evaluated using quantitative performance metrics commonly applied in machine learning research, including Accuracy, Precision, Recall, F1-Score, and Area Under the Receiver Operating Characteristic Curve (AUC-ROC).",
+     "evidenceFound": true,
+     "severity": "major"
+    },
+    {
+     "point": "The References section is explicitly marked as '(not written)', which is a fatal administrative error for any thesis proposal. A BSCS proposal must demonstrate scholarly grounding through proper citations.",
+     "evidence": "(not written)",
+     "evidenceFound": false,
+     "severity": "minor"
+    }
+   ],
+   "improvementPlan": [
+    "Redesign the core algorithmic contribution: Move beyond standard Random Forest/XGBoost. Propose a specific Spatio-Temporal model (e.g., ST-ConvNet, Graph Neural Network with temporal attention, or a hybrid approach) that mathematically models the spatial adjacency of puroks and temporal trends in vaccination rates.",
+    "Define the computational novelty: Explicitly state how the proposed architecture differs from existing literature. If using standard libraries, justify why a novel *application* or *hybridization* constitutes a theoretical contribution (e.g., a new feature engineering technique for sparse rural data).",
+    "Expand the evaluation metrics: Add quantitative measures for Explainability (e.g., SHAP stability tests) and Spatial Accuracy (e.g., spatial autocorrelation metrics like Moran's I applied to residuals, or Kappa statistics for map accuracy).",
+    "Draft a comprehensive Literature Review: Cite at least 15-20 recent papers (last 5 years) specifically on Spatio-Temporal Machine Learning in epidemiology or public health informatics to establish the theoretical foundation.",
+    "Formalize the Mathematical Model: Include equations describing the data encoding process (e.g., how time steps are embedded, how spatial graphs are constructed) to satisfy the BSCS requirement for mathematical rigor."
+   ],
+   "warnings": [],
+   "model": "qwen3.5:9b"
+  }
+ },
+ "2025-CS-01|BSCS|1": {
+  "paper": "2025-CS-01",
+  "program": "BSCS",
+  "repeat": 1,
+  "seconds": 65,
+  "result": {
+   "finalScore": 68,
+   "verdict": "Disapproved",
+   "strengths": [
+    {
+     "point": "The paper clearly identifies the problem domain (preventive healthcare in resource-limited areas) and proposes a non-invasive approach using image processing, which aligns with current trends in digital health.",
+     "evidence": "This study aims to address these gaps by answering the following questions... How accurately can deep learning models classify fingernail diseases from image data?",
+     "evidenceFound": false
+    },
+    {
+     "point": "The authors demonstrate awareness of ethical considerations and limitations, specifically noting the risk of misclassification and the need for the system to be a 'preliminary diagnostic aid' rather than a substitute for medical consultation.",
+     "evidence": "The model will be positioned as a preliminary diagnostic aid, not a substitute for medical consultation.",
+     "evidenceFound": true
+    },
+    {
+     "point": "The literature review covers relevant works in nail disease detection using CNNs and Capsule networks, showing familiarity with the state-of-the-art in computer vision for dermatology.",
+     "evidence": "A notable research involves the development of a hybrid Capsule Convolutional Neural Network (Capsule CNN) designed to autonomously classify six types of nail disorders...",
+     "evidenceFound": false
+    }
+   ],
+   "weaknesses": [
+    {
+     "point": "The core research premise is scientifically invalid because the proposed methodology attempts to infer systemic diseases (like diabetes or heart disease) solely from fingernail images using probabilistic models, without any ground truth labels for those systemic conditions in the training data. The paper admits the systemic disease probability dataset will be sourced from 'local health agencies' but provides no mechanism for how this data will be linked to specific nail images, making the probabilistic inference mathematically impossible to train or validate as described.",
+     "evidence": "As for the dataset for the probabilities of the systemic diseases given each fingernail disease, it will be sourced from local health agencies, as there is no publicly available dataset regarding it.",
+     "evidenceFound": true,
+     "severity": "critical"
+    },
+    {
+     "point": "The study lacks theoretical novelty and mathematical rigor. The proposed architecture (CNN for classification followed by Naïve Bayes) is a standard pipeline that does not constitute a new algorithmic contribution. Furthermore, the reliance on public datasets with 'unverified medical annotations' contradicts the requirement for scholarly rigor in medical AI research.",
+     "evidence": "The fingernail disease dataset used in this study is sourced from public or community-driven repositories and lacks formal verification from licensed medical professionals.",
+     "evidenceFound": true,
+     "severity": "critical"
+    },
+    {
+     "point": "There is a severe novelty issue. The concept of using fingernail images to detect systemic diseases via AI was already demonstrated in the 2018 Microsoft Imagine Cup project 'Bionyx,' which the paper cites as a prototype. Additionally, the title shares an 80% similarity with a recent BSCS thesis proposal from LSPU (2026), indicating a lack of originality.",
+     "evidence": "A notable local project from the 2018 Microsoft Imagine Cup competition in the Philippines developed a mobile application called Bionyx, which identified potential systemic conditions... by analyzing fingernail images.",
+     "evidenceFound": false,
+     "severity": "major"
+    },
+    {
+     "point": "The research design fails to address the fundamental data alignment problem required for probabilistic inference. The paper states it will classify nail diseases but then infer systemic diseases; however, without a dataset where both the nail condition and the confirmed systemic disease status are known for the same patient, the 'probabilistic model' cannot be trained. The proposed solution of using local health agency data is vague and does not explain how to create the necessary feature-label pairs.",
+     "evidence": "After classification, the system will use probabilistic models to infer the likelihood of underlying systemic diseases associated with classified fingernail condition.",
+     "evidenceFound": true,
+     "severity": "major"
+    },
+    {
+     "point": "The conceptual framework description contains a logical inconsistency. It states the CNN will 'probabilistically classifies' specific nail biomarkers, but standard CNNs output deterministic class probabilities (softmax), not discrete classifications with arbitrary percentages like 'Clubbing: 98%, Pitting: 1%'. This suggests a misunderstanding of how deep learning outputs work.",
+     "evidence": "The CNN Models probabilistically classifies specific fingernail biomarkers (example: Clubbing: 98%, Pitting: 1%, Terry's Nails: 1%, etc.).",
+     "evidenceFound": true,
+     "severity": "minor"
+    }
+   ],
+   "improvementPlan": [
+    "Abandon the current 'probabilistic inference' architecture for systemic diseases. Since linking nail images directly to confirmed systemic disease diagnoses is scientifically unsound without paired clinical data, reframe the project to focus strictly on high-accuracy classification of fingernail biomarkers (e.g., Clubbing, Terry's Nails) as a standalone diagnostic aid.",
+    "Conduct a rigorous novelty search and rewrite the introduction to explicitly differentiate this work from the 2018 'Bionyx' app and the recent LSPU thesis. If the core idea remains similar, propose a novel technical contribution, such as a specific attention mechanism or a new data augmentation strategy tailored for low-light nail imaging, rather than just combining existing models.",
+    "Revise the Data Collection section to acknowledge that paired datasets (Nail Image + Confirmed Systemic Disease Diagnosis) do not exist publicly. Propose a realistic alternative, such as using synthetic data generation for the probabilistic component or focusing the thesis purely on the image classification task with a clear discussion of clinical correlation in the conclusion.",
+    "Correct the technical description of the CNN output in the Conceptual Framework. Remove the example of discrete percentages (98%, 1%) and replace it with an explanation of softmax probabilities or confidence intervals, ensuring the mathematical terminology is accurate.",
+    "Strengthen the RRL by including studies that discuss the limitations of using visual biomarkers alone for systemic disease detection, thereby justifying why this specific study might still be valuable despite the lack of perfect ground truth data."
+   ],
+   "warnings": [
+    {
+     "kind": "similar-title",
+     "code": "2026-CS4B-05",
+     "title": "PROBABILISTIC DETECTION OF SYSTEMIC DISEASES USING DEEP LEARNING ON FINGERNAIL BIOMARKERS",
+     "program": "BSCS",
+     "year": 2026,
+     "similarityPercent": 80
+    },
+    {
+     "kind": "research-overlap",
+     "code": "2026-CS4B-05",
+     "title": "PROBABILISTIC DETECTION OF SYSTEMIC DISEASES USING DEEP LEARNING ON FINGERNAIL BIOMARKERS",
+     "year": 2026,
+     "severity": "high",
+     "reason": "Identical title and core objective: both aim to develop a probabilistic deep learning system that classifies fingernail biomarkers to infer systemic diseases (diabetes, cardiovascular, etc.) using Bayesian inference. The new proposal mirrors the past study's methodology (deep learning classification + probabilistic risk estimation) and target application (preventive healthcare in Sta. Cruz, Laguna)."
+    }
+   ],
+   "model": "qwen3.5:9b"
+  }
+ },
+ "2025-CS-17|BSCS|1": {
+  "paper": "2025-CS-17",
+  "program": "BSCS",
+  "repeat": 1,
+  "seconds": 40,
+  "result": {
+   "finalScore": 42,
+   "verdict": "Disapproved",
+   "strengths": [
+    {
+     "point": "The project identifies a clear real-world problem relevant to the local context: helping individuals in the Philippines select outfits suitable for their body types, addressing a gap where current platforms rely only on trends.",
+     "evidence": "Many individuals in Philippines struggle on selecting their outfits that suit their body type.",
+     "evidenceFound": true
+    },
+    {
+     "point": "The proposal attempts to integrate multiple computer science domains, including image processing, machine learning for classification, and recommendation engines, showing an awareness of the required technical stack.",
+     "evidence": "Implementing image processing and machine learning for body shape detection.",
+     "evidenceFound": true
+    },
+    {
+     "point": "The project aligns with national development goals (SDG 9, DILG guidelines, AmBisyon Natin 2040), demonstrating an understanding of the broader societal impact and potential economic benefits of the innovation.",
+     "evidence": "This project supports SDG 9 (Industry, Innovation, and Infrastructure) by fostering innovation in the fashion industry.",
+     "evidenceFound": false
+    }
+   ],
+   "weaknesses": [
+    {
+     "point": "The proposal lacks fundamental academic structure required for a BSCS thesis, specifically missing the Review of Related Literature (RRL), Technical Description, and References. Without these, the study cannot be evaluated for theoretical novelty or grounded in existing knowledge.",
+     "evidence": "",
+     "evidenceFound": false,
+     "severity": "critical"
+    },
+    {
+     "point": "The 'How did others solve the problem?' section is empty, making it impossible to assess the gap in current research or justify the proposed system's contribution to the field of computer science.",
+     "evidence": "(not written)",
+     "evidenceFound": false,
+     "severity": "critical"
+    },
+    {
+     "point": "The proposal fails to define the specific algorithmic approach, mathematical models, or computational architecture. It describes high-level goals but provides no technical details on how image processing or machine learning will be implemented rigorously.",
+     "evidence": "(not written)",
+     "evidenceFound": false,
+     "severity": "critical"
+    },
+    {
+     "point": "The objectives are phrased as action items ('To apply', 'Implementing') rather than research questions or hypotheses. A BSCS thesis must propose a study to be conducted, not just an application to be deployed.",
+     "evidence": "To apply Style IQ on LSPU SCC.",
+     "evidenceFound": true,
+     "severity": "major"
+    },
+    {
+     "point": "The technical description relies on vague terms like 'training the AI' without specifying datasets, model architectures (e.g., CNN variants), or evaluation metrics, which are essential for computational rigor.",
+     "evidence": "Then training the AI on body proportion analysis for accurate classification.",
+     "evidenceFound": true,
+     "severity": "major"
+    },
+    {
+     "point": "The proposal claims to use 'local data' but provides no citation or reference to this dataset. In computer science research, data provenance and preprocessing methods must be explicitly documented.",
+     "evidence": "",
+     "evidenceFound": false,
+     "severity": "major"
+    }
+   ],
+   "improvementPlan": [
+    "Immediately draft a comprehensive Review of Related Literature (RRL) that analyzes existing body shape detection algorithms (e.g., using OpenPose, DeepFashion) and identifies specific gaps your system will fill.",
+    "Rewrite the 'Statement of the Problem' and 'Objectives' to frame them as research questions and measurable hypotheses rather than implementation tasks. Define what success looks like mathematically (e.g., accuracy thresholds).",
+    "Develop a detailed Technical Description section that specifies the proposed architecture, including the choice of deep learning models, dataset sources (with citations), preprocessing steps, and evaluation metrics (e.g., F1-score, Precision-Recall).",
+    "Replace vague phrases like 'training the AI' with specific methodological descriptions, such as 'We will fine-tune a ResNet-50 backbone using transfer learning on a curated dataset of X images to classify Y body types.'",
+    "Create a preliminary data acquisition plan or secure access to a relevant local dataset, and document the ethical considerations regarding user privacy and image data usage in the proposal."
+   ],
+   "warnings": [],
+   "model": "qwen3.5:9b"
+  }
+ },
+ "2025-CS-18|BSCS|1": {
+  "paper": "2025-CS-18",
+  "program": "BSCS",
+  "repeat": 1,
+  "seconds": 36,
+  "result": {
+   "finalScore": 62,
+   "verdict": "Disapproved",
+   "strengths": [
+    {
+     "point": "The topic addresses a relevant real-world problem (environmental pollution in Laguna de Bay) and identifies clear stakeholders, including LGUs and residents.",
+     "evidence": "Victoria, Laguna, like many regions in the Philippines, faces environmental challenges, including pollution in Laguna de Bay, the country's largest freshwater lake",
+     "evidenceFound": true
+    },
+    {
+     "point": "The proposal clearly defines the target beneficiaries and the intended scope of the application within a specific geographic location.",
+     "evidence": "Target users / Beneficiaries • Residents of Victoria, Laguna • Local government units and environmental agencies",
+     "evidenceFound": false
+    }
+   ],
+   "weaknesses": [
+    {
+     "point": "The proposal lacks any algorithmic, computational, or mathematical foundation. It describes a standard CRUD (Create, Read, Update, Delete) mobile application with no mention of data structures, algorithms for routing reports, complexity analysis, database schema design, or theoretical novelty required for a BSCS degree.",
+     "evidence": "",
+     "evidenceFound": false,
+     "severity": "critical"
+    },
+    {
+     "point": "The Related Works and Gap Analysis are superficial and do not demonstrate computational rigor. The references cited (SuRe Platform, Bantay Lawa) are described in terms of their social or administrative function rather than their technical architecture, failing to establish a theoretical baseline for the proposed system.",
+     "evidence": "Similar initiatives have been implemented to address environmental reporting and sustainability: • SuRe Platform: The Philippines' Securities and Exchange Commission (SEC) introduced the Sustainability Reporting (SuRe) platform...",
+     "evidenceFound": false,
+     "severity": "critical"
+    },
+    {
+     "point": "The technical description is purely functional and descriptive, lacking any system architecture diagram, technology stack justification based on computational constraints, or methodology for handling data integrity and security. It reads like a product brochure rather than a research proposal.",
+     "evidence": "GreenMuni aims to empower residents by providing a user-friendly mobile platform to report environmental concerns, access sustainability resources, and engage with local initiatives.",
+     "evidenceFound": true,
+     "severity": "major"
+    },
+    {
+     "point": "The objectives are vague and do not propose measurable computational outcomes. There is no plan for evaluating the system's performance (e.g., latency, throughput) or the effectiveness of the algorithms used for geotagging or route optimization.",
+     "evidence": "Specific Objectives: 1. Design an intuitive interface enabling users to report environmental issues with geotagged photos and descriptions.",
+     "evidenceFound": true,
+     "severity": "major"
+    }
+   ],
+   "improvementPlan": [
+    "Reframe the project from a simple 'app development' to a 'computational system design' problem. Define specific algorithms for the backend (e.g., spatial indexing for geotagging, graph algorithms for routing reports to LGUs) and mathematical models for predicting pollution hotspots if possible.",
+    "Conduct a rigorous literature review focusing on existing mobile architecture patterns, database optimization techniques for IoT/sensor data, and security protocols for citizen reporting systems. Replace the current generic references with technical papers on similar systems.",
+    "Revise the Statement of the Problem and Objectives to include measurable computational metrics (e.g., 'reduce report resolution time by X% using optimized routing algorithms' or 'achieve Y latency in geolocation services').",
+    "Include a preliminary System Architecture section detailing the proposed technology stack, database schema design, API endpoints, and security measures, moving away from purely functional descriptions.",
+    "Develop a methodology for evaluating the system that goes beyond user satisfaction surveys to include performance testing (load testing, stress testing) and algorithmic efficiency analysis."
+   ],
+   "warnings": [],
+   "model": "qwen3.5:9b"
+  }
+ },
+ "2025-CS-20|BSCS|1": {
+  "paper": "2025-CS-20",
+  "program": "BSCS",
+  "repeat": 1,
+  "seconds": 40,
+  "result": {
+   "finalScore": 62,
+   "verdict": "Disapproved",
+   "strengths": [
+    {
+     "point": "The topic addresses a relevant socio-technical problem (food safety) with clear identification of target beneficiaries (farmers, consumers, regulators).",
+     "evidence": "Target users / Beneficiaries: Farmers in Victoria, Laguna; Consumers seeking pesticide-free rice",
+     "evidenceFound": false
+    },
+    {
+     "point": "The proposal attempts to integrate multiple technologies (IoT, Cloud, ML) and includes a basic survey matrix to contextualize the study within existing literature.",
+     "evidence": "Survey Matrix | Title of Study | Variety | Purpose | Technology | Year",
+     "evidenceFound": false
+    }
+   ],
+   "weaknesses": [
+    {
+     "point": "The proposal fundamentally misunderstands the physics of pesticide detection; it proposes using 'IoT sensors' to detect chemical residues in rice fields, which is scientifically impossible without specifying a valid transduction mechanism (e.g., electrochemical, optical) and a calibration model. The paper treats this as a simple hardware integration task rather than a computational chemistry or sensor fusion problem.",
+     "evidence": "The proposed system will utilize IoT-based sensors to detect pesticide residue levels in rice fields",
+     "evidenceFound": true,
+     "severity": "critical"
+    },
+    {
+     "point": "There is no mathematical foundation, algorithmic design, or theoretical novelty presented. The proposal relies on vague terms like 'Machine learning algorithms' without defining the feature extraction method, model architecture, or how raw sensor data maps to chemical concentration, rendering the study non-researchable in a BSCS context.",
+     "evidence": "Machine learning algorithms will analyze the data, providing insights into food safety compliance.",
+     "evidenceFound": true,
+     "severity": "critical"
+    },
+    {
+     "point": "The Research Gap Analysis is superficial and fails to identify a specific computational or algorithmic gap. It merely lists existing studies without explaining what mathematical problem remains unsolved or how this specific system differs theoretically from existing chemical analysis methods.",
+     "evidence": "However, there is a lack of localized systems focusing on real-time detection in small-scale rice farming communities like Victoria, Laguna.",
+     "evidenceFound": true,
+     "severity": "major"
+    },
+    {
+     "point": "The Statement of the Problem consists entirely of implementation questions ('How can...', 'What sensors...') rather than research questions that require mathematical modeling, algorithmic derivation, or theoretical analysis.",
+     "evidence": "1. How can an IoT-based system effectively detect pesticide residues in rice fields?",
+     "evidenceFound": true,
+     "severity": "major"
+    },
+    {
+     "point": "The References section contains broken links and lacks standard academic formatting (e.g., missing authors, publication venues for some entries), which undermines the scholarly rigor expected of a BSCS thesis.",
+     "evidence": "1. Determination of Pesticide Use and Perceptions of Farmers in Victoria, Laguna https://animorepository.dlsu.edu.ph/etdd_bio/4/",
+     "evidenceFound": true,
+     "severity": "minor"
+    }
+   ],
+   "improvementPlan": [
+    "Define the specific chemical transduction mechanism: Explicitly state which sensor technology (e.g., colorimetric, electrochemical, mass spectrometry) will be used and provide the mathematical relationship between the sensor signal and pesticide concentration.",
+    "Develop a computational model: Replace vague references to 'Machine Learning' with a specific algorithmic approach (e.g., regression analysis for calibration, or a specific neural network architecture) and define the input features and output variables mathematically.",
+    "Refine the Research Questions: Rewrite the Statement of the Problem to focus on theoretical contributions, such as 'Proposing a novel sensor fusion algorithm that minimizes false positives in humid environments' instead of 'How can we detect residues?'",
+    "Expand the Literature Review with Technical Depth: Cite specific papers that discuss the limitations of current detection methods and propose a mathematical or algorithmic solution to those specific limitations.",
+    "Correct References and Formatting: Ensure all citations follow a standard academic format (e.g., IEEE or APA) and verify that all URLs are functional and lead to peer-reviewed sources."
+   ],
+   "warnings": [],
+   "model": "qwen3.5:9b"
+  }
+ },
+ "2025-CS-21|BSCS|1": {
+  "paper": "2025-CS-21",
+  "program": "BSCS",
+  "repeat": 1,
+  "seconds": 40,
+  "result": {
+   "finalScore": 62,
+   "verdict": "Disapproved",
+   "strengths": [
+    {
+     "point": "The topic addresses a real-world problem with clear societal impact regarding energy efficiency and municipal cost reduction.",
+     "evidence": "Street lighting is a significant contributor to municipal energy consumption, accounting for approximately 19% of global use.",
+     "evidenceFound": true
+    },
+    {
+     "point": "The objectives are clearly defined and measurable in terms of outcomes like energy savings and cost reduction.",
+     "evidence": "Evaluate the system's performance in terms of energy savings, cost reduction, and maintenance efficiency.",
+     "evidenceFound": true
+    },
+    {
+     "point": "The proposal includes a structured survey matrix that attempts to organize related works, even if the analysis is flawed.",
+     "evidence": "Title | Purpose | Technology | Year",
+     "evidenceFound": true
+    }
+   ],
+   "weaknesses": [
+    {
+     "point": "The proposal lacks any algorithmic or computational rigor, which is the core requirement for a BSCS thesis. It describes hardware deployment and system integration but fails to propose any novel algorithms, mathematical models, or computational frameworks for the 'intelligent' control logic.",
+     "evidence": "The system will utilize energy-efficient LED luminaires equipped with sensors and IoT connectivity.",
+     "evidenceFound": true,
+     "severity": "critical"
+    },
+    {
+     "point": "There is no theoretical novelty; the concept of dimming lights based on motion or ambient light is a standard industry practice, not a research problem suitable for a Computer Science degree. The proposal treats 'smart' as a buzzword rather than a computational challenge.",
+     "evidence": "These smart streetlights will adjust their brightness based on real-time environmental conditions and pedestrian or vehicular presence.",
+     "evidenceFound": false,
+     "severity": "critical"
+    },
+    {
+     "point": "The Research Gap Analysis is fundamentally flawed. The proponents claim existing studies lack 'rural context' or 'urban applicability,' yet they cite the exact same technology (IoT-Based) for all cases without proposing a new computational approach to bridge these gaps.",
+     "evidence": "Energy Efficient Smart Street Lighting System in Nagpur Smart City | Focuses on urban implementation; lacks rural context | IoT-Based",
+     "evidenceFound": true,
+     "severity": "major"
+    },
+    {
+     "point": "The 'How do you intend to solve the problem?' section outlines a project management plan (audit, install, test) rather than a research methodology. It does not define variables, hypotheses, or computational experiments required for academic rigor.",
+     "evidence": "1. Assessment and Planning: Conduct a comprehensive audit of the existing street lighting infrastructure in Victoria, Laguna...",
+     "evidenceFound": false,
+     "severity": "major"
+    },
+    {
+     "point": "The References section contains non-academic sources (WIRED article) and broken/incomplete URLs, which undermines the scholarly quality expected at the college level.",
+     "evidence": "Google's AI Is Making Traffic Lights More Efficient and Less Annoying. (2021). WIRED.wired.com",
+     "evidenceFound": true,
+     "severity": "minor"
+    }
+   ],
+   "improvementPlan": [
+    "Shift the research focus from hardware deployment to algorithmic development. Define a specific computational problem, such as optimizing the duty cycle of LEDs using a novel heuristic or machine learning model that balances energy savings with safety constraints.",
+    "Replace the generic 'adjust brightness' logic with a formal mathematical formulation. Propose an optimization algorithm (e.g., Linear Programming, Genetic Algorithm, or Reinforcement Learning) to determine the optimal lighting schedule based on traffic flow data and weather patterns.",
+    "Rewrite the Research Gap Analysis to focus on computational limitations in existing systems. Instead of claiming others lack 'rural context,' argue that current control algorithms fail to handle specific local constraints (e.g., intermittent power, specific sensor noise profiles) and propose a new algorithmic solution for these conditions.",
+    "Replace non-academic references with peer-reviewed papers that discuss the mathematical foundations of smart lighting control or IoT network optimization. Ensure all citations have valid URLs and are from reputable journals or conferences."
+   ],
+   "warnings": [],
+   "model": "qwen3.5:9b"
+  }
+ }
+}

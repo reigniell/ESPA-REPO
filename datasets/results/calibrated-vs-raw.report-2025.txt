@@ -1,0 +1,101 @@
+
+ESPA vs. the panel — rated_papers_2025.xlsx, version v0, model qwen3.5:9b
+Papers: 5 with panel scores, 15 Disapproved without a score, 19 not scored by ESPA (2025-19, 2025-20, 2025-21, 2025-22, 2025-23, 2025-25, 2025-29, 2025-32, 2025-33, 2025-34, 2025-36, 2025-41, 2025-42, 2025-45, 2025-46, 2025-47, 2025-48, 2025-49, 2025-51)
+
+Scored papers (n = 5)
+  MAE                24.40  [95% CI 20.20 to 29.20] points
+  Pearson r          0.30  [95% CI -0.82 to 1.00]
+  QWK                0.02  [95% CI -0.02 to 0.06]
+  Baseline MAE       2.40 points (always predicting the panel's mean, 94.0); ESPA must beat this
+
+Verdicts (n = 20)
+  Agreement          75  [95% CI 55 to 90] %
+  By text source     original files (2025-CS-NN): 11 of 16; old workbook sections only (2025-NN): 4 of 4
+  Disapproved papers scored below 75 by ESPA: 15 of 15
+  Pass/fail          ESPA 16 of 20; length only 16 of 20
+  Pass/fail, original files only   ESPA 12 of 16; length only 12 of 16
+                     (length only: pass when the paper is longer than a cutoff fitted on the other papers; ESPA must beat this)
+
+Panelist to panelist (the realistic best; papers with 2+ scores: 6)
+  MAE                2.98 points
+  ICC(1,1)           0.67 (one-way random, absolute agreement, single rater)
+
+Time per paper: 229 s average, 359 s slowest
+
+Per paper (panel average → ESPA):
+  2025-CS-01  95.5 → 68.0
+  2025-CS-05  95.0 → 62.0
+  2025-CS-08  97.5 → 78.0
+  2025-CS-16  90.0 → 68.0
+  2025-CS-03  92.0 → 72.0
+  2025-CS-17  Disapproved → 62.0
+  2025-CS-18  Disapproved → 62.0
+  2025-CS-20  Disapproved → 42.0
+  2025-CS-21  Disapproved → 62.0
+  2025-CS-23  Disapproved → 68.0
+  2025-CS-06  Disapproved → 68.0
+  2025-CS-07  Disapproved → 42.0
+  2025-CS-09  Disapproved → 62.0
+  2025-CS-10  Disapproved → 62.0
+  2025-CS-13  Disapproved → 68.0
+  2025-CS-14  Disapproved → 42.0
+  2025-10  Disapproved → 62.0
+  2025-16  Disapproved → 62.0
+  2025-17  Disapproved → 42.0
+  2025-18  Disapproved → 42.0
+
+Version v0 (SPEC "Versions to compare"). With this few papers the intervals are wide; see SPEC "Minimum size".
+(node:6487) ExperimentalWarning: SQLite is an experimental feature and might change at any time
+(Use `node --trace-warnings ...` to show where the warning was created)
+
+==================================================
+
+ESPA vs. the panel — rated_papers_2025.xlsx, version v0+tobit, model qwen3.5:9b
+Trained calibration: 16 papers leave-one-out (fitted on), the others by the app's line
+Papers: 5 with panel scores, 15 Disapproved without a score, 19 not scored by ESPA (2025-19, 2025-20, 2025-21, 2025-22, 2025-23, 2025-25, 2025-29, 2025-32, 2025-33, 2025-34, 2025-36, 2025-41, 2025-42, 2025-45, 2025-46, 2025-47, 2025-48, 2025-49, 2025-51)
+
+Scored papers (n = 5)
+  MAE                14.20  [95% CI 7.40 to 22.10] points
+  Pearson r          0.24  [95% CI -0.84 to 1.00]
+  QWK                0.05  [95% CI -0.07 to 0.37]
+  Baseline MAE       2.40 points (always predicting the panel's mean, 94.0); ESPA must beat this
+
+Verdicts (n = 20)
+  Agreement          65  [95% CI 45 to 85] %
+  By text source     original files (2025-CS-NN): 9 of 16; old workbook sections only (2025-NN): 4 of 4
+  Disapproved papers scored below 75 by ESPA: 12 of 15
+  Pass/fail          ESPA 16 of 20; length only 16 of 20
+  Pass/fail, original files only   ESPA 12 of 16; length only 12 of 16
+                     (length only: pass when the paper is longer than a cutoff fitted on the other papers; ESPA must beat this)
+
+Panelist to panelist (the realistic best; papers with 2+ scores: 6)
+  MAE                2.98 points
+  ICC(1,1)           0.67 (one-way random, absolute agreement, single rater)
+
+Time per paper: 229 s average, 359 s slowest
+
+Per paper (panel average → ESPA):
+  2025-CS-01  95.5 → 78.0
+  2025-CS-05  95.0 → 66.0
+  2025-CS-08  97.5 → 93.0
+  2025-CS-16  90.0 → 78.0
+  2025-CS-03  92.0 → 84.0
+  2025-CS-17  Disapproved → 71.0
+  2025-CS-18  Disapproved → 71.0
+  2025-CS-20  Disapproved → 39.0
+  2025-CS-21  Disapproved → 71.0
+  2025-CS-23  Disapproved → 80.0
+  2025-CS-06  Disapproved → 80.0
+  2025-CS-07  Disapproved → 39.0
+  2025-CS-09  Disapproved → 71.0
+  2025-CS-10  Disapproved → 71.0
+  2025-CS-13  Disapproved → 80.0
+  2025-CS-14  Disapproved → 39.0
+  2025-10  Disapproved → 70.0
+  2025-16  Disapproved → 70.0
+  2025-17  Disapproved → 39.0
+  2025-18  Disapproved → 39.0
+
+Version v0+tobit (SPEC "Versions to compare"). With this few papers the intervals are wide; see SPEC "Minimum size".
+(node:6562) ExperimentalWarning: SQLite is an experimental feature and might change at any time
+(Use `node --trace-warnings ...` to show where the warning was created)

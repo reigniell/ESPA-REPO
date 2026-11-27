@@ -1,0 +1,62 @@
+{
+ "2025-CS-01": {
+  "score": 78,
+  "verdict": "Approved with Revisions",
+  "seconds": 304,
+  "model": "qwen3.5:9b"
+ },
+ "2025-CS-05": {
+  "score": 82,
+  "verdict": "Approved with Revisions",
+  "seconds": 313,
+  "model": "qwen3.5:9b"
+ },
+ "2025-CS-08": {
+  "score": 82,
+  "verdict": "Approved with Revisions",
+  "seconds": 297,
+  "model": "qwen3.5:9b"
+ },
+ "2025-CS-16": {
+  "score": 78,
+  "verdict": "Approved with Revisions",
+  "seconds": 363,
+  "model": "qwen3.5:9b"
+ },
+ "2025-CS-23": {
+  "score": 82,
+  "verdict": "Approved with Revisions",
+  "seconds": 268,
+  "model": "qwen3.5:9b"
+ },
+ "2025-CS-03": {
+  "score": 78,
+  "verdict": "Approved with Revisions",
+  "seconds": 232,
+  "model": "qwen3.5:9b"
+ },
+ "2025-CS-06": {
+  "score": 78,
+  "verdict": "Approved with Revisions",
+  "seconds": 368,
+  "model": "qwen3.5:9b"
+ },
+ "2025-CS-07": {
+  "score": 78,
+  "verdict": "Approved with Revisions",
+  "seconds": 241,
+  "model": "qwen3.5:9b"
+ },
+ "2025-CS-10": {
+  "score": 78,
+  "verdict": "Approved with Revisions",
+  "seconds": 269,
+  "model": "qwen3.5:9b"
+ },
+ "2025-CS-13": {
+  "score": 72,
+  "verdict": "Disapproved",
+  "seconds": 227,
+  "model": "qwen3.5:9b"
+ }
+}

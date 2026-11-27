@@ -1,0 +1,98 @@
+<!doctype html>
+<!-- Use case diagram of ESPA. Rendered to thesis/figures/use_case.png by scripts/render_figures.py.
+     Each use case matches a route in backend/modules/*/routes.ts and the role allowed to call it.
+     Lines meet each ellipse at its tip nearest the actor, so they never cut through the cases stacked above or below.
+     Colours, the same in every thesis diagram: people green, ESPA's processes and use cases blue, data stores gray, the AI model amber. -->
+<meta charset="utf-8">
+<style>
+  body { margin: 0; background: #fff; }
+  svg { display: block; font-family: Arial, Helvetica, sans-serif; }
+  .case { fill: #eaf1f8; stroke: #2f5d8a; stroke-width: 1.5; }
+  .label { font-size: 15px; text-anchor: middle; dominant-baseline: central; }
+  .line { stroke: #000; stroke-width: 1.2; fill: none; }
+  .dashed { stroke: #000; stroke-width: 1.2; stroke-dasharray: 6 4; fill: none; }
+  .boundary { fill: none; stroke: #000; stroke-width: 2; }
+  .title { font-size: 20px; font-weight: bold; text-anchor: middle; }
+  .actor { fill: none; stroke: #00695c; stroke-width: 2.2; }
+  circle.actor { fill: #e6f2ef; }
+  .actorname { font-size: 17px; font-weight: bold; text-anchor: middle; }
+  .stereo { font-size: 13px; font-style: italic; text-anchor: middle; }
+</style>
+<svg id="d" width="1500" height="1290" viewBox="0 0 1500 1290">
+  <defs>
+    <marker id="open" viewBox="0 0 10 10" refX="10" refY="5" markerWidth="10" markerHeight="10" orient="auto">
+      <path d="M0,0 L10,5 L0,10" fill="none" stroke="#000" stroke-width="1.2"/>
+    </marker>
+    <marker id="hollow" viewBox="0 0 14 14" refX="14" refY="7" markerWidth="14" markerHeight="14" orient="auto">
+      <path d="M0,0 L14,7 L0,14 Z" fill="#fff" stroke="#000" stroke-width="1.2"/>
+    </marker>
+  </defs>
+</svg>
+<script>
+const W = 160, H = 30; // ellipse radii
+const L = 480, R = 1080; // left and right columns
+const cases = {
+  register: [L, 110, 'Register an account'],
+  write: [L, 185, 'Write a concept paper'],
+  title: [L, 260, 'Check the title against past research'],
+  evaluate: [L, 335, 'Evaluate the concept paper'],
+  results: [L, 410, 'View evaluation results and history'],
+  chat: [L, 485, 'Brainstorm with the AI personas'],
+  request: [L, 560, 'Request a faculty review'],
+  readReviews: [L, 635, 'Read faculty reviews'],
+  notify: [L, 730, 'Receive notifications'],
+  toReview: [L, 825, 'View papers to review'],
+  review: [L, 900, 'Write a review'],
+  duplicates: [940, 335, 'Check for duplicate studies'],
+  overview: [R, 470, 'View the overview'],
+  accounts: [R, 545, 'Manage accounts'],
+  allProposals: [R, 620, 'View all proposals'],
+  research: [R, 695, 'Import past research'],
+  profile: [600, 1010, 'Edit own profile'],
+  login: [1000, 1010, 'Log in and log out'],
+};
+const actors = { Student: [110, 370], Faculty: [110, 865], Admin: [1420, 580], User: [800, 1180] };
+
+const svg = document.getElementById('d');
+const add = (tag, attrs, text) => {
+  const el = document.createElementNS('http://www.w3.org/2000/svg', tag);
+  for (const [k, v] of Object.entries(attrs)) el.setAttribute(k, v);
+  if (text) el.textContent = text;
+  svg.appendChild(el);
+};
+const line = (x1, y1, x2, y2, cls = 'line', extra = {}) => add('line', { class: cls, x1, y1, x2, y2, ...extra });
+const leftTip = (k) => [cases[k][0] - W, cases[k][1]];
+const rightTip = (k) => [cases[k][0] + W, cases[k][1]];
+const bottomTip = (k) => [cases[k][0], cases[k][1] + H];
+
+add('rect', { class: 'boundary', x: 270, y: 40, width: 1020, height: 1050 });
+add('text', { class: 'title', x: 780, y: 70 }, 'ESPA');
+
+// Associations: actor to use case.
+const at = (name, dx = 0, dy = 0) => [actors[name][0] + dx, actors[name][1] + dy];
+for (const k of ['register', 'write', 'title', 'evaluate', 'results', 'chat', 'request', 'readReviews', 'notify']) line(...at('Student', 30), ...leftTip(k));
+for (const k of ['notify', 'toReview', 'review']) line(...at('Faculty', 30), ...leftTip(k));
+for (const k of ['overview', 'accounts', 'allProposals', 'research']) line(...at('Admin', -30), ...rightTip(k));
+for (const k of ['profile', 'login']) line(...at('User', 0, -62), ...bottomTip(k));
+
+// «include»: evaluating always runs the duplicate check.
+line(...rightTip('evaluate'), ...leftTip('duplicates'), 'dashed', { 'marker-end': 'url(#open)' });
+add('text', { class: 'stereo', x: (rightTip('evaluate')[0] + leftTip('duplicates')[0]) / 2, y: 325 }, '«include»');
+
+// Generalization: Student, Faculty and Admin are each a User (hollow triangle at User).
+const [ux, uy] = actors.User;
+add('path', { class: 'line', d: `M80,370 H40 V${uy} H${ux - 35}`, 'marker-end': 'url(#hollow)' });
+add('path', { class: 'line', d: `M80,865 H40` });
+add('path', { class: 'line', d: `M1420,${580 + 82} V${uy} H${ux + 35}`, 'marker-end': 'url(#hollow)' });
+
+for (const [cx, cy, label] of Object.values(cases)) {
+  add('ellipse', { class: 'case', cx, cy, rx: W, ry: H });
+  add('text', { class: 'label', x: cx, y: cy }, label);
+}
+
+for (const [name, [x, y]] of Object.entries(actors)) {
+  add('circle', { class: 'actor', cx: x, cy: y - 45, r: 15 });
+  add('path', { class: 'actor', d: `M${x},${y - 30} V${y + 10} M${x - 25},${y - 15} H${x + 25} M${x},${y + 10} L${x - 20},${y + 45} M${x},${y + 10} L${x + 20},${y + 45}` });
+  add('text', { class: 'actorname', x, y: y + 70 }, name);
+}
+</script>

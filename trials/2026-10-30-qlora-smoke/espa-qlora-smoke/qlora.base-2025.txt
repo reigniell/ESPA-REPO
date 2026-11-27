@@ -1,0 +1,65 @@
+
+> evaluate
+> node backend/evaluate.ts datasets/rated_papers_2025.xlsx v0 qlora-base --papers=2025-CS-01,2025-CS-03,2025-CS-05,2025-CS-08,2025-CS-16,2025-CS-06,2025-CS-07,2025-CS-09,2025-CS-10,2025-CS-13,2025-CS-14,2025-CS-17,2025-CS-18,2025-CS-20,2025-CS-21,2025-CS-23
+
+[1/16] 2025-CS-01 … (node:8537) ExperimentalWarning: SQLite is an experimental feature and might change at any time
+(Use `node --trace-warnings ...` to show where the warning was created)
+62 Disapproved (180 s)
+[2/16] 2025-CS-05 … 68 Disapproved (52 s)
+[3/16] 2025-CS-08 … 68 Disapproved (43 s)
+[4/16] 2025-CS-16 … 68 Disapproved (44 s)
+[5/16] 2025-CS-17 … 62 Disapproved (34 s)
+[6/16] 2025-CS-18 … 62 Disapproved (36 s)
+[7/16] 2025-CS-20 … 62 Disapproved (39 s)
+[8/16] 2025-CS-21 … 62 Disapproved (38 s)
+[9/16] 2025-CS-23 … 68 Disapproved (39 s)
+[10/16] 2025-CS-03 … 58 Disapproved (37 s)
+[11/16] 2025-CS-06 … 68 Disapproved (44 s)
+[12/16] 2025-CS-07 … 62 Disapproved (41 s)
+[13/16] 2025-CS-09 … 68 Disapproved (43 s)
+[14/16] 2025-CS-10 … 42 Disapproved (41 s)
+[15/16] 2025-CS-13 … 62 Disapproved (39 s)
+[16/16] 2025-CS-14 … 68 Disapproved (37 s)
+
+ESPA vs. the panel — rated_papers_2025.xlsx, version v0, model qwen3.5:9b
+Papers: 5 with panel scores, 11 Disapproved without a score, 23 not scored by ESPA (2025-10, 2025-16, 2025-17, 2025-18, 2025-19, 2025-20, 2025-21, 2025-22, 2025-23, 2025-25, 2025-29, 2025-32, 2025-33, 2025-34, 2025-36, 2025-41, 2025-42, 2025-45, 2025-46, 2025-47, 2025-48, 2025-49, 2025-51)
+
+Scored papers (n = 5)
+  MAE                29.20  [95% CI 25.30 to 32.90] points
+  Pearson r          0.20  [95% CI -1.00 to 1.00]
+  QWK                0.01  [95% CI -0.01 to 0.02]
+  Baseline MAE       2.40 points (always predicting the panel's mean, 94.0); ESPA must beat this
+
+Verdicts (n = 16)
+  Agreement          69  [95% CI 44 to 88] %
+  By text source     original files (2025-CS-NN): 11 of 16; old workbook sections only (2025-NN): 0 of 0
+  Disapproved papers scored below 75 by ESPA: 11 of 11
+  Pass/fail          ESPA 11 of 16; length only 12 of 16
+  Pass/fail, original files only   ESPA 11 of 16; length only 12 of 16
+                     (length only: pass when the paper is longer than a cutoff fitted on the other papers; ESPA must beat this)
+
+Panelist to panelist (the realistic best; papers with 2+ scores: 6)
+  MAE                2.98 points
+  ICC(1,1)           0.67 (one-way random, absolute agreement, single rater)
+
+Time per paper: 49 s average, 180 s slowest
+
+Per paper (panel average → ESPA):
+  2025-CS-01  95.5 → 62.0
+  2025-CS-05  95.0 → 68.0
+  2025-CS-08  97.5 → 68.0
+  2025-CS-16  90.0 → 68.0
+  2025-CS-03  92.0 → 58.0
+  2025-CS-17  Disapproved → 62.0
+  2025-CS-18  Disapproved → 62.0
+  2025-CS-20  Disapproved → 62.0
+  2025-CS-21  Disapproved → 62.0
+  2025-CS-23  Disapproved → 68.0
+  2025-CS-06  Disapproved → 68.0
+  2025-CS-07  Disapproved → 62.0
+  2025-CS-09  Disapproved → 68.0
+  2025-CS-10  Disapproved → 42.0
+  2025-CS-13  Disapproved → 62.0
+  2025-CS-14  Disapproved → 68.0
+
+Version v0 (SPEC "Versions to compare"). With this few papers the intervals are wide; see SPEC "Minimum size".

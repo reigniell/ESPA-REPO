@@ -1,0 +1,21 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  /* break-words: a word longer than its box (a title typed without spaces, a long name) wraps instead of spilling out.
+     A box inside a flex row also needs min-w-0, or it grows to fit that word. Table text needs a max width (e.g. max-w-xs)
+     for the same reason, since a column grows to its longest word. scripts/check_overflow.py checks every page. */
+  body {
+    @apply break-words bg-surface text-gray-900 antialiased;
+  }
+}
+
+/* How it works: one scroll moves one step. Step 4 is taller than the screen, and browsers scroll freely inside a snap
+   area that big, so its explanation reads normally. Off while a <details> is open: the browser stays attached to the
+   element it snapped to, so opening the math section above it would throw the reader to the page's end. */
+@media (prefers-reduced-motion: no-preference) {
+  html:has([data-snap-page]):not(:has(details[open])) {
+    scroll-snap-type: y mandatory;
+  }
+}

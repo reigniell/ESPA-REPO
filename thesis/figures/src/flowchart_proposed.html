@@ -1,0 +1,167 @@
+<!doctype html>
+<!-- Proposed system flowchart of ESPA: the whole system from opening it to logging out, one branch per role.
+     Rendered to thesis/figures/flowchart_proposed.png by scripts/render_figures.py. Laid out by Graphviz
+     (Viz.js, loaded at a pinned version, so rendering needs internet).
+     Standard flowchart symbols: oval = start/end, rectangle = process, diamond = decision, parallelogram = input/output,
+     small lettered circle = on-page connector (flow continues at the circle with the same letter).
+     Steps match the code: registering logs the student in and login lockout (backend/modules/auth: 5 tries, 15 minutes),
+     the evaluation pipeline (backend/modules/evaluation/service.ts: quality gate, title check, AI idea check, AI scoring
+     with one retry, verdict), the calibrated score users see (backend/modules/proposals/service.ts), reviews and
+     notifications (backend/modules/proposals), admin pages (backend/modules/admin).
+     Colours, the same in every thesis diagram: people green (what a user enters or sees), ESPA's processes blue,
+     the AI model amber; start/end gray. -->
+<meta charset="utf-8">
+<style>body { margin: 0; background: #fff; } svg { display: block; }</style>
+<script src="https://cdn.jsdelivr.net/npm/@viz-js/viz@3.31.0/dist/viz-global.js"></script>
+<script>
+const end = (id, text) => `${id} [shape=oval, style=filled, fillcolor="#f1f1f1", color="#555555", penwidth=1.5, label=<<B>${text}</B>>];`;
+const step = (id, text) => `${id} [shape=box, style=filled, fillcolor="#eaf1f8", color="#2f5d8a", penwidth=1.5, label="${text}"];`;
+const aiStep = (id, text) => `${id} [shape=box, style=filled, fillcolor="#fdf1dc", color="#9a6b00", penwidth=1.5, label="${text}"];`;
+const ask = (id, text) => `${id} [shape=diamond, style=filled, fillcolor="#ffffff", color="#2f5d8a", penwidth=1.5, margin=0.02, label="${text}"];`;
+// A slight slant: with orthogonal lines Graphviz stops arrows at the bounding box, so a steep slant leaves gaps.
+const io = (id, text) => `${id} [shape=polygon, sides=4, skew=0.15, style=filled, fillcolor="#e6f2ef", color="#00695c", penwidth=1.5, label="${text}"];`;
+const conn = (id, letter) => `${id} [shape=circle, fixedsize=true, width=0.38, style=filled, fillcolor="#ffffff", color="#555555", penwidth=1.5, label=<<B>${letter}</B>>];`;
+
+const dot = `digraph Flow {
+  graph [rankdir=TB, fontname="Arial", nodesep=0.4, ranksep=0.4, pad=0.3, splines=ortho, newrank=true];
+  node [fontname="Arial", fontsize=13, width=2.2, height=0.6];
+  edge [fontname="Arial", fontsize=12, arrowsize=0.8];
+
+  ${end('start', 'Start')}
+  ${ask('hasAccount', 'Has an\\naccount?')}
+  ${io('register', 'Student enters name, email,\\npassword and program')}
+  ${step('create', 'Create student account\\nand log in')}
+  ${io('login', 'Enter email and password')}
+  ${ask('locked', '5 wrong tries in\\nlast 15 minutes?')}
+  ${io('wait', 'Show \\"try again later\\"')}
+  ${ask('correct', 'Email and\\npassword correct?')}
+  ${io('wrong', 'Show error,\\ncount failed try')}
+  ${ask('role', 'Role?')}
+
+  start -> hasAccount;
+  hasAccount -> register [xlabel="No "];
+  register -> create -> role;
+  hasAccount -> login [xlabel="Yes "];
+  login -> locked;
+  locked -> wait [xlabel="Yes "];
+  wait -> login;
+  locked -> correct [xlabel="No "];
+  correct -> wrong [xlabel="No "];
+  wrong -> login;
+  correct -> role [xlabel="Yes "];
+
+  // Student. A: back to "What next?"  B: back to writing.
+  ${conn('b0', 'B')}
+  ${io('write', 'Write or revise\\nthe concept paper')}
+  ${step('save', 'Save proposal')}
+  ${ask('evalNow', 'Evaluate\\nnow?')} ${conn('a6', 'A')}
+  ${ask('complete', 'Paper complete\\nenough?')}
+  ${io('missing', 'Show what is missing')}
+  ${step('titles', 'Compare title with\\npast research titles')}
+  ${ask('reachable', 'AI model\\nreachable?')}
+  ${io('unavailable', 'Show \\"AI evaluator\\nnot available\\"')} ${conn('a1', 'A')}
+  ${aiStep('ideaCheck', 'AI checks the idea against\\nsimilar past studies')}
+  ${aiStep('score', 'AI scores the paper\\nand writes feedback')}
+  ${ask('readable', 'Answer readable?\\n(up to 2 tries)')}
+  ${io('unreadable', 'Show \\"try again\\"')} ${conn('a2', 'A')}
+  ${step('verdict', 'Compute verdict from score,\\nsave evaluation')}
+  ${step('calibrate', 'Calibrate to the panel’s scale:\\nscore, verdict, chance of passing')}
+  ${io('results', 'Show score, verdict, chance of\\npassing, feedback, similar studies')}
+  ${conn('a0', 'A')}
+  ${ask('next', 'What next?')}
+  ${conn('b1', 'B')}
+  ${io('chat', 'Brainstorm with\\nAI personas')} ${conn('a3', 'A')}
+  ${io('choose', 'Choose faculty reviewers')}
+  ${step('notifyFaculty', 'Notify the reviewers')} ${conn('a4', 'A')}
+  ${io('readReviews', 'Read faculty reviews')} ${conn('a5', 'A')}
+  ${conn('c1', 'C')}
+
+  role -> b0 [xlabel="Student "];
+  b0 -> write -> save -> evalNow;
+  evalNow -> a6 [xlabel="No "];
+  evalNow -> complete [xlabel="Yes "];
+  complete -> missing [xlabel="No "];
+  missing -> write;
+  complete -> titles [xlabel="Yes "];
+  titles -> reachable;
+  reachable -> unavailable [xlabel="No "];
+  unavailable -> a1;
+  reachable -> ideaCheck [xlabel="Yes "];
+  ideaCheck -> score -> readable;
+  readable -> unreadable [xlabel="No "];
+  unreadable -> a2;
+  readable -> verdict [xlabel="Yes "];
+  verdict -> calibrate -> results -> next;
+  a0 -> next;
+  next -> b1 [xlabel="Revise "];
+  next -> chat [xlabel="Brainstorm "];
+  chat -> a3;
+  next -> choose [xlabel="Request review "];
+  choose -> notifyFaculty -> a4;
+  next -> readReviews [xlabel="Read reviews "];
+  readReviews -> a5;
+  next -> c1 [xlabel="Done "];
+
+  // Faculty
+  ${io('assigned', 'Show papers\\nassigned to review')}
+  ${io('open', 'Open a paper with\\nESPA’s evaluation')}
+  ${io('review', 'Enter score, verdict\\nand comments')}
+  ${ask('reviewOk', 'Review\\nvalid?')}
+  ${io('reviewErrors', 'Show what to fix')}
+  ${step('saveReview', 'Save review,\\nnotify the student')}
+  ${ask('more', 'More papers?')}
+  ${conn('c2', 'C')}
+
+  role -> assigned [xlabel="Faculty "];
+  assigned -> open -> review -> reviewOk;
+  reviewOk -> reviewErrors [xlabel="No "];
+  reviewErrors -> review;
+  reviewOk -> saveReview [xlabel="Yes "];
+  saveReview -> more;
+  more -> assigned [xlabel="Yes "];
+  more -> c2 [xlabel="No "];
+
+  // Admin
+  ${ask('task', 'Task?')}
+  ${io('overview', 'Show overview and\\nall proposals')}
+  ${io('accounts', 'Add, edit or\\ndelete accounts')}
+  ${ask('accountOk', 'Details valid?')}
+  ${step('saveAccount', 'Save account changes')}
+  ${io('accountErrors', 'Show what to fix')}
+  ${io('csv', 'Upload past\\nresearch CSV file')}
+  ${ask('csvOk', 'File valid?')}
+  ${step('saveResearch', 'Save past research')}
+  ${io('csvErrors', 'Show what to fix')}
+  ${ask('moreTasks', 'More tasks?')}
+  ${conn('c3', 'C')}
+
+  role -> task [xlabel="Admin "];
+  task [ordering=out]; // branches left to right in the order written, so the overview line doesn't cross the others
+  task -> accounts [xlabel="Accounts "];
+  task -> csv [xlabel="Past research "];
+  task -> overview [xlabel="Overview "];
+  accounts -> accountOk;
+  accountOk -> saveAccount [xlabel="Yes "];
+  accountOk -> accountErrors [xlabel="No "];
+  csv -> csvOk;
+  csvOk -> saveResearch [xlabel="Yes "];
+  csvOk -> csvErrors [xlabel="No "];
+  overview -> moreTasks;
+  saveAccount -> moreTasks;
+  accountErrors -> moreTasks;
+  saveResearch -> moreTasks;
+  csvErrors -> moreTasks;
+  moreTasks -> task [xlabel="Yes "];
+  moreTasks -> c3 [xlabel="No "];
+
+  // C: everyone ends the same way.
+  ${conn('c0', 'C')}
+  ${step('logout', 'Log out')}
+  ${end('finish', 'End')}
+  c0 -> logout -> finish;
+  // Put the ending below everything else, beside the last student connector.
+  { rank=same; c0; a4; }
+}`;
+
+Viz.instance().then((viz) => document.body.appendChild(viz.renderSVGElement(dot)));
+</script>
